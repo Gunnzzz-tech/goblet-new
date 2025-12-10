@@ -9,7 +9,7 @@ export default function Footer() {
     <div className="footer-content">
       <div className="footer-brand">
         <div className="footer-logo">
-          taskify®️
+          joblet.ai®️
         </div>
         <p className="footer-description">
           The leading platform for talent. Connecting skilled workers with meaningful career opportunities.

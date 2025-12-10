@@ -32,7 +32,7 @@ export default function Navbar() {
       {/* Logo on the left */}
       <div className="flex items-center">
         <Link to="/" className="flex items-center">
-          <img src={jobletLogo} alt="Joblet" className="h-10" />
+          <span className="text-2xl font-bold text-gray-900">joblet.ai</span>
         </Link>
       </div>
 
