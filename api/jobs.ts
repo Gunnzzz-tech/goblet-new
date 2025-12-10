@@ -1,6 +1,6 @@
-import https from 'https';
+const https = require('https');
 
-export default async function handler(req: any, res: any) {
+module.exports = async (req: any, res: any) => {
   // Set CORS headers
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
@@ -12,35 +12,47 @@ export default async function handler(req: any, res: any) {
   }
 
   try {
-    // Fetch the XML feed from the S3 bucket using native https module
-    const xmlData = await new Promise<string>((resolve, reject) => {
-      https.get('https://joveo-c08b42a8.s3-accelerate.amazonaws.com/1afd8eb1.xml', (response) => {
+    console.log('Fetching XML feed from S3...');
+    
+    // Fetch the XML feed from the S3 bucket
+    const xmlData = await new Promise((resolve, reject) => {
+      const url = 'https://joveo-c08b42a8.s3-accelerate.amazonaws.com/1afd8eb1.xml';
+      
+      https.get(url, (response: any) => {
+        console.log('Response status:', response.statusCode);
+        
         if (response.statusCode !== 200) {
-          reject(new Error(`Failed to fetch XML feed: ${response.statusCode}`));
+          reject(new Error(`HTTP ${response.statusCode}`));
           return;
         }
 
         let data = '';
-        response.on('data', (chunk) => {
+        response.setEncoding('utf8');
+        response.on('data', (chunk: string) => {
           data += chunk;
         });
         response.on('end', () => {
+          console.log('Data received, length:', data.length);
           resolve(data);
         });
-      }).on('error', (error) => {
+      }).on('error', (error: Error) => {
+        console.error('HTTPS error:', error);
         reject(error);
       });
     });
     
     // Set content type to XML
     res.setHeader('Content-Type', 'application/xml');
+    res.setHeader('Cache-Control', 's-maxage=300, stale-while-revalidate');
     
+    console.log('Sending XML response');
     return res.status(200).send(xmlData);
   } catch (error: any) {
-    console.error('Error fetching XML feed:', error);
+    console.error('Error in handler:', error);
     return res.status(500).json({ 
       error: 'Failed to fetch job feed',
-      message: error?.message || 'Unknown error'
+      message: error?.message || 'Unknown error',
+      timestamp: new Date().toISOString()
     });
   }
-}
+};
