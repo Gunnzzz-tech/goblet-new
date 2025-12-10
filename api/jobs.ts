@@ -1,3 +1,5 @@
+import https from 'https';
+
 export default async function handler(req: any, res: any) {
   // Set CORS headers
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -10,17 +12,25 @@ export default async function handler(req: any, res: any) {
   }
 
   try {
-    // Dynamically import node-fetch for compatibility
-    const fetch = (await import('node-fetch')).default;
-    
-    // Fetch the XML feed from the S3 bucket
-    const xmlResponse = await fetch('https://joveo-c08b42a8.s3-accelerate.amazonaws.com/1afd8eb1.xml');
-    
-    if (!xmlResponse.ok) {
-      throw new Error(`Failed to fetch XML feed: ${xmlResponse.status}`);
-    }
+    // Fetch the XML feed from the S3 bucket using native https module
+    const xmlData = await new Promise<string>((resolve, reject) => {
+      https.get('https://joveo-c08b42a8.s3-accelerate.amazonaws.com/1afd8eb1.xml', (response) => {
+        if (response.statusCode !== 200) {
+          reject(new Error(`Failed to fetch XML feed: ${response.statusCode}`));
+          return;
+        }
 
-    const xmlData = await xmlResponse.text();
+        let data = '';
+        response.on('data', (chunk) => {
+          data += chunk;
+        });
+        response.on('end', () => {
+          resolve(data);
+        });
+      }).on('error', (error) => {
+        reject(error);
+      });
+    });
     
     // Set content type to XML
     res.setHeader('Content-Type', 'application/xml');
