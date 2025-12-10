@@ -1,20 +1,18 @@
-import type { VercelRequest, VercelResponse } from '@vercel/node';
-
-export default async function handler(
-  request: VercelRequest,
-  response: VercelResponse,
-) {
+export default async function handler(req: any, res: any) {
   // Set CORS headers
-  response.setHeader('Access-Control-Allow-Origin', '*');
-  response.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
-  response.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  res.setHeader('Access-Control-Allow-Origin', '*');
+  res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 
   // Handle preflight requests
-  if (request.method === 'OPTIONS') {
-    return response.status(200).end();
+  if (req.method === 'OPTIONS') {
+    return res.status(200).end();
   }
 
   try {
+    // Dynamically import node-fetch for compatibility
+    const fetch = (await import('node-fetch')).default;
+    
     // Fetch the XML feed from the S3 bucket
     const xmlResponse = await fetch('https://joveo-c08b42a8.s3-accelerate.amazonaws.com/1afd8eb1.xml');
     
@@ -25,14 +23,14 @@ export default async function handler(
     const xmlData = await xmlResponse.text();
     
     // Set content type to XML
-    response.setHeader('Content-Type', 'application/xml');
+    res.setHeader('Content-Type', 'application/xml');
     
-    return response.status(200).send(xmlData);
-  } catch (error) {
+    return res.status(200).send(xmlData);
+  } catch (error: any) {
     console.error('Error fetching XML feed:', error);
-    return response.status(500).json({ 
+    return res.status(500).json({ 
       error: 'Failed to fetch job feed',
-      message: error instanceof Error ? error.message : 'Unknown error'
+      message: error?.message || 'Unknown error'
     });
   }
 }
