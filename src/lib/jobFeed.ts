@@ -1,5 +1,5 @@
-// Direct S3 URL - the bucket allows public access
-const XML_FEED_URL = 'https://joveo-c08b42a8.s3-accelerate.amazonaws.com/1afd8eb1.xml';
+// Use API route that proxies to S3
+const XML_FEED_URL = '/api/jobs';
 
 export interface XmlJob {
   id: string;
