@@ -1,5 +1,5 @@
-// Use local Vite proxy instead of external CORS proxies
-const XML_FEED_URL = '/api/jobs';
+// Direct S3 URL - the bucket allows public access
+const XML_FEED_URL = 'https://joveo-c08b42a8.s3-accelerate.amazonaws.com/1afd8eb1.xml';
 
 export interface XmlJob {
   id: string;
