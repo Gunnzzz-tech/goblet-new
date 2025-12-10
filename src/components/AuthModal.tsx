@@ -114,9 +114,9 @@ export default function AuthModal({ isOpen, onClose, initialMode = 'login' }: Au
             {mode === 'login' ? 'Welcome back' : 'Create an account'}
           </h2>
           <p className="text-gray-600 mb-6">
-            {mode === 'login'
-              ? 'Sign in to continue to Taskify'
-              : 'Join Taskify to find your dream job or hire talent'}
+            {mode === 'signin'
+              ? 'Sign in to continue to Joblet'
+              : 'Join Joblet to find your dream job or hire talent'}
           </p>
 
           <div className="flex gap-2 mb-6">

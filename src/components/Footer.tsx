@@ -54,7 +54,7 @@ export default function Footer() {
     </div>
   
     <div className="footer-bottom">
-      <p>©️ {year} Taskify. All rights reserved.</p>
+      <p>©️ {year} Joblet. All rights reserved.</p>
       <div className="footer-links">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms of Service</a>

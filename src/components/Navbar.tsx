@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Briefcase, Menu, X, User, LogOut, ChevronDown } from 'lucide-react';
 import { useAuth } from '../lib/auth-context';
 import AuthModal from './AuthModal';
+import jobletLogo from '../images/Joblet (1).png';
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -31,7 +32,7 @@ export default function Navbar() {
       {/* Logo on the left */}
       <div className="flex items-center">
         <Link to="/" className="flex items-center">
-          <span className="text-primary font-bold text-xl">Taskify</span>
+          <img src={jobletLogo} alt="Joblet" className="h-10" />
         </Link>
       </div>
 

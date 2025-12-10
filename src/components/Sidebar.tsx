@@ -31,7 +31,7 @@ export function Sidebar({
         <div className="absolute inset-0 bg-black/30 z-0"></div>
         
         <h3 className="text-white text-xl mb-3 relative z-10">
-          Get Your best<br />profession<br />wit Taskify Ai
+          Get Your best<br />profession<br />with Joblet AI
         </h3>
         <button className="bg-blue-400 hover:bg-blue-500 text-white px-5 py-1.5 rounded-full w-fit relative z-10 text-sm">
           Learn more

@@ -83,7 +83,7 @@ export default function ContactPage() {
                 <Mail className="h-8 w-8 text-accent" />
               </div>
               <h3 className="text-lg font-semibold mb-2">Email</h3>
-              <p className="text-gray-600">support@taskify.com</p>
+              <p className="text-gray-600">support@joblet.ai</p>
             </div>
 
             <div className="card text-center">
