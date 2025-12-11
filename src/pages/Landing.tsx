@@ -7,6 +7,8 @@ import { useAuth } from '../lib/auth-context';
 import { motion } from 'framer-motion';
 import '../styles/rocken.css';
 import SlidingBrands from './SlidingBrands';
+import blueCollarImage from '../images/blue.png';
+import whiteCollarImage from '../images/white.png';
 
 // Define the type for categorized suggestions
 interface CategoryGroup {
@@ -408,7 +410,7 @@ export default function LandingPage() {
         <div className="relative overflow-hidden rounded-3xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 h-full">
           <div className="relative h-64 overflow-hidden bg-gradient-to-br from-blue-600 to-blue-400">
             <div className="absolute inset-0 flex items-center justify-center">
-              <Briefcase className="size-32 text-white/30" />
+              <img src={blueCollarImage} alt="Blue Collar Jobs" className="w-full h-full object-cover" />
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
           </div>
@@ -447,7 +449,7 @@ export default function LandingPage() {
         <div className="relative overflow-hidden rounded-3xl bg-white shadow-lg hover:shadow-2xl transition-all duration-500 h-full">
           <div className="relative h-64 overflow-hidden bg-gradient-to-br from-gray-800 to-gray-600">
             <div className="absolute inset-0 flex items-center justify-center">
-              <Building2 className="size-32 text-white/30" />
+              <img src={whiteCollarImage} alt="White Collar Jobs" className="w-full h-full object-cover" />
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
           </div>
