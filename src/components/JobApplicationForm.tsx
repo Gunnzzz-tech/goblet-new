@@ -1,9 +1,10 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { X } from 'lucide-react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
 import { api, Job } from '../lib/api';
+import { gtm } from '../lib/gtm';
 
 const applicationSchema = z.object({
   coverLetter: z.string().min(50, 'Cover letter must be at least 50 characters'),
@@ -29,6 +30,7 @@ export default function JobApplicationForm({
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [resumeFile, setResumeFile] = useState<File | null>(null);
+  const [hasTrackedStart, setHasTrackedStart] = useState(false);
 
   const {
     register,
@@ -38,6 +40,19 @@ export default function JobApplicationForm({
   } = useForm<ApplicationForm>({
     resolver: zodResolver(applicationSchema),
   });
+
+  // Track application start when form opens
+  useEffect(() => {
+    if (isOpen && !hasTrackedStart) {
+      gtm.trackApplicationStart(job.id, job.title, job.company);
+      setHasTrackedStart(true);
+    }
+    
+    // Reset tracking flag when form closes
+    if (!isOpen && hasTrackedStart) {
+      setHasTrackedStart(false);
+    }
+  }, [isOpen, hasTrackedStart, job.id, job.title, job.company]);
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     if (e.target.files && e.target.files[0]) {
@@ -64,6 +79,15 @@ export default function JobApplicationForm({
       );
 
       if (response.success) {
+        // Track application completion with details
+        gtm.trackApplicationComplete(
+          job.id, 
+          job.title, 
+          job.company,
+          !!(resumeFile || data.resumeUrl), // has resume
+          !!data.portfolioUrl // has portfolio
+        );
+        
         reset();
         setResumeFile(null);
         onSuccess();

@@ -58,4 +58,36 @@ export const gtm = {
         });
       }
     },
+    
+    // Track application start event
+    trackApplicationStart: (jobId: string, jobTitle: string, company: string) => {
+      if (window.dataLayer) {
+        window.dataLayer.push({
+          event: 'application_start',
+          job_id: jobId,
+          job_title: jobTitle,
+          job_company: company,
+          event_category: 'Application',
+          event_label: 'Start Application',
+          timestamp: new Date().toISOString(),
+        });
+      }
+    },
+    
+    // Track application completion event
+    trackApplicationComplete: (jobId: string, jobTitle: string, company: string, hasResume: boolean, hasPortfolio: boolean) => {
+      if (window.dataLayer) {
+        window.dataLayer.push({
+          event: 'application_complete',
+          job_id: jobId,
+          job_title: jobTitle,
+          job_company: company,
+          has_resume: hasResume,
+          has_portfolio: hasPortfolio,
+          event_category: 'Application',
+          event_label: 'Complete Application',
+          timestamp: new Date().toISOString(),
+        });
+      }
+    },
   };
