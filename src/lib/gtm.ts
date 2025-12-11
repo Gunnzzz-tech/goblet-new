@@ -1,3 +1,32 @@
+// GTM Initialization
+export const initializeGTM = (containerId: string) => {
+  // Initialize dataLayer
+  window.dataLayer = window.dataLayer || [];
+  
+  // Push initial GTM configuration
+  window.dataLayer.push({
+    'gtm.start': new Date().getTime(),
+    event: 'gtm.js'
+  });
+  
+  // Load GTM script
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = `https://www.googletagmanager.com/gtm.js?id=${containerId}`;
+  
+  // Add error handling
+  script.onerror = () => {
+    console.error('Failed to load GTM script');
+  };
+  
+  script.onload = () => {
+    console.log('GTM script loaded successfully');
+  };
+  
+  const firstScript = document.getElementsByTagName('script')[0];
+  firstScript?.parentNode?.insertBefore(script, firstScript);
+};
+
 export const gtm = {
     // Track pageviews
     trackPageView: (url: string, title: string) => {
