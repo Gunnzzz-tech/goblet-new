@@ -14,7 +14,7 @@ export default defineConfig({
     host: true,
     proxy: {
       '/api/jobs': {
-        target: 'https://joveo-c08b42a8.s3-accelerate.amazonaws.com',
+        target: 'https://joveo-e30ca98e.s3-accelerate.amazonaws.com/6072781b.xml',
         changeOrigin: true,
         rewrite: (path) => '/1afd8eb1.xml',
         secure: false,

@@ -1,8 +1,8 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { Bookmark } from 'lucide-react';
+import { Bookmark, ExternalLink } from 'lucide-react';
 import { XmlJob } from '../lib/jobFeed';
 import { getJobColor } from '../lib/colorUtils';
+import { gtm } from '../lib/gtm';
 
 interface JobCardProps {
   job: XmlJob;
@@ -10,9 +10,6 @@ interface JobCardProps {
 }
 
 export default function JobCard({ job, index }: JobCardProps) {
-  // Color palettes for backgrounds - This is now handled by getColorByJobTitle
-  // const bgColors = [...];
-
   const logoColors = [
     'text-white',
     'text-white',
@@ -131,6 +128,29 @@ export default function JobCard({ job, index }: JobCardProps) {
     return tags.slice(0, 4); // Limit to 4 tags
   };
 
+  // Handle apply button click
+  const handleApply = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    
+    if (!job.applyUrl || job.applyUrl.trim() === '') {
+      return;
+    }
+    
+    // Track the apply event
+    gtm.trackJobApply(job.id, job.title, job.company);
+    
+    // Open external apply URL
+    window.open(job.applyUrl, '_blank', 'noopener,noreferrer');
+  };
+
+  // Handle card click (for viewing details if needed elsewhere)
+  const handleCardClick = (e: React.MouseEvent) => {
+    // If you still want card click to navigate to details page,
+    // you can keep this logic. Otherwise, remove it.
+    // For now, I'll leave it empty since you want direct apply
+    e.preventDefault();
+  };
+
   // Get the data for display
   const backgroundColor = getJobColor(job.title, job.category);
   const logoColor = logoColors[index % logoColors.length];
@@ -139,11 +159,13 @@ export default function JobCard({ job, index }: JobCardProps) {
   const rate = generateHourlyRate(job.title, job.company);
   const tags = generateTags(job.title, job.type);
   const isBookmarked = Math.random() > 0.8; // Random bookmarks
+  const hasApplyUrl = job.applyUrl && job.applyUrl.trim() !== '';
 
   return (
     <div 
       className="rounded-3xl p-4 relative border border-gray-300 h-full hover:shadow-lg transition-shadow duration-200"
       style={{ backgroundColor }}
+      onClick={handleCardClick}
     >
       {/* Header */}
       <div className="flex items-start justify-between mb-3">
@@ -151,10 +173,11 @@ export default function JobCard({ job, index }: JobCardProps) {
           {date}
         </div>
         <button 
-          className="text-gray-700 hover:text-gray-900"
+          className="text-gray-700 hover:text-gray-900 z-10"
           onClick={(e) => {
             e.stopPropagation();
-            // Handle bookmark toggle
+            // Handle bookmark toggle (you can implement this later)
+            console.log('Toggle bookmark for job:', job.id);
           }}
         >
           <Bookmark className={`w-4 h-4 ${isBookmarked ? 'fill-black' : ''}`} />
@@ -189,19 +212,28 @@ export default function JobCard({ job, index }: JobCardProps) {
       </div>
 
       {/* Footer */}
-      <div className="flex items-center justify-between pt-3 border-t border-gray-300 border-opacity-30">
-        <div>
-          <div className="text-gray-900 text-base mb-0.5">{rate}</div>
-          <div className="text-gray-600 text-xs">{job.location || 'Remote'}</div>
-        </div>
-        <Link
-          to={`/jobs/${job.id}`}
-          state={{ job }} // Pass the job data via state
-          className="bg-black text-white px-4 py-1.5 rounded-full hover:bg-gray-800 transition-colors text-sm"
-        >
-          Details
-        </Link>
-      </div>
+      <div className="flex items-center justify-between pt-2 border-t border-gray-300 border-opacity-30">
+  <div className="min-w-0 flex-1 pr-2"> {/* Added min-w-0 and pr-2 for spacing */}
+    <div className="text-gray-900 text-base mb-0.5">{rate}</div>
+    <div className="text-gray-600 text-xs line-clamp-2">{job.location || 'Remote'}</div>
+  </div>
+  <div className="flex-shrink-0"> {/* Wrapper with flex-shrink-0 */}
+    <button
+      onClick={handleApply}
+      disabled={!hasApplyUrl}
+      className={`
+        flex items-center justify-center gap-1 px-2 py-1.5 rounded-full text-sm transition-colors whitespace-nowrap
+        ${hasApplyUrl 
+          ? 'bg-black hover:bg-black text-white' 
+          : 'bg-gray-400 text-gray-200 cursor-not-allowed'
+        }
+      `}
+    >
+      {hasApplyUrl ? 'Apply Now' : 'No Apply Link'}
+      {hasApplyUrl && <ExternalLink className="h-2 w-2 flex-shrink-0" />}
+    </button>
+  </div>
+</div>
     </div>
   );
 }

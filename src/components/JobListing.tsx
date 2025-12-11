@@ -1,9 +1,9 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
-import { Search, Loader2, MapPin, Briefcase, Building2, Calendar, ChevronDown, SlidersHorizontal, X } from 'lucide-react';
+import { Search, Loader2, MapPin, Briefcase, Building, Calendar, ChevronDown, SlidersHorizontal, X, LogOut } from 'lucide-react';
 import { JobFeedService, XmlJob } from '../lib/jobFeed';
 import JobCard from './JobCard';
-
+import { gtm } from '../lib/gtm';
 import { Menu, Transition } from '@headlessui/react'
 export default function JobListing() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -24,6 +24,106 @@ export default function JobListing() {
   const [currentPage, setCurrentPage] = useState(1);
   const jobsPerPage = 20;
   const [sortBy, setSortBy] = useState('lastUpdated')
+  // State for industries filter
+const [selectedIndustry, setSelectedIndustry] = useState('');
+const [showIndustries, setShowIndustries] = useState(false);
+const [industrySearch, setIndustrySearch] = useState('');
+const [selectedIndustries, setSelectedIndustries] = useState<string[]>([]);
+
+// Comprehensive industries data
+const industriesData = [
+  {
+    category: 'AI & Tech Specializations',
+    industries: [
+      'AI Jobs', // Special AI category that selects multiple sub-categories
+      'Artificial Intelligence',
+      'Machine Learning',
+      'Data Science',
+      'AI Research',
+      'Prompt Engineering',
+      'LLM Development',
+      'Computer Vision',
+      'Natural Language Processing'
+    ]
+  },
+  {
+    category: 'Blue Collar',
+    industries: [
+      'Construction', 'Manufacturing', 'Warehousing', 'Transportation', 
+      'Maintenance', 'Agriculture', 'Mining', 'Oil & Gas', 'Utilities',
+      'Landscaping', 'Automotive Repair', 'Food Processing'
+    ]
+  },
+  {
+    category: 'White Collar',
+    industries: [
+      'Information Technology', 'Finance & Banking', 'Healthcare Administration',
+      'Legal Services', 'Consulting', 'Marketing & Advertising', 'Human Resources',
+      'Accounting', 'Insurance', 'Real Estate', 'Government', 'Education Administration'
+    ]
+  },
+  {
+    category: 'Healthcare',
+    industries: [
+      'Hospitals & Clinics', 'Pharmaceuticals', 'Medical Devices', 'Biotechnology',
+      'Nursing', 'Dental', 'Mental Health', 'Home Healthcare', 'Medical Research'
+    ]
+  },
+  {
+    category: 'Technology',
+    industries: [
+      'Software Development', 'Cybersecurity', 'Data Science', 'Artificial Intelligence',
+      'Cloud Computing', 'E-commerce', 'Gaming', 'Mobile Apps', 'SaaS', 'Hardware'
+    ]
+  },
+  {
+    category: 'Retail & Services',
+    industries: [
+      'Retail Stores', 'Hospitality', 'Food Service', 'Entertainment',
+      'Fitness & Wellness', 'Travel & Tourism', 'Personal Services', 'Event Planning'
+    ]
+  },
+  {
+    category: 'Creative & Media',
+    industries: [
+      'Graphic Design', 'Video Production', 'Journalism', 'Publishing',
+      'Music', 'Photography', 'Animation', 'Architecture', 'Interior Design'
+    ]
+  },
+  {
+    category: 'Other Industries',
+    industries: [
+      'Non-profit', 'Environmental', 'Logistics', 'Telecommunications',
+      'Aerospace', 'Defense', 'Renewable Energy', 'Philanthropy'
+    ]
+  }
+];
+
+// Filter industries based on search
+const filteredIndustries = industriesData.map(category => ({
+  ...category,
+  industries: category.industries.filter(industry =>
+    industry.toLowerCase().includes(industrySearch.toLowerCase())
+  )
+})).filter(category => category.industries.length > 0);
+
+const industriesDropdownRef = useRef<HTMLDivElement>(null);
+
+useEffect(() => {
+  const handleClickOutside = (event: MouseEvent) => {
+    if (
+      industriesDropdownRef.current &&
+      !industriesDropdownRef.current.contains(event.target as Node)
+    ) {
+      setShowIndustries(false);
+    }
+  };
+
+  document.addEventListener('mousedown', handleClickOutside);
+  return () => {
+    document.removeEventListener('mousedown', handleClickOutside);
+  };
+}, []);
 
   const fetchJobs = async () => {
     setLoading(true);
@@ -96,6 +196,11 @@ export default function JobListing() {
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
+    
+    // Track search event
+    gtm.trackJobSearch(keyword, filteredJobs.length);
+    
+    // Update URL params
     const params = new URLSearchParams();
     if (keyword) params.set('keyword', keyword);
     if (workLocation) params.set('location', workLocation);
@@ -193,6 +298,141 @@ export default function JobListing() {
           <div className="flex-1">
             {/* Horizontal Filters Row */}
             <div className="flex items-center gap-4 mb-6">
+            <div className="relative flex-1 max-w-[180px]" ref={industriesDropdownRef}>
+    <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 border border-gray-300 cursor-pointer hover:border-blue-400 transition-colors"
+         onClick={() => setShowIndustries(!showIndustries)}>
+      <Building className="w-4 h-4 text-gray-400" />
+      <input
+        type="text"
+        placeholder="Industries"
+        value={selectedIndustry}
+        readOnly
+        className="text-sm bg-transparent outline-none flex-1 cursor-pointer"
+      />
+      <ChevronDown className={`w-3 h-3 text-gray-400 transition-transform ${showIndustries ? 'rotate-180' : ''}`} />
+    </div>
+    
+    {/* Industries Dropdown */}
+    {showIndustries && (
+      <div className="absolute z-50 mt-1 w-full bg-white rounded-lg shadow-lg border border-gray-200 max-h-60 overflow-y-auto">
+        <div className="p-2">
+          {/* Search Input */}
+          <div className="relative mb-2">
+            <Search className="absolute left-2 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+            <input
+              type="text"
+              placeholder="Search industries..."
+              value={industrySearch}
+              onChange={(e) => setIndustrySearch(e.target.value)}
+              className="w-full pl-8 pr-3 py-1 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-1 focus:ring-blue-500"
+            />
+          </div>
+          
+          {/* Industry Categories */}
+{filteredIndustries.map((category) => (
+  <div key={category.category} className="mb-2">
+    <div className="text-xs font-semibold text-gray-500 px-2 py-1 uppercase tracking-wider">
+      {category.category}
+    </div>
+    {category.industries.map((industry) => {
+      // Check if this is the special "AI Jobs" category
+      const isAIJobs = industry === 'AI Jobs';
+      
+      return (
+        <label key={industry} className="flex items-center px-3 py-2 text-sm cursor-pointer hover:bg-blue-50">
+          <input
+            type="checkbox"
+            checked={selectedIndustries.includes(industry)}
+            onChange={() => {
+              if (isAIJobs) {
+                // Handle AI Jobs special selection
+                const aiRelatedKeywords = [
+                  'AI Jobs',
+                  'Artificial Intelligence',
+                  'Machine Learning',
+                  'Data Science',
+                  'AI Research',
+                  'Prompt Engineering',
+                  'LLM Development',
+                  'Computer Vision',
+                  'Natural Language Processing',
+                  'Deep Learning',
+                  'Neural Networks',
+                  'AI Engineer',
+                  'AI Developer',
+                  'ChatGPT',
+                  'OpenAI',
+                  'Perplexity',
+                  'Claude',
+                  'Gemini',
+                  'Bard'
+                ];
+                
+                // Check if AI Jobs is currently selected
+                const isCurrentlySelected = selectedIndustries.includes('AI Jobs');
+                
+                if (isCurrentlySelected) {
+                  // Remove all AI-related selections
+                  setSelectedIndustries(prev =>
+                    prev.filter(i => !aiRelatedKeywords.includes(i))
+                  );
+                } else {
+                  // Add AI Jobs and related keywords
+                  const newSelections = [...selectedIndustries];
+                  // Add AI Jobs checkbox
+                  newSelections.push('AI Jobs');
+                  // Add main AI categories
+                  newSelections.push('Artificial Intelligence', 'Machine Learning', 'Data Science');
+                  // Remove duplicates
+                  setSelectedIndustries([...new Set(newSelections)]);
+                }
+              } else {
+                // Normal checkbox behavior
+                setSelectedIndustries((prev) =>
+                  prev.includes(industry)
+                    ? prev.filter((i) => i !== industry)
+                    : [...prev, industry]
+                );
+                
+                // If unchecking an AI-related industry, also uncheck "AI Jobs" if all are unchecked
+                if (industry !== 'AI Jobs' && selectedIndustries.includes('AI Jobs')) {
+                  const aiKeywords = ['Artificial Intelligence', 'Machine Learning', 'Data Science'];
+                  const hasOtherAI = selectedIndustries.some(i => 
+                    i !== 'AI Jobs' && aiKeywords.includes(i)
+                  );
+                  if (!hasOtherAI) {
+                    setSelectedIndustries(prev => prev.filter(i => i !== 'AI Jobs'));
+                  }
+                }
+              }
+            }}
+            className="w-4 h-4 text-blue-600 rounded"
+          />
+          <span className={`ml-2 ${selectedIndustries.includes(industry) ? 'text-blue-600 font-medium' : 'text-gray-700'}`}>
+            {industry}
+            {isAIJobs}
+          </span>
+        </label>
+      );
+    })}
+  </div>
+))}
+          
+          {/* Clear Selection */}
+          {selectedIndustries.length > 0 && (
+            <div className="border-t border-gray-100 mt-2 pt-2">
+              <div
+                className="px-3 py-2 text-sm text-red-600 cursor-pointer hover:bg-red-50 rounded"
+                onClick={() => setSelectedIndustries([])}
+              >
+                Clear all selections
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+    )}
+  </div>
               {/* Work Location */}
               <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 flex-1 max-w-[180px] border border-gray-300">
                 <MapPin className="w-4 h-4 text-gray-400" />

@@ -4,7 +4,7 @@ const isAmplify = typeof window !== 'undefined' && window.location.hostname.incl
 
 // Use direct S3 URL with CORS proxy for Amplify, serverless function for Vercel
 const XML_FEED_URL = isAmplify 
-  ? 'https://api.allorigins.win/raw?url=' + encodeURIComponent('https://joveo-c08b42a8.s3-accelerate.amazonaws.com/1afd8eb1.xml')
+  ? 'https://api.allorigins.win/raw?url=' + encodeURIComponent('https://joveo-e30ca98e.s3-accelerate.amazonaws.com/6072781b.xml')
   : '/api/jobs';
 
 export interface XmlJob {

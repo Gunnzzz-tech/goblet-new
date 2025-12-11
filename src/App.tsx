@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
 import Layout from './components/Layout';
 import LandingPage from './pages/Landing';
 import JobListing from './components/JobListing';
@@ -10,18 +10,76 @@ import ReferAndEarn from './pages/ReferAndEarn';
 import AuthCallback from './components/AuthCallback';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { AuthProvider } from './lib/auth-context';
+import { useEffect } from 'react';
 
 const queryClient = new QueryClient();
+
+// GTM Pageview Tracker Component
+function GTMPageViewTracker() {
+  const location = useLocation();
+
+  useEffect(() => {
+    // Send pageview to GTM when route changes
+    if (window.dataLayer) {
+      window.dataLayer.push({
+        event: 'pageview',
+        page: {
+          url: location.pathname + location.search + location.hash,
+          title: document.title,
+        },
+      });
+    }
+    
+    // Update document title based on route (optional)
+    const updateTitle = () => {
+      let pageTitle = 'Job Portal';
+      
+      switch(location.pathname) {
+        case '/':
+          pageTitle = 'Job Listings | Job Portal';
+          break;
+        case '/about-us':
+          pageTitle = 'About Us | Job Portal';
+          break;
+        case '/pricing':
+          pageTitle = 'Pricing | Job Portal';
+          break;
+        case '/contact':
+          pageTitle = 'Contact Us | Job Portal';
+          break;
+        case '/refer':
+          pageTitle = 'Refer & Earn | Job Portal';
+          break;
+        case '/employer/dashboard':
+          pageTitle = 'Employer Dashboard | Job Portal';
+          break;
+        default:
+          if (location.pathname.startsWith('/jobs/')) {
+            pageTitle = 'Job Details | Job Portal';
+          }
+      }
+      
+      document.title = pageTitle;
+    };
+    
+    updateTitle();
+  }, [location]);
+
+  return null; // This component doesn't render anything
+}
 
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <AuthProvider>
         <div className="min-h-screen bg-background">
+          {/* GTM Pageview Tracker */}
+          <GTMPageViewTracker />
+          
           <Routes>
             <Route path="/" element={<Layout />}>
-              <Route index element={<LandingPage />} />
-              <Route path="jobs" element={<JobListing />} />
+              <Route index element={<JobListing />} />
+              <Route path="about-us" element={<LandingPage />} />
               <Route path="jobs/:slug" element={<JobDetails />} />
               <Route path="pricing" element={<PricingPage />} />
               <Route path="contact" element={<ContactPage />} />

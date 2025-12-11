@@ -16,7 +16,7 @@ module.exports = async (req: any, res: any) => {
     
     // Fetch the XML feed from the S3 bucket
     const xmlData = await new Promise((resolve, reject) => {
-      const url = 'https://joveo-c08b42a8.s3-accelerate.amazonaws.com/1afd8eb1.xml';
+      const url = 'https://joveo-e30ca98e.s3-accelerate.amazonaws.com/6072781b.xml';
       
       https.get(url, (response: any) => {
         console.log('Response status:', response.statusCode);

@@ -31,7 +31,7 @@ export default function Navbar() {
     <div className="flex justify-between h-16">
       {/* Logo on the left */}
       <div className="flex items-center">
-        <Link to="/" className="flex items-center">
+        <Link to="/about-us" className="flex items-center">
           <span className="text-2xl font-bold text-gray-900">joblet.ai</span>
         </Link>
       </div>
@@ -58,7 +58,7 @@ export default function Navbar() {
       >
         <div className="py-1">
           <Link
-            to="/jobs"
+            to="/"
             className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-primary"
             onClick={() => setShowJobsDropdown(false)}
           >
@@ -82,7 +82,7 @@ export default function Navbar() {
       Pricing
     </Link>
     <Link
-      to="/refer"
+      to="/"
       className="inline-flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-blue-700"
     >
       Blogs
@@ -115,7 +115,6 @@ export default function Navbar() {
               </span>
             </div>
             <button onClick={handleLogout} className="btn btn-outline-primary">
-              <LogOut className="h-4 w-4 mr-1" />
               Logout
             </button>
           </>

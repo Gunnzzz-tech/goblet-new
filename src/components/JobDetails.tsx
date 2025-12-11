@@ -211,7 +211,7 @@ export default function JobDetails() {
             </div>
 
             {/* Tags */}
-            <div className="card">
+            {/* <div className="card">
               <h3 className="text-lg font-semibold mb-4">Tags</h3>
               <div className="flex flex-wrap gap-2">
                 {job.category && (
@@ -225,7 +225,7 @@ export default function JobDetails() {
                   </span>
                 )}
               </div>
-            </div>
+            </div> */}
 
             {/* Apply Button */}
             <button onClick={handleApply} className="btn btn-primary w-full flex items-center justify-center gap-2">
