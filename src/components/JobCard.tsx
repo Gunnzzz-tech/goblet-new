@@ -112,20 +112,6 @@ export default function JobCard({ job, index }: JobCardProps) {
     } catch (e) {
       return dateString;
     }
-  };
-
-  const formattedDate = timeAgo(job.createdAt);
-
-  // Generate tags based on job title and type
-  const generateTags = (title: string, type?: string[]): string[] => {
-    const tags: string[] = [];
-    const lowerTitle = title.toLowerCase();
-
-    // Experience level tags
-    if (lowerTitle.includes('senior')) tags.push('Senior level');
-    else if (lowerTitle.includes('junior')) tags.push('Junior level');
-    else if (lowerTitle.includes('mid') || lowerTitle.includes('middle')) tags.push('Middle level');
-    else tags.push('Entry level');
 
     // Work schedule tags
     const schedules = ['Full time', 'Part time', 'Contract', 'Internship'];
