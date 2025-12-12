@@ -335,7 +335,7 @@ export default function JobListing() {
                   <Building className="w-4 h-4 text-gray-400" />
                   <input
                     type="text"
-                    placeholder="Industries"
+                    placeholder="Categories"
                     value={selectedIndustry}
                     readOnly
                     className="text-sm bg-transparent outline-none flex-1 cursor-pointer"
@@ -352,7 +352,7 @@ export default function JobListing() {
                         <Search className="absolute left-2 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
                         <input
                           type="text"
-                          placeholder="Search industries..."
+                          placeholder="Search categories..."
                           value={industrySearch}
                           onChange={(e) => setIndustrySearch(e.target.value)}
                           className="w-full pl-8 pr-3 py-1 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-1 focus:ring-blue-500"
