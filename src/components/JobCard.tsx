@@ -114,16 +114,7 @@ export default function JobCard({ job, index }: JobCardProps) {
     }
   };
 
-  const getFormattedDateString = (dateString: string) => {
-    try {
-      const date = new Date(dateString);
-      return date.toLocaleDateString('en-US', { day: 'numeric', month: 'short' });
-    } catch (e) {
-      return '';
-    }
-  };
-
-  const formattedDate = `${getFormattedDateString(job.createdAt)} • ${timeAgo(job.createdAt)}`;
+  const formattedDate = timeAgo(job.createdAt);
 
   // Generate tags based on job title and type
   const generateTags = (title: string, type?: string[]): string[] => {
