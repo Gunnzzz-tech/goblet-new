@@ -179,6 +179,32 @@ export default function JobListing() {
     });
   }, [allJobs, keyword, workLocation, experience, jobType, category, workSchedule]);
 
+  // Sort jobs
+  const sortedJobs = useMemo(() => {
+    // Create a copy to avoid mutating the original array
+    const jobsToSort = [...filteredJobs];
+
+    return jobsToSort.sort((a, b) => {
+      switch (sortBy) {
+        case 'newest':
+        case 'lastUpdated':
+          // Sort by createdAt descending
+          return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime();
+        case 'salaryHigh':
+          // Sort by salaryMax descending
+          return (b.salaryMax || 0) - (a.salaryMax || 0);
+        case 'salaryLow':
+          // Sort by salaryMin ascending
+          return (a.salaryMin || 0) - (b.salaryMin || 0);
+        case 'relevant':
+        default:
+          // For relevant, we could just keep default, or maybe prioritise exact matches if we had score.
+          // For now, keeping default order (often already loosely sorted or random)
+          return 0;
+      }
+    });
+  }, [filteredJobs, sortBy]);
+
   const toggleWorkSchedule = (schedule: string) => {
     setWorkSchedule((prev) =>
       prev.includes(schedule) ? prev.filter((s) => s !== schedule) : [...prev, schedule]
@@ -224,10 +250,10 @@ export default function JobListing() {
   };
 
   // Pagination
-  const totalPages = Math.ceil(filteredJobs.length / jobsPerPage);
+  const totalPages = Math.ceil(sortedJobs.length / jobsPerPage);
   const startIndex = (currentPage - 1) * jobsPerPage;
   const endIndex = startIndex + jobsPerPage;
-  const currentJobs = filteredJobs.slice(startIndex, endIndex);
+  const currentJobs = sortedJobs.slice(startIndex, endIndex);
 
 
 
