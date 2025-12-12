@@ -86,18 +86,35 @@ export default function JobCard({ job, index }: JobCardProps) {
     return `$${finalRate}/hr`;
   };
 
-  // Generate date (random dates within last 6 months)
-  const generateDate = (): string => {
-    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    const days = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15',
-      '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28'];
+  // Format date to "time ago" style
+  const timeAgo = (dateString: string) => {
+    try {
+      const date = new Date(dateString);
+      const now = new Date();
+      const seconds = Math.floor((now.getTime() - date.getTime()) / 1000);
 
-    const month = months[Math.floor(Math.random() * 6)]; // Last 6 months
-    const day = days[Math.floor(Math.random() * days.length)];
-    const year = '2023';
+      let interval = seconds / 31536000;
+      if (interval > 1) return Math.floor(interval) + " years ago";
 
-    return `${day} ${month}, ${year}`;
+      interval = seconds / 2592000;
+      if (interval > 1) return Math.floor(interval) + " months ago";
+
+      interval = seconds / 86400;
+      if (interval > 1) return Math.floor(interval) + " days ago";
+
+      interval = seconds / 3600;
+      if (interval > 1) return Math.floor(interval) + " hours ago";
+
+      interval = seconds / 60;
+      if (interval > 1) return Math.floor(interval) + " minutes ago";
+
+      return Math.floor(seconds) + " seconds ago";
+    } catch (e) {
+      return dateString;
+    }
   };
+
+  const formattedDate = timeAgo(job.createdAt);
 
   // Generate tags based on job title and type
   const generateTags = (title: string, type?: string[]): string[] => {
@@ -158,7 +175,7 @@ export default function JobCard({ job, index }: JobCardProps) {
   const backgroundColor = getJobColor(job.title, job.category);
   const logoColor = logoColors[index % logoColors.length];
   const logo = getCompanyLogo(job.company.name);
-  const date = generateDate();
+
   const rate = generateHourlyRate(job.title, job.company.name);
   // job.employmentType is string[] in Job, but old logic expected string or string[]? 
   // Let's adjust generateTags to accept string[]
@@ -175,7 +192,7 @@ export default function JobCard({ job, index }: JobCardProps) {
       {/* Header */}
       <div className="flex items-start justify-between mb-3">
         <div className="bg-white px-2 py-1 rounded-lg text-xs text-gray-700">
-          {date}
+          {formattedDate}
         </div>
         <button
           className="text-gray-700 hover:text-gray-900 z-10"
