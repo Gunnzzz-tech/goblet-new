@@ -265,13 +265,18 @@ class ApiClient {
     });
   }
 
-  // Fetch jobs from XML feed
+  // Fetch jobs from XML feed via serverless function
   async getJobsFromXMLFeed(): Promise<ApiResponse<{ jobs: Job[]; pagination: any }>> {
     try {
-      const response = await fetch(XML_FEED_URL, {
+      // Call the serverless function instead of fetching XML directly
+      const apiUrl = window.location.hostname === 'localhost' 
+        ? 'http://localhost:3000/api/jobs'
+        : '/api/jobs';
+      
+      const response = await fetch(apiUrl, {
         method: 'GET',
         headers: {
-          'Accept': 'application/xml, text/xml',
+          'Accept': 'application/json',
         },
       });
 
@@ -280,106 +285,30 @@ class ApiClient {
           success: false,
           error: {
             code: 'FETCH_ERROR',
-            message: 'Failed to fetch XML feed',
+            message: `Failed to fetch jobs: ${response.status} ${response.statusText}`,
           },
         };
       }
 
-      const xmlText = await response.text();
-      const parser = new DOMParser();
-      const xmlDoc = parser.parseFromString(xmlText, 'text/xml');
-
-      // Check for parsing errors
-      const parserError = xmlDoc.querySelector('parsererror');
-      if (parserError) {
+      const result = await response.json();
+      
+      if (!result.success) {
         return {
           success: false,
           error: {
-            code: 'PARSE_ERROR',
-            message: 'Failed to parse XML feed',
+            code: 'API_ERROR',
+            message: result.message || 'Failed to fetch jobs',
           },
         };
       }
 
-      // Parse jobs from XML
-      const jobElements = xmlDoc.querySelectorAll('job');
-      const jobs: Job[] = Array.from(jobElements).map((jobEl) => {
-        const getTextContent = (tagName: string): string => {
-          return jobEl.querySelector(tagName)?.textContent?.trim() || '';
-        };
-
-        const id = getTextContent('referencenumber') || getTextContent('id') || Math.random().toString(36).substr(2, 9);
-        const title = getTextContent('title');
-        const company = getTextContent('company');
-        const city = getTextContent('city');
-        const state = getTextContent('state');
-        const country = getTextContent('country');
-        const location = [city, state, country].filter(Boolean).join(', ') || getTextContent('location');
-        const description = getTextContent('description');
-        const jobtype = getTextContent('jobtype') || getTextContent('employmenttype');
-        const category = getTextContent('category') || getTextContent('jobcategory');
-        const url = getTextContent('url');
-        const date = getTextContent('date') || getTextContent('pubdate');
-        const salary = getTextContent('salary');
-        const experience = getTextContent('experience') || getTextContent('experiencelevel');
-
-        // Parse salary range
-        let salaryMin = 0;
-        let salaryMax = 0;
-        if (salary) {
-          const salaryMatch = salary.match(/(\d+(?:,\d+)?(?:\.\d+)?)\s*-?\s*(\d+(?:,\d+)?(?:\.\d+)?)?/);
-          if (salaryMatch) {
-            salaryMin = parseFloat(salaryMatch[1].replace(/,/g, ''));
-            salaryMax = salaryMatch[2] ? parseFloat(salaryMatch[2].replace(/,/g, '')) : salaryMin;
-          }
-        }
-
-        return {
-          id,
-          title,
-          slug: title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-          description,
-          requirements: description, // Using description as requirements for now
-          responsibilities: description,
-          role: category || 'General',
-          category: category || 'Other',
-          location,
-          isRemote: location.toLowerCase().includes('remote') || jobtype?.toLowerCase().includes('remote'),
-          workSchedule: [jobtype || 'Full-time'],
-          employmentType: [jobtype || 'Full-time'],
-          experienceLevel: experience || 'Entry Level',
-          salaryMin,
-          salaryMax,
-          salaryType: 'yearly',
-          status: 'ACTIVE',
-          company: {
-            id: company.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-            name: company,
-            logo: undefined,
-            industry: category,
-          },
-          createdAt: date || new Date().toISOString(),
-        };
-      });
-
-      return {
-        success: true,
-        data: {
-          jobs,
-          pagination: {
-            total: jobs.length,
-            page: 1,
-            limit: jobs.length,
-            totalPages: 1,
-          },
-        },
-      };
+      return result;
     } catch (error) {
       return {
         success: false,
         error: {
           code: 'NETWORK_ERROR',
-          message: error instanceof Error ? error.message : 'Failed to fetch XML feed',
+          message: error instanceof Error ? error.message : 'Failed to fetch jobs',
         },
       };
     }
