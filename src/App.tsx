@@ -11,6 +11,7 @@ import AuthCallback from './components/AuthCallback';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { AuthProvider } from './lib/auth-context';
 import { useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 const queryClient = new QueryClient();
 
@@ -29,12 +30,12 @@ function GTMPageViewTracker() {
         },
       });
     }
-    
+
     // Update document title based on route (optional)
     const updateTitle = () => {
       let pageTitle = 'Job Portal';
-      
-      switch(location.pathname) {
+
+      switch (location.pathname) {
         case '/':
           pageTitle = 'Job Listings | Job Portal';
           break;
@@ -58,10 +59,10 @@ function GTMPageViewTracker() {
             pageTitle = 'Job Details | Job Portal';
           }
       }
-      
+
       document.title = pageTitle;
     };
-    
+
     updateTitle();
   }, [location]);
 
@@ -75,7 +76,8 @@ function App() {
         <div className="min-h-screen bg-background">
           {/* GTM Pageview Tracker */}
           <GTMPageViewTracker />
-          
+          <Analytics />
+
           <Routes>
             <Route path="/" element={<Layout />}>
               <Route index element={<JobListing />} />
