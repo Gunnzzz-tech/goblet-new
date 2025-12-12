@@ -2,13 +2,14 @@ import React, { useState, useEffect } from 'react';
 import { useParams, useLocation, Link } from 'react-router-dom';
 import { MapPin, Briefcase, Building2, Calendar, ExternalLink } from 'lucide-react';
 import { JobFeedService, XmlJob } from '../lib/jobFeed';
+import { Job } from '../lib/api';
 import { useAuth } from '../lib/auth-context';
 import AuthModal from './AuthModal';
 
 export default function JobDetails() {
   const { id } = useParams<{ id: string }>();
   const location = useLocation();
-  const [job, setJob] = useState<XmlJob | null>(location.state?.job || null);
+  const [job, setJob] = useState<XmlJob | Job | null>(location.state?.job || null);
   const [loading, setLoading] = useState(!location.state?.job);
   const [showAuthModal, setShowAuthModal] = useState(false);
   const { isAuthenticated } = useAuth();
@@ -16,7 +17,7 @@ export default function JobDetails() {
   useEffect(() => {
     const fetchJob = async () => {
       if (job) return; // Already have job from state
-      
+
       setLoading(true);
       try {
         const jobs = await JobFeedService.fetchJobs();
@@ -34,35 +35,57 @@ export default function JobDetails() {
     fetchJob();
   }, [id]);
 
+  const getApplyUrl = (j: XmlJob | Job) => {
+    if ('applyUrl' in j) return j.applyUrl;
+    // For Job type from api.ts, I added applyUrl, so it should be there.
+    // If not, maybe externalUrl if I had kept it.
+    // But XmlJob has applyUrl. Job has define applyUrl?.
+    return (j as any).applyUrl || (j as any).externalUrl || '';
+  };
+
+  const jobApplyUrl = job ? getApplyUrl(job) : '';
+
   const handleApply = () => {
-    if (!job?.applyUrl) return;
-    
+    if (!jobApplyUrl) return;
+
     if (!isAuthenticated) {
       setShowAuthModal(true);
       return;
     }
-    
+
     // Open external apply URL
-    window.open(job.applyUrl, '_blank', 'noopener,noreferrer');
+    window.open(jobApplyUrl, '_blank', 'noopener,noreferrer');
   };
 
-  const stripHtml = (html: string) => {
-    const tmp = document.createElement('DIV');
-    tmp.innerHTML = html;
-    return tmp.textContent || tmp.innerText || '';
-  };
+
 
   const formatDate = (dateStr: string) => {
     try {
       const date = new Date(dateStr);
-      return date.toLocaleDateString('en-US', { 
-        year: 'numeric', 
-        month: 'long', 
-        day: 'numeric' 
+      return date.toLocaleDateString('en-US', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
       });
     } catch {
       return dateStr;
     }
+  };
+
+  const getCompanyName = (j: XmlJob | Job) => {
+    if (typeof j.company === 'string') return j.company;
+    return j.company.name;
+  };
+
+  const getJobType = (j: XmlJob | Job) => {
+    if ('type' in j) return j.type;
+    // Job has employmentType string[]
+    return (j as Job).employmentType?.[0] || '';
+  };
+
+  const getJobDate = (j: XmlJob | Job) => {
+    if ('date' in j) return j.date;
+    return (j as Job).createdAt;
   };
 
   if (loading) {
@@ -90,6 +113,10 @@ export default function JobDetails() {
     );
   }
 
+  const companyName = getCompanyName(job);
+  const jobType = getJobType(job);
+  const jobDate = getJobDate(job);
+
   return (
     <div className="min-h-screen bg-background py-8">
       <div className="container mx-auto px-4 max-w-5xl">
@@ -106,7 +133,7 @@ export default function JobDetails() {
               <div className="flex flex-wrap items-center gap-4 text-secondary mb-4">
                 <div className="flex items-center gap-1">
                   <Building2 className="h-5 w-5" />
-                  <span className="font-medium">{job.company}</span>
+                  <span className="font-medium">{companyName}</span>
                 </div>
                 {job.location && (
                   <div className="flex items-center gap-1">
@@ -114,22 +141,23 @@ export default function JobDetails() {
                     <span>{job.location}</span>
                   </div>
                 )}
-                {job.type && (
+                {jobType && (
                   <div className="flex items-center gap-1">
                     <Briefcase className="h-5 w-5" />
-                    <span>{job.type}</span>
+                    <span>{jobType}</span>
                   </div>
                 )}
               </div>
 
               <div className="flex flex-wrap items-center gap-4 text-sm text-gray-600">
-                {job.date && (
+                {jobDate && (
                   <div className="flex items-center gap-1">
                     <Calendar className="h-4 w-4" />
-                    <span>Posted: {formatDate(job.date)}</span>
+                    <span>Posted: {formatDate(jobDate)}</span>
                   </div>
                 )}
-                {job.modifiedDate && (
+                {/* Modified Date only exists in XmlJob */}
+                {'modifiedDate' in job && job.modifiedDate && (
                   <div className="flex items-center gap-1">
                     <Calendar className="h-4 w-4" />
                     <span>Updated: {formatDate(job.modifiedDate)}</span>
@@ -152,7 +180,7 @@ export default function JobDetails() {
             {/* Job Description */}
             <div className="card">
               <h2 className="text-xl font-semibold mb-4">Job Description</h2>
-              <div 
+              <div
                 className="prose max-w-none text-gray-700"
                 dangerouslySetInnerHTML={{ __html: job.description }}
               />
@@ -165,10 +193,10 @@ export default function JobDetails() {
             <div className="card">
               <h3 className="text-lg font-semibold mb-4">Job Details</h3>
               <div className="space-y-3 text-sm">
-                {job.company && (
+                {companyName && (
                   <div>
                     <span className="font-medium text-gray-700">Company:</span>
-                    <span className="ml-2 text-gray-600">{job.company}</span>
+                    <span className="ml-2 text-gray-600">{companyName}</span>
                   </div>
                 )}
                 {job.category && (
@@ -177,31 +205,32 @@ export default function JobDetails() {
                     <span className="ml-2 text-gray-600">{job.category}</span>
                   </div>
                 )}
-                {job.type && (
+                {jobType && (
                   <div>
                     <span className="font-medium text-gray-700">Employment Type:</span>
-                    <span className="ml-2 text-gray-600">{job.type}</span>
+                    <span className="ml-2 text-gray-600">{jobType}</span>
                   </div>
                 )}
-                {job.city && (
+                {/* Specific XmlJob fields that might not be in Job, check for existence */}
+                {'city' in job && job.city && (
                   <div>
                     <span className="font-medium text-gray-700">City:</span>
                     <span className="ml-2 text-gray-600">{job.city}</span>
                   </div>
                 )}
-                {job.state && (
+                {'state' in job && job.state && (
                   <div>
                     <span className="font-medium text-gray-700">State:</span>
                     <span className="ml-2 text-gray-600">{job.state}</span>
                   </div>
                 )}
-                {job.country && (
+                {'country' in job && job.country && (
                   <div>
                     <span className="font-medium text-gray-700">Country:</span>
                     <span className="ml-2 text-gray-600">{job.country}</span>
                   </div>
                 )}
-                {job.postalCode && (
+                {'postalCode' in job && job.postalCode && (
                   <div>
                     <span className="font-medium text-gray-700">Postal Code:</span>
                     <span className="ml-2 text-gray-600">{job.postalCode}</span>
@@ -210,26 +239,9 @@ export default function JobDetails() {
               </div>
             </div>
 
-            {/* Tags */}
-            {/* <div className="card">
-              <h3 className="text-lg font-semibold mb-4">Tags</h3>
-              <div className="flex flex-wrap gap-2">
-                {job.category && (
-                  <span className="px-3 py-1 bg-accent/10 text-accent text-sm rounded">
-                    {job.category}
-                  </span>
-                )}
-                {job.type && (
-                  <span className="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded">
-                    {job.type}
-                  </span>
-                )}
-              </div>
-            </div> */}
-
             {/* Apply Button */}
             <button onClick={handleApply} className="btn btn-primary w-full flex items-center justify-center gap-2">
-              Apply 
+              Apply
               <ExternalLink className="h-4 w-4" />
             </button>
           </div>

@@ -1,11 +1,12 @@
+
 import React from 'react';
 import { Bookmark, ExternalLink } from 'lucide-react';
-import { XmlJob } from '../lib/jobFeed';
+import { Job } from '../lib/api';
 import { getJobColor } from '../lib/colorUtils';
 import { gtm } from '../lib/gtm';
 
 interface JobCardProps {
-  job: XmlJob;
+  job: Job;
   index: number;
 }
 
@@ -39,13 +40,14 @@ export default function JobCard({ job, index }: JobCardProps) {
       'spotify': '♪',
       'stripe': 'S',
       'shopify': '🛍️',
+      'pinterest': 'P',
     };
 
     const lowerName = companyName.toLowerCase();
     for (const [key, logo] of Object.entries(companyLogos)) {
       if (lowerName.includes(key)) return logo;
     }
-    
+
     // Return first letter if no match
     return companyName.charAt(0).toUpperCase();
   };
@@ -87,58 +89,59 @@ export default function JobCard({ job, index }: JobCardProps) {
   // Generate date (random dates within last 6 months)
   const generateDate = (): string => {
     const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    const days = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', 
-                  '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28'];
-    
+    const days = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15',
+      '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28'];
+
     const month = months[Math.floor(Math.random() * 6)]; // Last 6 months
     const day = days[Math.floor(Math.random() * days.length)];
     const year = '2023';
-    
+
     return `${day} ${month}, ${year}`;
   };
 
   // Generate tags based on job title and type
-  const generateTags = (title: string, type?: string): string[] => {
+  const generateTags = (title: string, type?: string[]): string[] => {
     const tags: string[] = [];
     const lowerTitle = title.toLowerCase();
-    
+
     // Experience level tags
     if (lowerTitle.includes('senior')) tags.push('Senior level');
     else if (lowerTitle.includes('junior')) tags.push('Junior level');
     else if (lowerTitle.includes('mid') || lowerTitle.includes('middle')) tags.push('Middle level');
     else tags.push('Entry level');
-    
+
     // Work schedule tags
     const schedules = ['Full time', 'Part time', 'Contract', 'Internship'];
     tags.push(schedules[Math.floor(Math.random() * schedules.length)]);
-    
+
     // Work type tags
     const workTypes = ['Distant', 'On-site', 'Hybrid'];
     tags.push(workTypes[Math.floor(Math.random() * workTypes.length)]);
-    
+
     // Additional tags based on type
-    if (type) {
-      if (type.toLowerCase().includes('project')) tags.push('Project work');
-      if (type.toLowerCase().includes('flex')) tags.push('Flexible schedule');
+    if (type && type.length > 0) {
+      const typeStr = type[0].toLowerCase();
+      if (typeStr.includes('project')) tags.push('Project work');
+      if (typeStr.includes('flex')) tags.push('Flexible schedule');
     }
-    
+
     // Add shift work randomly
     if (Math.random() > 0.7) tags.push('Shift work');
-    
+
     return tags.slice(0, 4); // Limit to 4 tags
   };
 
   // Handle apply button click
   const handleApply = (e: React.MouseEvent) => {
     e.stopPropagation();
-    
+
     if (!job.applyUrl || job.applyUrl.trim() === '') {
       return;
     }
-    
+
     // Track the apply event
-    gtm.trackJobApply(job.id, job.title, job.company);
-    
+    gtm.trackJobApply(job.id, job.title, job.company.name);
+
     // Open external apply URL
     window.open(job.applyUrl, '_blank', 'noopener,noreferrer');
   };
@@ -154,15 +157,17 @@ export default function JobCard({ job, index }: JobCardProps) {
   // Get the data for display
   const backgroundColor = getJobColor(job.title, job.category);
   const logoColor = logoColors[index % logoColors.length];
-  const logo = getCompanyLogo(job.company);
+  const logo = getCompanyLogo(job.company.name);
   const date = generateDate();
-  const rate = generateHourlyRate(job.title, job.company);
-  const tags = generateTags(job.title, job.type);
+  const rate = generateHourlyRate(job.title, job.company.name);
+  // job.employmentType is string[] in Job, but old logic expected string or string[]? 
+  // Let's adjust generateTags to accept string[]
+  const tags = generateTags(job.title, job.employmentType);
   const isBookmarked = Math.random() > 0.8; // Random bookmarks
   const hasApplyUrl = job.applyUrl && job.applyUrl.trim() !== '';
 
   return (
-    <div 
+    <div
       className="rounded-3xl p-4 relative border border-gray-300 h-full hover:shadow-lg transition-shadow duration-200"
       style={{ backgroundColor }}
       onClick={handleCardClick}
@@ -172,7 +177,7 @@ export default function JobCard({ job, index }: JobCardProps) {
         <div className="bg-white px-2 py-1 rounded-lg text-xs text-gray-700">
           {date}
         </div>
-        <button 
+        <button
           className="text-gray-700 hover:text-gray-900 z-10"
           onClick={(e) => {
             e.stopPropagation();
@@ -186,9 +191,9 @@ export default function JobCard({ job, index }: JobCardProps) {
 
       {/* Company and Title */}
       <div className="mb-3">
-        <div className="text-xs text-gray-700 mb-1">{job.company}</div>
+        <div className="text-xs text-gray-700 mb-1">{job.company.name}</div>
         <h3 className="text-sm text-gray-900 mb-3 line-clamp-3 h-10">{job.title}</h3>
-        
+
         {/* Company Logo */}
         <div className="absolute right-2 top-3">
           <div className="w-10 h-10 bg-black rounded-full flex items-center justify-center">
@@ -202,7 +207,7 @@ export default function JobCard({ job, index }: JobCardProps) {
       {/* Tags */}
       <div className="flex flex-wrap gap-1.5 mb-4 min-h-[20px]">
         {tags.map((tag, tagIndex) => (
-          <span 
+          <span
             key={tagIndex}
             className="bg-white bg-opacity-60 px-2 py-0.5 rounded-full text-xs text-gray-700"
           >
@@ -213,27 +218,27 @@ export default function JobCard({ job, index }: JobCardProps) {
 
       {/* Footer */}
       <div className="flex items-center justify-between pt-2 border-t border-gray-300 border-opacity-30">
-  <div className="min-w-0 flex-1 pr-2"> {/* Added min-w-0 and pr-2 for spacing */}
-    <div className="text-gray-900 text-base mb-0.5">{rate}</div>
-    <div className="text-gray-600 text-xs line-clamp-2">{job.location || 'Remote'}</div>
-  </div>
-  <div className="flex-shrink-0"> {/* Wrapper with flex-shrink-0 */}
-    <button
-      onClick={handleApply}
-      disabled={!hasApplyUrl}
-      className={`
+        <div className="min-w-0 flex-1 pr-2"> {/* Added min-w-0 and pr-2 for spacing */}
+          <div className="text-gray-900 text-base mb-0.5">{rate}</div>
+          <div className="text-gray-600 text-xs line-clamp-2">{job.location || 'Remote'}</div>
+        </div>
+        <div className="flex-shrink-0"> {/* Wrapper with flex-shrink-0 */}
+          <button
+            onClick={handleApply}
+            disabled={!hasApplyUrl}
+            className={`
         flex items-center justify-center gap-1 px-2 py-1.5 rounded-full text-sm transition-colors whitespace-nowrap
-        ${hasApplyUrl 
-          ? 'bg-black hover:bg-black text-white' 
-          : 'bg-gray-400 text-gray-200 cursor-not-allowed'
-        }
+        ${hasApplyUrl
+                ? 'bg-black hover:bg-black text-white'
+                : 'bg-gray-400 text-gray-200 cursor-not-allowed'
+              }
       `}
-    >
-      {hasApplyUrl ? 'Apply Now' : 'No Apply Link'}
-      {hasApplyUrl && <ExternalLink className="h-2 w-2 flex-shrink-0" />}
-    </button>
-  </div>
-</div>
+          >
+            {hasApplyUrl ? 'Apply Now' : 'No Apply Link'}
+            {hasApplyUrl && <ExternalLink className="h-2 w-2 flex-shrink-0" />}
+          </button>
+        </div>
+      </div>
     </div>
   );
 }

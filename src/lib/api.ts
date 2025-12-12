@@ -36,6 +36,7 @@ export interface Job {
     industry?: string;
   };
   createdAt: string;
+  applyUrl?: string;
 }
 
 export interface User {
@@ -71,7 +72,7 @@ class ApiClient {
     options: RequestInit = {}
   ): Promise<ApiResponse<T>> {
     const token = localStorage.getItem('token');
-    
+
     const headers: HeadersInit = {
       'Content-Type': 'application/json',
       ...options.headers,
@@ -88,7 +89,7 @@ class ApiClient {
       });
 
       const data = await response.json();
-      
+
       if (!response.ok) {
         return {
           success: false,
@@ -265,49 +266,120 @@ class ApiClient {
     });
   }
 
-  // Fetch jobs from XML feed via serverless function
   async getJobsFromXMLFeed(): Promise<ApiResponse<{ jobs: Job[]; pagination: any }>> {
     try {
-      // Call the serverless function instead of fetching XML directly
-      const apiUrl = window.location.hostname === 'localhost' 
-        ? 'http://localhost:3000/api/jobs'
-        : '/api/jobs';
-      
+      // Use the proxy path configured in vite.config.ts
+      const apiUrl = '/api/jobs';
+
+      console.log('Fetching XML feed from:', apiUrl);
       const response = await fetch(apiUrl, {
         method: 'GET',
         headers: {
-          'Accept': 'application/json',
+          'Accept': 'application/xml, text/xml, */*',
         },
       });
 
       if (!response.ok) {
-        return {
-          success: false,
-          error: {
-            code: 'FETCH_ERROR',
-            message: `Failed to fetch jobs: ${response.status} ${response.statusText}`,
-          },
-        };
+        throw new Error(`Failed to fetch XML: ${response.status} ${response.statusText}`);
       }
 
-      const result = await response.json();
-      
-      if (!result.success) {
-        return {
-          success: false,
-          error: {
-            code: 'API_ERROR',
-            message: result.message || 'Failed to fetch jobs',
-          },
-        };
-      }
+      const xmlText = await response.text();
+      // console.log('XML fetched, length:', xmlText.length); // Debug log
 
-      return result;
+      // Parse XML in the browser
+      const parser = new DOMParser();
+      const xmlDoc = parser.parseFromString(xmlText, 'text/xml');
+
+      const jobElements = xmlDoc.getElementsByTagName('job');
+      // console.log(`Found ${jobElements.length} jobs in XML`); // Debug log
+
+      const jobs: Job[] = [];
+      const getTagValue = (parent: Element, tagName: string): string => {
+        const element = parent.getElementsByTagName(tagName)[0];
+        return element?.textContent?.trim() || '';
+      };
+
+      Array.from(jobElements).forEach((jobEl, index) => {
+        try {
+          const id = getTagValue(jobEl, 'referencenumber') || getTagValue(jobEl, 'id') || `job-${index}`;
+          const title = getTagValue(jobEl, 'title');
+          const company = getTagValue(jobEl, 'company');
+          const city = getTagValue(jobEl, 'city');
+          const state = getTagValue(jobEl, 'state');
+          const country = getTagValue(jobEl, 'country');
+          const description = getTagValue(jobEl, 'description');
+          const jobType = getTagValue(jobEl, 'jobtype');
+          const category = getTagValue(jobEl, 'category');
+          const salary = getTagValue(jobEl, 'salary');
+          const experience = getTagValue(jobEl, 'experience');
+          const url = getTagValue(jobEl, 'url');
+          const date = getTagValue(jobEl, 'date');
+
+          // Build location string
+          const locationParts = [city, state, country].filter(Boolean);
+          const location = locationParts.join(', ') || 'Remote';
+
+          // Parse salary
+          let salaryMin = 0, salaryMax = 0;
+          if (salary) {
+            const salaryMatch = salary.match(/(\d+(?:,\d+)?(?:\.\d+)?)\s*-?\s*(\d+(?:,\d+)?(?:\.\d+)?)?/);
+            if (salaryMatch) {
+              salaryMin = parseFloat(salaryMatch[1].replace(/,/g, ''));
+              salaryMax = salaryMatch[2] ? parseFloat(salaryMatch[2].replace(/,/g, '')) : salaryMin;
+            }
+          }
+
+          const job: Job = {
+            id,
+            title: title || 'No Title',
+            slug: id, // generating slug from id for now
+            description: description || '',
+            requirements: '', // XML doesn't seem to have explicit requirements field separate from description usually
+            responsibilities: '',
+            role: title,
+            category: category || 'General',
+            location,
+            isRemote: location.toLowerCase().includes('remote') || description.toLowerCase().includes('remote'),
+            workSchedule: jobType ? [jobType] : [],
+            employmentType: jobType ? [jobType] : [],
+            experienceLevel: experience || 'Not specified',
+            salaryMin,
+            salaryMax,
+            salaryType: 'yearly', // Default assumption, could parse more
+            status: 'active',
+            company: {
+              id: `comp-${index}`,
+              name: company || 'Unknown Company',
+              logo: `https://ui-avatars.com/api/?name=${encodeURIComponent(company || 'Unknown')}&background=random`,
+              industry: category
+            },
+            createdAt: date || new Date().toISOString(),
+            applyUrl: url || ''
+          };
+
+          jobs.push(job);
+        } catch (err) {
+          console.warn('Error parsing individual job:', err);
+        }
+      });
+
+      return {
+        success: true,
+        data: {
+          jobs,
+          pagination: {
+            total: jobs.length,
+            page: 1,
+            limit: jobs.length
+          }
+        }
+      };
     } catch (error) {
+      console.error('Error fetching/parsing XML feed:', error);
       return {
         success: false,
         error: {
-          code: 'NETWORK_ERROR',
+          code: 'FETCH_ERROR',
           message: error instanceof Error ? error.message : 'Failed to fetch jobs',
         },
       };
