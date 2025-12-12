@@ -1,14 +1,15 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
 import { Search, Loader2, MapPin, Briefcase, Building, Calendar, ChevronDown, SlidersHorizontal, X, LogOut } from 'lucide-react';
-import { JobFeedService, XmlJob } from '../lib/jobFeed';
+import { api, Job } from '../lib/api';
 import JobCard from './JobCard';
 import { gtm } from '../lib/gtm';
 import { Menu, Transition } from '@headlessui/react'
+
 export default function JobListing() {
   const [searchParams, setSearchParams] = useSearchParams();
   const navigate = useNavigate();
-  const [allJobs, setAllJobs] = useState<XmlJob[]>([]);
+  const [allJobs, setAllJobs] = useState<Job[]>([]);
   const [loading, setLoading] = useState(true);
   const [keyword, setKeyword] = useState(searchParams.get('keyword') || '');
   const [workLocation, setWorkLocation] = useState(searchParams.get('location') || '');
@@ -128,8 +129,12 @@ useEffect(() => {
   const fetchJobs = async () => {
     setLoading(true);
     try {
-      const jobs = await JobFeedService.fetchJobs();
-      setAllJobs(jobs);
+      const response = await api.getJobsFromXMLFeed();
+      if (response.success && response.data) {
+        setAllJobs(response.data.jobs);
+      } else {
+        console.error('Failed to fetch jobs:', response.error);
+      }
     } catch (error) {
       console.error('Failed to fetch jobs:', error);
     } finally {
@@ -143,7 +148,8 @@ useEffect(() => {
       // Keyword filter
       const matchesKeyword = !keyword || 
         job.title.toLowerCase().includes(keyword.toLowerCase()) ||
-        job.company.toLowerCase().includes(keyword.toLowerCase());
+        job.company.name.toLowerCase().includes(keyword.toLowerCase()) ||
+        job.description?.toLowerCase().includes(keyword.toLowerCase());
 
       // Location filter
       const matchesLocation = !workLocation || 
@@ -151,19 +157,22 @@ useEffect(() => {
 
       // Experience filter
       const matchesExperience = !experience || 
+        job.experienceLevel?.toLowerCase().includes(experience.toLowerCase()) ||
         job.title.toLowerCase().includes(experience.toLowerCase());
 
       // Job type filter
       const matchesJobType = !jobType || 
-        job.type?.toLowerCase().includes(jobType.toLowerCase());
+        job.employmentType?.some(type => type.toLowerCase().includes(jobType.toLowerCase()));
 
       // Category filter
       const matchesCategory = !category || 
         job.category?.toLowerCase().includes(category.toLowerCase());
 
-      // Work schedule filter (if we add this data to XML jobs)
+      // Work schedule filter
       const matchesWorkSchedule = workSchedule.length === 0 || 
-        workSchedule.some(schedule => job.type?.toLowerCase().includes(schedule.toLowerCase()));
+        workSchedule.some(schedule => 
+          job.workSchedule?.some(ws => ws.toLowerCase().includes(schedule.toLowerCase()))
+        );
 
       return matchesKeyword && matchesLocation && matchesExperience && 
              matchesJobType && matchesCategory && matchesWorkSchedule;
