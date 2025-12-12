@@ -296,8 +296,28 @@ class ApiClient {
 
 
 
+  private cachedJobs: Job[] = [];
+  private lastFetchTime: number = 0;
+  private readonly CACHE_DURATION = 5 * 60 * 1000; // 5 minutes cache
+
   async getJobsFromXMLFeed(): Promise<ApiResponse<{ jobs: Job[]; pagination: any }>> {
     try {
+      // Check cache first
+      if (this.cachedJobs.length > 0 && (Date.now() - this.lastFetchTime < this.CACHE_DURATION)) {
+        console.log('Returning cached jobs');
+        return {
+          success: true,
+          data: {
+            jobs: this.cachedJobs,
+            pagination: {
+              total: this.cachedJobs.length,
+              page: 1,
+              limit: this.cachedJobs.length
+            }
+          }
+        };
+      }
+
       // Use the proxy path configured in vite.config.ts
       const apiUrl = '/api/jobs';
 
@@ -393,6 +413,10 @@ class ApiClient {
           console.warn('Error parsing individual job:', err);
         }
       });
+
+      // Update Cache
+      this.cachedJobs = jobs;
+      this.lastFetchTime = Date.now();
 
       return {
         success: true,
