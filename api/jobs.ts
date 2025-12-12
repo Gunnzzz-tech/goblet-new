@@ -1,6 +1,6 @@
-import fetch from 'node-fetch';
+import type { VercelRequest, VercelResponse } from '@vercel/node';
 
-export default async function handler(req: any, res: any) {
+export default async function handler(req: VercelRequest, res: VercelResponse) {
   // Set CORS headers
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
@@ -33,7 +33,7 @@ export default async function handler(req: any, res: any) {
     const jobMatches = xmlText.match(/<job>[\s\S]*?<\/job>/g) || [];
     console.log('Found jobs:', jobMatches.length);
     
-    jobMatches.forEach((jobXml, index) => {
+    jobMatches.forEach((jobXml: string, index: number) => {
       try {
         const getTagValue = (tag: string, xml: string): string => {
           const regex = new RegExp(`<${tag}[^>]*><!\\[CDATA\\[([\\s\\S]*?)\\]\\]><\\/${tag}>|<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'i');
