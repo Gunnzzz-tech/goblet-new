@@ -112,9 +112,9 @@ export default function JobDetails() {
 
         {/* Header Card */}
         <div className="card mb-6">
-          <div className="flex items-start gap-6">
-            <div className="flex-1">
-              <h1 className="text-3xl font-bold text-primary mb-2">{job.title}</h1>
+          <div className="flex flex-col md:flex-row items-start gap-6">
+            <div className="flex-1 w-full">
+              <h1 className="text-2xl md:text-3xl font-bold text-primary mb-2">{job.title}</h1>
               <div className="flex flex-wrap items-center gap-4 text-secondary mb-4">
                 <div className="flex items-center gap-1">
                   <Building2 className="h-5 w-5" />
@@ -149,8 +149,8 @@ export default function JobDetails() {
                 )}
               </div>
             </div>
-            <div>
-              <button onClick={handleApply} className="btn btn-primary px-8 flex items-center gap-2">
+            <div className="w-full md:w-auto mt-4 md:mt-0">
+              <button onClick={handleApply} className="btn btn-primary w-full md:w-auto px-8 flex items-center justify-center gap-2">
                 Apply Now
                 <ExternalLink className="h-4 w-4" />
               </button>

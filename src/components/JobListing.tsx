@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
-import { Search, Loader2, MapPin, Briefcase, Building, Calendar, ChevronDown } from 'lucide-react';
+import { Search, Loader2, MapPin, Briefcase, Building, Calendar, ChevronDown, Filter, X } from 'lucide-react';
 import { api, Job } from '../lib/api';
 import JobCard from './JobCard';
 import { gtm } from '../lib/gtm';
@@ -32,6 +32,7 @@ export default function JobListing() {
   // State for industries filter
   const [selectedIndustry, setSelectedIndustry] = useState('');
   const [showIndustries, setShowIndustries] = useState(false);
+  const [showMobileFilters, setShowMobileFilters] = useState(false);
   const [industrySearch, setIndustrySearch] = useState('');
   const [selectedIndustries, setSelectedIndustries] = useState<string[]>([]);
 
@@ -263,10 +264,10 @@ export default function JobListing() {
 
   return (
     <div className="min-h-screen bg-gray-50 py-6">
-      <div className="max-w-[1400px] mx-auto px-6">
-        {/* Search Bar */}
+      <div className="max-w-[1400px] mx-auto px-4 md:px-6">
+        {/* Search Bar & Mobile Filter Toggle */}
         <form onSubmit={handleSearch} className="mb-6">
-          <div className="flex gap-4">
+          <div className="flex flex-col md:flex-row gap-4">
             <div className="flex-1 relative">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" />
               <input
@@ -277,15 +278,25 @@ export default function JobListing() {
                 className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
-            <button type="submit" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-medium transition-colors">
-              Search
-            </button>
+            <div className="flex gap-2">
+              <button
+                type="button"
+                onClick={() => setShowMobileFilters(true)}
+                className="lg:hidden flex items-center justify-center gap-2 px-4 py-3 bg-white border border-gray-300 rounded-lg text-gray-700 font-medium hover:bg-gray-50"
+              >
+                <Filter className="h-5 w-5" />
+                Filters
+              </button>
+              <button type="submit" className="flex-1 md:flex-none bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-medium transition-colors">
+                Search
+              </button>
+            </div>
           </div>
         </form>
 
-        <div className="flex gap-6">
-          {/* Sidebar Filters */}
-          <div className="w-64 flex-shrink-0">
+        <div className="flex flex-col lg:flex-row gap-6">
+          {/* Sidebar Filters - Desktop */}
+          <div className="hidden lg:block w-64 flex-shrink-0">
             <div className="bg-transparent rounded-lg p-6 shadow-sm">
               <h3 className="font-semibold text-lg mb-4">Filters</h3>
 
@@ -329,11 +340,71 @@ export default function JobListing() {
             </div>
           </div>
 
+          {/* Mobile Filter Drawer */}
+          {showMobileFilters && (
+            <div className="fixed inset-0 z-50 lg:hidden font-sans">
+              <div className="absolute inset-0 bg-black/50" onClick={() => setShowMobileFilters(false)} />
+              <div className="absolute right-0 top-0 bottom-0 w-[80%] max-w-[320px] bg-white shadow-xl overflow-y-auto p-6 animate-in slide-in-from-right duration-200">
+                <div className="flex items-center justify-between mb-6">
+                  <h3 className="font-semibold text-lg">Filters</h3>
+                  <button onClick={() => setShowMobileFilters(false)} className="p-2 hover:bg-gray-100 rounded-full">
+                    <X className="h-5 w-5" />
+                  </button>
+                </div>
+
+                <div className="space-y-6">
+                  {/* Working Schedule Mobile */}
+                  <div>
+                    <h4 className="text-sm font-medium mb-3">Working schedule</h4>
+                    <div className="space-y-2">
+                      {['Full time', 'Part time', 'Internship', 'Project work', 'Volunteering'].map((schedule) => (
+                        <label key={schedule} className="flex items-center">
+                          <input
+                            type="checkbox"
+                            checked={workSchedule.includes(schedule)}
+                            onChange={() => toggleWorkSchedule(schedule)}
+                            className="w-4 h-4 text-blue-600 rounded"
+                          />
+                          <span className="ml-2 text-sm">{schedule}</span>
+                        </label>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Employment Type Mobile */}
+                  <div>
+                    <h4 className="text-sm font-medium mb-3">Employment type</h4>
+                    <div className="space-y-2">
+                      {['Full day', 'Flexible schedule', 'Shift work', 'Distant work', 'Shift method'].map((type) => (
+                        <label key={type} className="flex items-center">
+                          <input
+                            type="checkbox"
+                            checked={employmentType.includes(type)}
+                            onChange={() => toggleEmploymentType(type)}
+                            className="w-4 h-4 text-blue-600 rounded"
+                          />
+                          <span className="ml-2 text-sm">{type}</span>
+                        </label>
+                      ))}
+                    </div>
+                  </div>
+
+                  <button
+                    onClick={() => setShowMobileFilters(false)}
+                    className="w-full mt-4 bg-blue-600 text-white py-2 rounded-lg font-medium"
+                  >
+                    Show Results
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+
           {/* Main Content */}
-          <div className="flex-1">
+          <div className="flex-1 min-w-0">
             {/* Horizontal Filters Row */}
-            <div className="flex items-center gap-4 mb-6">
-              <div className="relative flex-1 max-w-[180px]" ref={industriesDropdownRef}>
+            <div className="flex flex-wrap items-center gap-4 mb-6">
+              <div className="relative flex-grow md:flex-grow-0 w-full md:w-[180px]" ref={industriesDropdownRef}>
                 <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 border border-gray-300 cursor-pointer hover:border-blue-400 transition-colors"
                   onClick={() => setShowIndustries(!showIndustries)}>
                   <Building className="w-4 h-4 text-gray-400" />
@@ -370,9 +441,7 @@ export default function JobListing() {
                             {category.category}
                           </div>
                           {category.industries.map((industry) => {
-                            // Check if this is the special "AI Jobs" category
                             const isAIJobs = industry === 'AI Jobs';
-
                             return (
                               <label key={industry} className="flex items-center px-3 py-2 text-sm cursor-pointer hover:bg-blue-50">
                                 <input
@@ -380,62 +449,25 @@ export default function JobListing() {
                                   checked={selectedIndustries.includes(industry)}
                                   onChange={() => {
                                     if (isAIJobs) {
-                                      // Handle AI Jobs special selection
                                       const aiRelatedKeywords = [
-                                        'AI Jobs',
-                                        'Artificial Intelligence',
-                                        'Machine Learning',
-                                        'Data Science',
-                                        'AI Research',
-                                        'Prompt Engineering',
-                                        'LLM Development',
-                                        'Computer Vision',
-                                        'Natural Language Processing',
-                                        'Deep Learning',
-                                        'Neural Networks',
-                                        'AI Engineer',
-                                        'AI Developer',
-                                        'ChatGPT',
-                                        'OpenAI',
-                                        'Perplexity',
-                                        'Claude',
-                                        'Gemini',
-                                        'Bard'
+                                        'AI Jobs', 'Artificial Intelligence', 'Machine Learning', 'Data Science', 'AI Research',
+                                        'Prompt Engineering', 'LLM Development', 'Computer Vision', 'Natural Language Processing',
+                                        'Deep Learning', 'Neural Networks', 'AI Engineer', 'AI Developer', 'ChatGPT', 'OpenAI',
+                                        'Perplexity', 'Claude', 'Gemini', 'Bard'
                                       ];
-
-                                      // Check if AI Jobs is currently selected
-                                      const isCurrentlySelected = selectedIndustries.includes('AI Jobs');
-
-                                      if (isCurrentlySelected) {
-                                        // Remove all AI-related selections
-                                        setSelectedIndustries(prev =>
-                                          prev.filter(i => !aiRelatedKeywords.includes(i))
-                                        );
+                                      if (selectedIndustries.includes('AI Jobs')) {
+                                        setSelectedIndustries(prev => prev.filter(i => !aiRelatedKeywords.includes(i)));
                                       } else {
-                                        // Add AI Jobs and related keywords
-                                        const newSelections = [...selectedIndustries];
-                                        // Add AI Jobs checkbox
-                                        newSelections.push('AI Jobs');
-                                        // Add main AI categories
-                                        newSelections.push('Artificial Intelligence', 'Machine Learning', 'Data Science');
-                                        // Remove duplicates
+                                        const newSelections = [...selectedIndustries, 'AI Jobs', 'Artificial Intelligence', 'Machine Learning', 'Data Science'];
                                         setSelectedIndustries([...new Set(newSelections)]);
                                       }
                                     } else {
-                                      // Normal checkbox behavior
-                                      setSelectedIndustries((prev) =>
-                                        prev.includes(industry)
-                                          ? prev.filter((i) => i !== industry)
-                                          : [...prev, industry]
+                                      setSelectedIndustries(prev =>
+                                        prev.includes(industry) ? prev.filter(i => i !== industry) : [...prev, industry]
                                       );
-
-                                      // If unchecking an AI-related industry, also uncheck "AI Jobs" if all are unchecked
                                       if (industry !== 'AI Jobs' && selectedIndustries.includes('AI Jobs')) {
                                         const aiKeywords = ['Artificial Intelligence', 'Machine Learning', 'Data Science'];
-                                        const hasOtherAI = selectedIndustries.some(i =>
-                                          i !== 'AI Jobs' && aiKeywords.includes(i)
-                                        );
-                                        if (!hasOtherAI) {
+                                        if (!selectedIndustries.some(i => i !== 'AI Jobs' && aiKeywords.includes(i))) {
                                           setSelectedIndustries(prev => prev.filter(i => i !== 'AI Jobs'));
                                         }
                                       }
@@ -453,7 +485,6 @@ export default function JobListing() {
                         </div>
                       ))}
 
-                      {/* Clear Selection */}
                       {selectedIndustries.length > 0 && (
                         <div className="border-t border-gray-100 mt-2 pt-2">
                           <div
@@ -469,44 +500,44 @@ export default function JobListing() {
                 )}
               </div>
               {/* Work Location */}
-              <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 flex-1 max-w-[180px] border border-gray-300">
+              <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full md:w-[180px] border border-gray-300">
                 <MapPin className="w-4 h-4 text-gray-400" />
                 <input
                   type="text"
                   placeholder="Work location"
                   value={workLocation}
                   onChange={(e) => setWorkLocation(e.target.value)}
-                  className="text-sm bg-transparent outline-none flex-1"
+                  className="text-sm bg-transparent outline-none flex-1 min-w-0"
                 />
                 <ChevronDown className="w-3 h-3 text-gray-400" />
               </div>
 
               {/* Experience */}
-              <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 flex-1 max-w-[180px] border border-gray-300">
+              <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full md:w-[180px] border border-gray-300">
                 <Briefcase className="w-4 h-4 text-gray-400" />
                 <input
                   type="text"
                   placeholder="Experience"
                   value={experience}
                   onChange={(e) => setExperience(e.target.value)}
-                  className="text-sm bg-transparent outline-none flex-1"
+                  className="text-sm bg-transparent outline-none flex-1 min-w-0"
                 />
                 <ChevronDown className="w-3 h-3 text-gray-400" />
               </div>
 
               {/* Date */}
-              <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 flex-1 max-w-[180px] border border-gray-300">
+              <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full md:w-[180px] border border-gray-300">
                 <Calendar className="w-4 h-4 text-gray-400" />
                 <input
                   type="date"
                   value={dateFilter}
                   onChange={(e) => setDateFilter(e.target.value)}
-                  className="text-sm bg-transparent outline-none flex-1"
+                  className="text-sm bg-transparent outline-none flex-1 min-w-0"
                 />
               </div>
 
               {/* Salary Range */}
-              <div className="w-[160px]">
+              <div className="w-full md:w-[160px]">
                 <div className="flex items-center justify-between mb-1">
                   <span className="text-xs font-medium">Salary (${salaryRange[0]} - ${salaryRange[1]})/hr</span>
                 </div>
@@ -531,16 +562,17 @@ export default function JobListing() {
             </div>
 
             {/* Jobs Header */}
-            <div className="flex items-center justify-between mb-4">
+            <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-4 gap-4">
               <div className="text-sm text-gray-600">
                 Showing {startIndex + 1}-{Math.min(endIndex, filteredJobs.length)} of {filteredJobs.length} jobs
               </div>
 
-              <div className="flex items-center gap-3">
-                <span className="text-gray-500 text-sm">Sort by:</span>
+              <div className="flex items-center gap-3 w-full md:w-auto overflow-x-auto pb-2 md:pb-0">
+                <span className="text-gray-500 text-sm whitespace-nowrap">Sort by:</span>
 
                 <Menu as="div" className="relative">
-                  <Menu.Button className="flex items-center gap-2 bg-white px-4 py-2 text-sm font-medium text-gray-900 rounded-lg border border-gray-300 hover:bg-gray-50 shadow-sm">
+                  {/* Menu button content omitted, assuming standard button */}
+                  <Menu.Button className="flex items-center gap-2 bg-white px-4 py-2 text-sm font-medium text-gray-900 rounded-lg border border-gray-300 hover:bg-gray-50 shadow-sm whitespace-nowrap">
                     {sortBy === 'lastUpdated' && 'Last updated'}
                     {sortBy === 'newest' && 'Newest first'}
                     {sortBy === 'salaryHigh' && 'Salary: High to Low'}
