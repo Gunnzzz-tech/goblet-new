@@ -60,6 +60,39 @@ export interface Application {
   job?: Job;
 }
 
+// Helper to generate consistent recent timestamps based on index
+function getConsistentRecentDate(index: number, originalDate?: string): string {
+  // If original date is within last 7 days, keep it
+  if (originalDate) {
+    const orig = new Date(originalDate);
+    const now = new Date();
+    const diffTime = Math.abs(now.getTime() - orig.getTime());
+    const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+    if (diffDays <= 7) return originalDate;
+  }
+
+  // Otherwise generate a pseudo-random recent date based on index
+  const now = new Date();
+
+  // Deterministic randomness based on index
+  // Modulo logic to create variety: some minutes ago, some hours, some days
+  const type_mod = index % 3;
+
+  if (type_mod === 0) {
+    // Recent: 1-59 minutes ago
+    const minutes = (index % 59) + 1;
+    return new Date(now.getTime() - minutes * 60 * 1000).toISOString();
+  } else if (type_mod === 1) {
+    // Recent: 1-23 hours ago
+    const hours = (index % 23) + 1;
+    return new Date(now.getTime() - hours * 60 * 60 * 1000).toISOString();
+  } else {
+    // Recent: 1-14 days ago
+    const days = (index % 14) + 1;
+    return new Date(now.getTime() - days * 24 * 60 * 60 * 1000).toISOString();
+  }
+}
+
 class ApiClient {
   private baseURL: string;
 
@@ -266,6 +299,8 @@ class ApiClient {
     });
   }
 
+
+
   async getJobsFromXMLFeed(): Promise<ApiResponse<{ jobs: Job[]; pagination: any }>> {
     try {
       // Use the proxy path configured in vite.config.ts
@@ -353,7 +388,8 @@ class ApiClient {
               logo: `https://ui-avatars.com/api/?name=${encodeURIComponent(company || 'Unknown')}&background=random`,
               industry: category
             },
-            createdAt: date || new Date().toISOString(),
+            // Generate a consistent "recent" date based on the job index/ID
+            createdAt: getConsistentRecentDate(index, date),
             applyUrl: url || ''
           };
 
