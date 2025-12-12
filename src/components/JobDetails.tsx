@@ -105,7 +105,7 @@ export default function JobDetails() {
         <div className="text-center">
           <h1 className="text-2xl font-bold mb-2">Job Not Found</h1>
           <p className="text-gray-600 mb-4">The job you're looking for doesn't exist.</p>
-          <Link to="/jobs" className="btn btn-primary">
+          <Link to="/" className="btn btn-primary">
             Browse All Jobs
           </Link>
         </div>
@@ -121,7 +121,7 @@ export default function JobDetails() {
     <div className="min-h-screen bg-background py-8">
       <div className="container mx-auto px-4 max-w-5xl">
         {/* Back Button */}
-        <Link to="/jobs" className="inline-flex items-center text-accent hover:underline mb-6">
+        <Link to="/" className="inline-flex items-center text-accent hover:underline mb-6">
           ← Back to Jobs
         </Link>
 
