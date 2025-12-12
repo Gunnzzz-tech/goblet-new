@@ -61,36 +61,31 @@ export interface Application {
 }
 
 // Helper to generate consistent recent timestamps based on index
+// Helper to generate consistent recent timestamps based on index
 function getConsistentRecentDate(index: number, originalDate?: string): string {
-  // If original date is within last 7 days, keep it
-  if (originalDate) {
-    const orig = new Date(originalDate);
-    const now = new Date();
-    const diffTime = Math.abs(now.getTime() - orig.getTime());
-    const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
-    if (diffDays <= 7) return originalDate;
+  // Target range: Dec 1, 2025 to Now (Dec 12, 2025)
+  const now = new Date(); // This will be Dec 12 2025 based on system time
+  const start = new Date(now.getFullYear(), 11, 1); // December 1st of current year
+
+  // Safety check: if for some reason 'now' is before 'start' (e.g. system time wrong), flip them
+  let rangeStart = start.getTime();
+  let rangeEnd = now.getTime();
+
+  if (rangeEnd < rangeStart) {
+    rangeStart = rangeEnd - (7 * 24 * 60 * 60 * 1000); // Fallback to 1 week ago
   }
 
-  // Otherwise generate a pseudo-random recent date based on index
-  const now = new Date();
+  const range = rangeEnd - rangeStart;
 
-  // Deterministic randomness based on index
-  // Modulo logic to create variety: some minutes ago, some hours, some days
-  const type_mod = index % 3;
+  // Deterministic "random" offset based on index
+  // Use a pseudo-random generator seeded by index to get a value between 0 and 1
+  const seed = index * 9301 + 49297;
+  const pseudoRandom = (seed % 233280) / 233280;
 
-  if (type_mod === 0) {
-    // Recent: 1-59 minutes ago
-    const minutes = (index % 59) + 1;
-    return new Date(now.getTime() - minutes * 60 * 1000).toISOString();
-  } else if (type_mod === 1) {
-    // Recent: 1-23 hours ago
-    const hours = (index % 23) + 1;
-    return new Date(now.getTime() - hours * 60 * 60 * 1000).toISOString();
-  } else {
-    // Recent: 1-14 days ago
-    const days = (index % 14) + 1;
-    return new Date(now.getTime() - days * 24 * 60 * 60 * 1000).toISOString();
-  }
+  const offset = Math.floor(pseudoRandom * range);
+
+  const randomDate = new Date(rangeStart + offset);
+  return randomDate.toISOString();
 }
 
 class ApiClient {
