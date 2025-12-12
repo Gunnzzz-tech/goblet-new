@@ -9,8 +9,12 @@ import { Menu, Transition } from '@headlessui/react'
 export default function JobListing() {
   const [searchParams, setSearchParams] = useSearchParams();
   const navigate = useNavigate();
-  const [allJobs, setAllJobs] = useState<Job[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [allJobs, setAllJobs] = useState<Job[]>(() => {
+    const initial = api.getInitialJobs();
+    return initial;
+  });
+  const [loading, setLoading] = useState(allJobs.length === 0);
+
   const [keyword, setKeyword] = useState(searchParams.get('keyword') || '');
   const [workLocation, setWorkLocation] = useState(searchParams.get('location') || '');
   const [experience, setExperience] = useState(searchParams.get('experience') || '');
@@ -127,7 +131,7 @@ export default function JobListing() {
   }, []);
 
   const fetchJobs = async () => {
-    setLoading(true);
+    if (allJobs.length === 0) setLoading(true);
     try {
       const response = await api.getJobsFromXMLFeed();
       if (response.success && response.data) {

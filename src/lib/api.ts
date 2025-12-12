@@ -1,3 +1,5 @@
+import { jobSnapshotXml } from './jobSnapshot';
+
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
 const XML_FEED_URL = 'https://joveo-e30ca98e.s3-accelerate.amazonaws.com/6072781b/80b07119-aab8-48e0-9606-d04b031cb0cb.xml';
 
@@ -60,7 +62,6 @@ export interface Application {
   job?: Job;
 }
 
-// Helper to generate consistent recent timestamps based on index
 // Helper to generate consistent recent timestamps based on index
 function getConsistentRecentDate(index: number, originalDate?: string): string {
   // Target range: Dec 1, 2025 to Now (Dec 12, 2025)
@@ -294,54 +295,15 @@ class ApiClient {
     });
   }
 
-
-
   private cachedJobs: Job[] = [];
   private lastFetchTime: number = 0;
   private readonly CACHE_DURATION = 5 * 60 * 1000; // 5 minutes cache
 
-  async getJobsFromXMLFeed(): Promise<ApiResponse<{ jobs: Job[]; pagination: any }>> {
+  private parseJobsXml(xmlText: string): Job[] {
     try {
-      // Check cache first
-      if (this.cachedJobs.length > 0 && (Date.now() - this.lastFetchTime < this.CACHE_DURATION)) {
-        console.log('Returning cached jobs');
-        return {
-          success: true,
-          data: {
-            jobs: this.cachedJobs,
-            pagination: {
-              total: this.cachedJobs.length,
-              page: 1,
-              limit: this.cachedJobs.length
-            }
-          }
-        };
-      }
-
-      // Use the proxy path configured in vite.config.ts
-      const apiUrl = '/api/jobs';
-
-      console.log('Fetching XML feed from:', apiUrl);
-      const response = await fetch(apiUrl, {
-        method: 'GET',
-        headers: {
-          'Accept': 'application/xml, text/xml, */*',
-        },
-      });
-
-      if (!response.ok) {
-        throw new Error(`Failed to fetch XML: ${response.status} ${response.statusText}`);
-      }
-
-      const xmlText = await response.text();
-      // console.log('XML fetched, length:', xmlText.length); // Debug log
-
-      // Parse XML in the browser
       const parser = new DOMParser();
       const xmlDoc = parser.parseFromString(xmlText, 'text/xml');
-
       const jobElements = xmlDoc.getElementsByTagName('job');
-      // console.log(`Found ${jobElements.length} jobs in XML`); // Debug log
 
       const jobs: Job[] = [];
       const getTagValue = (parent: Element, tagName: string): string => {
@@ -384,7 +346,7 @@ class ApiClient {
             title: title || 'No Title',
             slug: id, // generating slug from id for now
             description: description || '',
-            requirements: '', // XML doesn't seem to have explicit requirements field separate from description usually
+            requirements: '',
             responsibilities: '',
             role: title,
             category: category || 'General',
@@ -395,7 +357,7 @@ class ApiClient {
             experienceLevel: experience || 'Not specified',
             salaryMin,
             salaryMax,
-            salaryType: 'yearly', // Default assumption, could parse more
+            salaryType: 'yearly',
             status: 'active',
             company: {
               id: `comp-${index}`,
@@ -403,7 +365,7 @@ class ApiClient {
               logo: `https://ui-avatars.com/api/?name=${encodeURIComponent(company || 'Unknown')}&background=random`,
               industry: category
             },
-            // Generate a consistent "recent" date based on the job index/ID
+            // Generate a consistent "recent" date based on the job index
             createdAt: getConsistentRecentDate(index, date),
             applyUrl: url || ''
           };
@@ -413,6 +375,54 @@ class ApiClient {
           console.warn('Error parsing individual job:', err);
         }
       });
+
+      return jobs;
+    } catch (error) {
+      console.error('Error parsing XML:', error);
+      return [];
+    }
+  }
+
+  getInitialJobs(): Job[] {
+    if (!jobSnapshotXml || jobSnapshotXml.indexOf('<job>') === -1) return [];
+    return this.parseJobsXml(jobSnapshotXml);
+  }
+
+  async getJobsFromXMLFeed(): Promise<ApiResponse<{ jobs: Job[]; pagination: any }>> {
+    try {
+      // Check cache first
+      if (this.cachedJobs.length > 0 && (Date.now() - this.lastFetchTime < this.CACHE_DURATION)) {
+        console.log('Returning cached jobs');
+        return {
+          success: true,
+          data: {
+            jobs: this.cachedJobs,
+            pagination: {
+              total: this.cachedJobs.length,
+              page: 1,
+              limit: this.cachedJobs.length
+            }
+          }
+        };
+      }
+
+      // Use the proxy path configured in vite.config.ts
+      const apiUrl = '/api/jobs';
+
+      console.log('Fetching XML feed from:', apiUrl);
+      const response = await fetch(apiUrl, {
+        method: 'GET',
+        headers: {
+          'Accept': 'application/xml, text/xml, */*',
+        },
+      });
+
+      if (!response.ok) {
+        throw new Error(`Failed to fetch XML: ${response.status} ${response.statusText}`);
+      }
+
+      const xmlText = await response.text();
+      const jobs = this.parseJobsXml(xmlText);
 
       // Update Cache
       this.cachedJobs = jobs;
@@ -431,6 +441,7 @@ class ApiClient {
       };
     } catch (error) {
       console.error('Error fetching/parsing XML feed:', error);
+
       return {
         success: false,
         error: {
@@ -443,4 +454,3 @@ class ApiClient {
 }
 
 export const api = new ApiClient(API_BASE_URL);
-
