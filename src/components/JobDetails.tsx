@@ -3,16 +3,12 @@ import { useParams, useLocation, Link } from 'react-router-dom';
 import { MapPin, Briefcase, Building2, Calendar, ExternalLink } from 'lucide-react';
 import { JobFeedService, XmlJob } from '../lib/jobFeed';
 import { Job } from '../lib/api';
-import { useAuth } from '../lib/auth-context';
-import AuthModal from './AuthModal';
 
 export default function JobDetails() {
-  const { id } = useParams<{ id: string }>();
+  const { slug } = useParams<{ slug: string }>();
   const location = useLocation();
   const [job, setJob] = useState<XmlJob | Job | null>(location.state?.job || null);
   const [loading, setLoading] = useState(!location.state?.job);
-  const [showAuthModal, setShowAuthModal] = useState(false);
-  const { isAuthenticated } = useAuth();
 
   useEffect(() => {
     const fetchJob = async () => {
@@ -21,7 +17,9 @@ export default function JobDetails() {
       setLoading(true);
       try {
         const jobs = await JobFeedService.fetchJobs();
-        const foundJob = jobs.find(j => j.id === id);
+        // Since api.ts maps slug to id, we can compare id with slug, or slug with slug
+        // The Job interface has both. generic XmlJob might only have id.
+        const foundJob = jobs.find(j => j.id === slug || ('slug' in j && j.slug === slug));
         if (foundJob) {
           setJob(foundJob);
         }
@@ -33,13 +31,10 @@ export default function JobDetails() {
     };
 
     fetchJob();
-  }, [id]);
+  }, [slug]);
 
   const getApplyUrl = (j: XmlJob | Job) => {
     if ('applyUrl' in j) return j.applyUrl;
-    // For Job type from api.ts, I added applyUrl, so it should be there.
-    // If not, maybe externalUrl if I had kept it.
-    // But XmlJob has applyUrl. Job has define applyUrl?.
     return (j as any).applyUrl || (j as any).externalUrl || '';
   };
 
@@ -47,17 +42,8 @@ export default function JobDetails() {
 
   const handleApply = () => {
     if (!jobApplyUrl) return;
-
-    if (!isAuthenticated) {
-      setShowAuthModal(true);
-      return;
-    }
-
-    // Open external apply URL
     window.open(jobApplyUrl, '_blank', 'noopener,noreferrer');
   };
-
-
 
   const formatDate = (dateStr: string) => {
     try {
@@ -79,7 +65,6 @@ export default function JobDetails() {
 
   const getJobType = (j: XmlJob | Job) => {
     if ('type' in j) return j.type;
-    // Job has employmentType string[]
     return (j as Job).employmentType?.[0] || '';
   };
 
@@ -156,7 +141,6 @@ export default function JobDetails() {
                     <span>Posted: {formatDate(jobDate)}</span>
                   </div>
                 )}
-                {/* Modified Date only exists in XmlJob */}
                 {'modifiedDate' in job && job.modifiedDate && (
                   <div className="flex items-center gap-1">
                     <Calendar className="h-4 w-4" />
@@ -211,7 +195,6 @@ export default function JobDetails() {
                     <span className="ml-2 text-gray-600">{jobType}</span>
                   </div>
                 )}
-                {/* Specific XmlJob fields that might not be in Job, check for existence */}
                 {'city' in job && job.city && (
                   <div>
                     <span className="font-medium text-gray-700">City:</span>
@@ -246,13 +229,6 @@ export default function JobDetails() {
             </button>
           </div>
         </div>
-
-        {/* Auth Modal */}
-        <AuthModal
-          isOpen={showAuthModal}
-          onClose={() => setShowAuthModal(false)}
-          initialMode="register"
-        />
       </div>
     </div>
   );
