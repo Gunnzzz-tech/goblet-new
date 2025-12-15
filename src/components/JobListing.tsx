@@ -31,7 +31,7 @@ export default function JobListing() {
   const [sortBy, setSortBy] = useState('lastUpdated')
   const [showMobileFilters, setShowMobileFilters] = useState(false);
 
-  // Simplified categories state for AI/Non-AI filtering
+  // Simplified categories state for AI/Non-AI filtering (Sidebar)
   const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
 
   // AI Keywords for filtering
