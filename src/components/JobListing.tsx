@@ -351,7 +351,110 @@ export default function JobListing() {
                 </div>
 
                 <div className="space-y-6">
-                  {/* Working Schedule Mobile */}
+                  {/* Additional Mobile Filters (moved from horizontal bar) */}
+
+                  {/* Work Location Mobile */}
+                  <div>
+                    <h4 className="text-sm font-medium mb-3">Location</h4>
+                    <div className="relative w-full" ref={locationDropdownRef}>
+                      <div
+                        className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300 cursor-pointer hover:border-blue-400 transition-colors"
+                        onClick={() => setShowLocationDropdown(!showLocationDropdown)}
+                      >
+                        <MapPin className="w-4 h-4 text-gray-400" />
+                        <span className={`text-sm flex-1 truncate ${workLocation ? 'text-gray-900' : 'text-gray-400'}`}>
+                          {workLocation || "Select location"}
+                        </span>
+                        <ChevronDown className={`w-3 h-3 text-gray-400 transition-transform ${showLocationDropdown ? 'rotate-180' : ''}`} />
+                      </div>
+
+                      {showLocationDropdown && (
+                        <div className="absolute z-50 mt-1 w-full bg-white rounded-lg shadow-lg border border-gray-200 max-h-60 overflow-y-auto">
+                          <div className="p-1">
+                            <div
+                              className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-50 rounded flex items-center justify-between ${workLocation === '' ? 'bg-blue-50 text-blue-600' : 'text-gray-700'}`}
+                              onClick={() => {
+                                setWorkLocation('');
+                                setShowLocationDropdown(false);
+                              }}
+                            >
+                              All Locations
+                              {workLocation === '' && <Check className="w-4 h-4" />}
+                            </div>
+                            {uniqueLocations.map((loc) => (
+                              <div
+                                key={loc}
+                                className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-50 rounded flex items-center justify-between ${workLocation === loc ? 'bg-blue-50 text-blue-600' : 'text-gray-700'}`}
+                                onClick={() => {
+                                  setWorkLocation(loc);
+                                  setShowLocationDropdown(false);
+                                }}
+                              >
+                                {loc}
+                                {workLocation === loc && <Check className="w-4 h-4" />}
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  </div>
+
+                  {/* Experience Mobile */}
+                  <div>
+                    <h4 className="text-sm font-medium mb-3">Experience</h4>
+                    <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300">
+                      <Briefcase className="w-4 h-4 text-gray-400" />
+                      <input
+                        type="text"
+                        placeholder="Experience level"
+                        value={experience}
+                        onChange={(e) => setExperience(e.target.value)}
+                        className="text-sm bg-transparent outline-none flex-1 min-w-0"
+                      />
+                    </div>
+                  </div>
+
+                  {/* Date Mobile */}
+                  <div>
+                    <h4 className="text-sm font-medium mb-3">Date Posted</h4>
+                    <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300">
+                      <Calendar className="w-4 h-4 text-gray-400" />
+                      <input
+                        type="date"
+                        value={dateFilter}
+                        onChange={(e) => setDateFilter(e.target.value)}
+                        className="text-sm bg-transparent outline-none flex-1 min-w-0"
+                      />
+                    </div>
+                  </div>
+
+                  {/* Salary Range Mobile */}
+                  <div>
+                    <div className="flex items-center justify-between mb-3">
+                      <h4 className="text-sm font-medium">Salary Range</h4>
+                      <span className="text-xs text-gray-500">${salaryRange[0]} - ${salaryRange[1]}/hr</span>
+                    </div>
+                    <div className="relative flex items-center gap-1">
+                      <span className="text-[10px] text-gray-400">$0</span>
+                      <input
+                        type="range"
+                        min="0"
+                        max="500"
+                        step="10"
+                        value={salaryRange[0]}
+                        onChange={(e) => handleSalaryRangeChange(parseInt(e.target.value))}
+                        className="w-full h-1 rounded-lg cursor-pointer"
+                        style={{
+                          background: `linear-gradient(to right, #3b82f6 ${((salaryRange[0] / 500) * 100)}%, #e5e7eb ${((salaryRange[0] / 500) * 100)}%)`,
+                          accentColor: '#3b82f6',
+                        }}
+                      />
+                      <span className="text-[10px] text-gray-400">$500</span>
+                    </div>
+                  </div>
+
+                  <div className="border-t border-gray-200 my-4"></div>
                   <div>
                     <h4 className="text-sm font-medium mb-3">Working schedule</h4>
                     <div className="space-y-2">
@@ -418,8 +521,8 @@ export default function JobListing() {
 
           {/* Main Content */}
           <div className="flex-1 min-w-0">
-            {/* Horizontal Filters Row */}
-            <div className="flex flex-wrap items-center gap-4 mb-6">
+            {/* Horizontal Filters Row - Hidden on Mobile */}
+            <div className="hidden lg:flex flex-wrap items-center gap-4 mb-6">
               {/* Work Location Dropdown */}
               <div className="relative w-full md:w-[180px]" ref={locationDropdownRef}>
                 <div
