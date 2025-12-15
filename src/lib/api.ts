@@ -385,7 +385,7 @@ class ApiClient {
             isRemote: employmentType.includes('Remote'),
             workSchedule: workSchedule,
             employmentType: employmentType,
-            experienceLevel: experience || 'Not specified',
+            experienceLevel: experience || '0-2 years',
             salaryMin,
             salaryMax,
             salaryType: 'yearly',
