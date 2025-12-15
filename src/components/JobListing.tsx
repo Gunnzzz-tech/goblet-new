@@ -44,11 +44,23 @@ export default function JobListing() {
   // Simplified categories state for AI/Non-AI filtering (Sidebar)
   const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
 
-  // AI Keywords for filtering
-  const aiKeywords = [
-    'ai jobs', 'artificial intelligence', 'machine learning', 'data science', 'ai research',
-    'prompt engineering', 'llm', 'computer vision', 'nlp', 'natural language processing',
-    'deep learning', 'neural networks', 'gpt', 'openai', 'anthropic', 'claude', 'gemini'
+  // Detailed categories list
+  const jobCategories = [
+    "AI",
+    "IT services",
+    "Healthcare",
+    "Manufacturing & production",
+    "Supply chain",
+    "Infrastructure",
+    "Transport",
+    "Real Estate",
+    "Finance & accounting",
+    "Consulting",
+    "Sales & Marketing",
+    "Hospitality",
+    "Media, Entertainment",
+    "Education",
+    "Others"
   ];
 
   const fetchJobs = async () => {
@@ -137,23 +149,52 @@ export default function JobListing() {
         return job.employmentType?.some(et => et.toLowerCase().includes(t));
       });
 
-      // Category filter (AI vs Non-AI)
+      // Category filter (Detailed Industries)
       const matchesCategory = !selectedCategories.length || selectedCategories.some(cat => {
         const lowerTitle = (job.title || '').toLowerCase();
         const lowerDesc = (job.description || '').toLowerCase();
         const lowerCategory = (job.category || '').toLowerCase();
         const lowerIndustry = (job.company?.industry || '').toLowerCase();
+        const combinedText = `${lowerTitle} ${lowerDesc} ${lowerCategory} ${lowerIndustry}`;
 
-        const isAI = aiKeywords.some(k =>
-          lowerTitle.includes(k) ||
-          lowerDesc.includes(k) ||
-          lowerCategory.includes(k) ||
-          lowerIndustry.includes(k)
-        );
+        // Helper to check keywords
+        const has = (keywords: string[]) => keywords.some(k => combinedText.includes(k));
 
-        if (cat === 'AI Jobs') return isAI;
-        if (cat === 'Non-AI Jobs') return !isAI;
-        return true;
+        switch (cat) {
+          case 'AI':
+            return has(['ai ', 'artificial intelligence', 'machine learning', 'data science', 'neural network', 'deep learning', 'gpt', 'llm', 'nlp', 'computer vision', 'prompt engineer']);
+          case 'IT services':
+            return !has(['ai ', 'artificial intelligence']) && has(['it ', 'software', 'developer', 'engineer', 'technolog', 'computer', 'web', 'app', 'system', 'cloud', 'cyber', 'network', 'data', 'information technology']);
+          case 'Healthcare':
+            return has(['health', 'medical', 'nurs', 'doctor', 'clinic', 'pharma', 'biotech', 'care']);
+          case 'Manufacturing & production':
+            return has(['manufactur', 'production', 'factory', 'plant', 'assembly', 'industrial']);
+          case 'Supply chain':
+            return has(['supply chain', 'logistic', 'warehouse', 'procur', 'distribution', 'inventory', 'shipping']);
+          case 'Infrastructure':
+            return has(['infrastructure', 'civil', 'construction', 'utility', 'energy', 'telecom']);
+          case 'Transport':
+            return has(['transport', 'driver', 'fleet', 'aviation', 'vehicle', 'automotive', 'delivery']);
+          case 'Real Estate':
+            return has(['real estate', 'property', 'realtor', 'housing', 'estate']);
+          case 'Finance & accounting':
+            return has(['financ', 'account', 'audit', 'tax', 'bank', 'invest', 'wealth', 'insurance']);
+          case 'Consulting':
+            return has(['consult', 'advis']);
+          case 'Sales & Marketing':
+            return has(['sales', 'marketing', 'brand', 'business development', 'seo', 'content', 'social media']);
+          case 'Hospitality':
+            return has(['hospitality', 'hotel', 'restaurant', 'food', 'travel', 'tourism', 'chef', 'resort']);
+          case 'Media, Entertainment':
+            return has(['media', 'entertainment', 'video', 'design', 'creative', 'art', 'journalis', 'production']);
+          case 'Education':
+            return has(['education', 'teach', 'school', 'university', 'academic', 'student', 'professor', 'tutor']);
+          case 'Others':
+            // For "Others", we match if it doesn't comfortably fit high-volume categories, or explicitly generic
+            return has(['general', 'other', 'admin', 'clerk']) || !has(['software', 'health', 'manufactur', 'financ', 'sales', 'nurs', 'driver']);
+          default:
+            return false;
+        }
       });
 
       // Working schedule filter
@@ -240,11 +281,7 @@ export default function JobListing() {
     );
   };
 
-  const toggleCategory = (cat: string) => {
-    setSelectedCategories((prev) =>
-      prev.includes(cat) ? prev.filter((c) => c !== cat) : [...prev, cat]
-    );
-  };
+
 
   const handleSalaryRangeChange = (value: number) => {
     const newRange: [number, number] = [value, salaryRange[1]];
@@ -365,12 +402,18 @@ export default function JobListing() {
                 <div>
                   <h4 className="text-sm font-medium mb-3">Categories</h4>
                   <div className="space-y-2">
-                    {['AI Jobs', 'Non-AI Jobs'].map((cat) => (
+                    {jobCategories.map((cat) => (
                       <label key={cat} className="flex items-center">
                         <input
                           type="checkbox"
                           checked={selectedCategories.includes(cat)}
-                          onChange={() => toggleCategory(cat)}
+                          onChange={() => {
+                            setSelectedCategories(prev =>
+                              prev.includes(cat)
+                                ? prev.filter(c => c !== cat)
+                                : [...prev, cat]
+                            );
+                          }}
                           className="w-4 h-4 text-blue-600 rounded"
                         />
                         <span className="ml-2 text-sm">{cat}</span>
@@ -570,12 +613,18 @@ export default function JobListing() {
                   <div>
                     <h4 className="text-sm font-medium mb-3">Categories</h4>
                     <div className="space-y-2">
-                      {['AI Jobs', 'Non-AI Jobs'].map((cat) => (
+                      {jobCategories.map((cat) => (
                         <label key={cat} className="flex items-center">
                           <input
                             type="checkbox"
                             checked={selectedCategories.includes(cat)}
-                            onChange={() => toggleCategory(cat)}
+                            onChange={() => {
+                              setSelectedCategories(prev =>
+                                prev.includes(cat)
+                                  ? prev.filter(c => c !== cat)
+                                  : [...prev, cat]
+                              );
+                            }}
                             className="w-4 h-4 text-blue-600 rounded"
                           />
                           <span className="ml-2 text-sm">{cat}</span>
@@ -595,7 +644,6 @@ export default function JobListing() {
             </div>
           )}
 
-          {/* Main Content */}
           <div className="flex-1 min-w-0">
             {/* Horizontal Filters Row - Hidden on Mobile */}
             <div className="hidden lg:flex flex-wrap items-center gap-4 mb-6">
