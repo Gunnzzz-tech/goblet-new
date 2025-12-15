@@ -35,6 +35,12 @@ export default function JobListing() {
   const [showLocationDropdown, setShowLocationDropdown] = useState(false);
   const locationDropdownRef = useRef<HTMLDivElement>(null);
 
+  // Experience dropdown state
+  const [showExperienceDropdown, setShowExperienceDropdown] = useState(false);
+  const experienceDropdownRef = useRef<HTMLDivElement>(null);
+
+  const experienceRanges = ['0-2 years', '2-5 years', '5-7 years', '7-9 years', '10+ years'];
+
   // Simplified categories state for AI/Non-AI filtering (Sidebar)
   const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
 
@@ -167,14 +173,20 @@ export default function JobListing() {
     return [...new Set(locations)].sort((a, b) => a.localeCompare(b));
   }, [allJobs]);
 
-  // Handle outside click for location dropdown
+  const filteredLocations = useMemo(() => {
+    return workLocation
+      ? uniqueLocations.filter(loc => loc.toLowerCase().includes(workLocation.toLowerCase()))
+      : uniqueLocations;
+  }, [uniqueLocations, workLocation]);
+
+  // Handle outside click for location and experience dropdowns
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
-      if (
-        locationDropdownRef.current &&
-        !locationDropdownRef.current.contains(event.target as Node)
-      ) {
+      if (locationDropdownRef.current && !locationDropdownRef.current.contains(event.target as Node)) {
         setShowLocationDropdown(false);
+      }
+      if (experienceDropdownRef.current && !experienceDropdownRef.current.contains(event.target as Node)) {
+        setShowExperienceDropdown(false);
       }
     };
 
@@ -357,15 +369,20 @@ export default function JobListing() {
                   <div>
                     <h4 className="text-sm font-medium mb-3">Location</h4>
                     <div className="relative w-full" ref={locationDropdownRef}>
-                      <div
-                        className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300 cursor-pointer hover:border-blue-400 transition-colors"
-                        onClick={() => setShowLocationDropdown(!showLocationDropdown)}
-                      >
+                      <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300 focus-within:border-blue-500 focus-within:ring-1 focus-within:ring-blue-500">
                         <MapPin className="w-4 h-4 text-gray-400" />
-                        <span className={`text-sm flex-1 truncate ${workLocation ? 'text-gray-900' : 'text-gray-400'}`}>
-                          {workLocation || "Select location"}
-                        </span>
-                        <ChevronDown className={`w-3 h-3 text-gray-400 transition-transform ${showLocationDropdown ? 'rotate-180' : ''}`} />
+                        <input
+                          type="text"
+                          placeholder="Work location"
+                          value={workLocation}
+                          onChange={(e) => setWorkLocation(e.target.value)}
+                          onFocus={() => setShowLocationDropdown(true)}
+                          className="text-sm bg-transparent outline-none flex-1 min-w-0"
+                        />
+                        <ChevronDown
+                          className={`w-3 h-3 text-gray-400 cursor-pointer transition-transform ${showLocationDropdown ? 'rotate-180' : ''}`}
+                          onClick={() => setShowLocationDropdown(!showLocationDropdown)}
+                        />
                       </div>
 
                       {showLocationDropdown && (
@@ -381,7 +398,7 @@ export default function JobListing() {
                               All Locations
                               {workLocation === '' && <Check className="w-4 h-4" />}
                             </div>
-                            {uniqueLocations.map((loc) => (
+                            {filteredLocations.map((loc) => (
                               <div
                                 key={loc}
                                 className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-50 rounded flex items-center justify-between ${workLocation === loc ? 'bg-blue-50 text-blue-600' : 'text-gray-700'}`}
@@ -403,15 +420,42 @@ export default function JobListing() {
                   {/* Experience Mobile */}
                   <div>
                     <h4 className="text-sm font-medium mb-3">Experience</h4>
-                    <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300">
-                      <Briefcase className="w-4 h-4 text-gray-400" />
-                      <input
-                        type="text"
-                        placeholder="Experience level"
-                        value={experience}
-                        onChange={(e) => setExperience(e.target.value)}
-                        className="text-sm bg-transparent outline-none flex-1 min-w-0"
-                      />
+                    <div className="relative w-full" ref={experienceDropdownRef}>
+                      <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300 focus-within:border-blue-500 focus-within:ring-1 focus-within:ring-blue-500">
+                        <Briefcase className="w-4 h-4 text-gray-400" />
+                        <input
+                          type="text"
+                          placeholder="Experience (e.g. 0-2 years)"
+                          value={experience}
+                          onChange={(e) => setExperience(e.target.value)}
+                          onFocus={() => setShowExperienceDropdown(true)}
+                          className="text-sm bg-transparent outline-none flex-1 min-w-0"
+                        />
+                        <ChevronDown
+                          className={`w-3 h-3 text-gray-400 cursor-pointer transition-transform ${showExperienceDropdown ? 'rotate-180' : ''}`}
+                          onClick={() => setShowExperienceDropdown(!showExperienceDropdown)}
+                        />
+                      </div>
+
+                      {showExperienceDropdown && (
+                        <div className="absolute z-50 mt-1 w-full bg-white rounded-lg shadow-lg border border-gray-200 max-h-60 overflow-y-auto">
+                          <div className="p-1">
+                            {experienceRanges.map((range) => (
+                              <div
+                                key={range}
+                                className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-50 rounded flex items-center justify-between ${experience === range ? 'bg-blue-50 text-blue-600' : 'text-gray-700'}`}
+                                onClick={() => {
+                                  setExperience(range);
+                                  setShowExperienceDropdown(false);
+                                }}
+                              >
+                                {range}
+                                {experience === range && <Check className="w-4 h-4" />}
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      )}
                     </div>
                   </div>
 
@@ -525,15 +569,20 @@ export default function JobListing() {
             <div className="hidden lg:flex flex-wrap items-center gap-4 mb-6">
               {/* Work Location Dropdown */}
               <div className="relative w-full md:w-[180px]" ref={locationDropdownRef}>
-                <div
-                  className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300 cursor-pointer hover:border-blue-400 transition-colors"
-                  onClick={() => setShowLocationDropdown(!showLocationDropdown)}
-                >
+                <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300 focus-within:border-blue-500 focus-within:ring-1 focus-within:ring-blue-500">
                   <MapPin className="w-4 h-4 text-gray-400" />
-                  <span className={`text-sm flex-1 truncate ${workLocation ? 'text-gray-900' : 'text-gray-400'}`}>
-                    {workLocation || "Work location"}
-                  </span>
-                  <ChevronDown className={`w-3 h-3 text-gray-400 transition-transform ${showLocationDropdown ? 'rotate-180' : ''}`} />
+                  <input
+                    type="text"
+                    placeholder="Work location"
+                    value={workLocation}
+                    onChange={(e) => setWorkLocation(e.target.value)}
+                    onFocus={() => setShowLocationDropdown(true)}
+                    className="text-sm bg-transparent outline-none flex-1 min-w-0"
+                  />
+                  <ChevronDown
+                    className={`w-3 h-3 text-gray-400 cursor-pointer transition-transform ${showLocationDropdown ? 'rotate-180' : ''}`}
+                    onClick={() => setShowLocationDropdown(!showLocationDropdown)}
+                  />
                 </div>
 
                 {/* Dropdown Menu */}
@@ -550,7 +599,7 @@ export default function JobListing() {
                         All Locations
                         {workLocation === '' && <Check className="w-4 h-4" />}
                       </div>
-                      {uniqueLocations.map((loc) => (
+                      {filteredLocations.map((loc) => (
                         <div
                           key={loc}
                           className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-50 rounded flex items-center justify-between ${workLocation === loc ? 'bg-blue-50 text-blue-600' : 'text-gray-700'}`}
@@ -569,16 +618,42 @@ export default function JobListing() {
               </div>
 
               {/* Experience */}
-              <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full md:w-[180px] border border-gray-300">
-                <Briefcase className="w-4 h-4 text-gray-400" />
-                <input
-                  type="text"
-                  placeholder="Experience"
-                  value={experience}
-                  onChange={(e) => setExperience(e.target.value)}
-                  className="text-sm bg-transparent outline-none flex-1 min-w-0"
-                />
-                <ChevronDown className="w-3 h-3 text-gray-400" />
+              <div className="relative w-full md:w-[180px]" ref={experienceDropdownRef}>
+                <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300 focus-within:border-blue-500 focus-within:ring-1 focus-within:ring-blue-500">
+                  <Briefcase className="w-4 h-4 text-gray-400" />
+                  <input
+                    type="text"
+                    placeholder="Experience"
+                    value={experience}
+                    onChange={(e) => setExperience(e.target.value)}
+                    onFocus={() => setShowExperienceDropdown(true)}
+                    className="text-sm bg-transparent outline-none flex-1 min-w-0"
+                  />
+                  <ChevronDown
+                    className={`w-3 h-3 text-gray-400 cursor-pointer transition-transform ${showExperienceDropdown ? 'rotate-180' : ''}`}
+                    onClick={() => setShowExperienceDropdown(!showExperienceDropdown)}
+                  />
+                </div>
+
+                {showExperienceDropdown && (
+                  <div className="absolute z-50 mt-1 w-[240px] bg-white rounded-lg shadow-lg border border-gray-200 max-h-60 overflow-y-auto">
+                    <div className="p-1">
+                      {experienceRanges.map((range) => (
+                        <div
+                          key={range}
+                          className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-50 rounded flex items-center justify-between ${experience === range ? 'bg-blue-50 text-blue-600' : 'text-gray-700'}`}
+                          onClick={() => {
+                            setExperience(range);
+                            setShowExperienceDropdown(false);
+                          }}
+                        >
+                          {range}
+                          {experience === range && <Check className="w-4 h-4" />}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
 
               {/* Date */}
