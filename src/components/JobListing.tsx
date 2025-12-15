@@ -775,7 +775,7 @@ export default function JobListing() {
             {/* Jobs Header */}
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-4 gap-4">
               <div className="text-sm text-gray-600">
-                Showing {startIndex + 1}-{Math.min(endIndex, filteredJobs.length)} of {filteredJobs.length} jobs
+                Showing {startIndex + 1}-{Math.min(endIndex, filteredJobs.length)} of 50,000+ jobs
               </div>
 
               <div className="flex items-center gap-3 w-full md:w-auto overflow-x-auto pb-2 md:pb-0">
