@@ -52,40 +52,6 @@ export default function JobCard({ job, index }: JobCardProps) {
     return companyName.charAt(0).toUpperCase();
   };
 
-  // Generate realistic hourly rate based on job title and company
-  const generateHourlyRate = (title: string, company: string): string => {
-    const rates: Record<string, number> = {
-      'senior': 250,
-      'junior': 150,
-      'middle': 180,
-      'lead': 300,
-      'principal': 350,
-      'manager': 280,
-      'director': 400,
-    };
-
-    const lowerTitle = title.toLowerCase();
-    let baseRate = 120; // Default rate
-
-    for (const [level, rate] of Object.entries(rates)) {
-      if (lowerTitle.includes(level)) {
-        baseRate = rate;
-        break;
-      }
-    }
-
-    // Adjust based on company size/reputation
-    const bigTech = ['google', 'amazon', 'microsoft', 'apple', 'facebook', 'netflix'];
-    if (bigTech.some(tech => company.toLowerCase().includes(tech))) {
-      baseRate += 50;
-    }
-
-    // Add some randomness
-    const randomAdjustment = Math.floor(Math.random() * 40) - 20;
-    const finalRate = Math.max(80, baseRate + randomAdjustment);
-    return `$${finalRate}/hr`;
-  };
-
   // Format date to "time ago" style
   const timeAgo = (dateString: string) => {
     try {
@@ -172,12 +138,22 @@ export default function JobCard({ job, index }: JobCardProps) {
     e.preventDefault();
   };
 
+  const getSalaryDisplay = (job: Job) => {
+    if (job.salaryMin && job.salaryMin > 0) {
+      if (job.salaryMax && job.salaryMax > job.salaryMin) {
+        return `$${job.salaryMin.toLocaleString()} - $${job.salaryMax.toLocaleString()}`;
+      }
+      return `$${job.salaryMin.toLocaleString()}`;
+    }
+    return null;
+  };
+
   // Get the data for display
   const backgroundColor = getJobColor(job.title, job.category);
   const logoColor = logoColors[index % logoColors.length];
   const logo = getCompanyLogo(job.company.name);
 
-  const rate = generateHourlyRate(job.title, job.company.name);
+  const salaryDisplay = getSalaryDisplay(job);
   // job.employmentType is string[] in Job, but old logic expected string or string[]? 
   // Let's adjust generateTags to accept string[]
   const tags = generateTags(job.title, job.employmentType);
@@ -237,7 +213,9 @@ export default function JobCard({ job, index }: JobCardProps) {
       {/* Footer */}
       <div className="flex items-center justify-between pt-2 border-t border-gray-300 border-opacity-30">
         <div className="min-w-0 flex-1 pr-2"> {/* Added min-w-0 and pr-2 for spacing */}
-          <div className="text-gray-900 text-base mb-0.5">{rate}</div>
+          {salaryDisplay && (
+            <div className="text-gray-900 text-base mb-0.5">{salaryDisplay}</div>
+          )}
           <div className="text-gray-600 text-xs line-clamp-2">{job.location || 'Remote'}</div>
         </div>
         <div className="flex-shrink-0"> {/* Wrapper with flex-shrink-0 */}
