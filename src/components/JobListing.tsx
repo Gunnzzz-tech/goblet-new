@@ -81,9 +81,41 @@ export default function JobListing() {
         job.location?.toLowerCase().includes(workLocation.toLowerCase());
 
       // Experience filter
-      const matchesExperience = !experience ||
-        job.experienceLevel?.toLowerCase().includes(experience.toLowerCase()) ||
-        job.title.toLowerCase().includes(experience.toLowerCase());
+      let matchesExperience = true;
+      if (experience) {
+        const rangeMatch = experience.match(/(\d+)\s*-\s*(\d+)/);
+        const plusMatch = experience.match(/(\d+)\+/);
+
+        if (rangeMatch || plusMatch) {
+          const filterMin = rangeMatch ? parseInt(rangeMatch[1]) : parseInt(plusMatch![1]);
+          const filterMax = rangeMatch ? parseInt(rangeMatch[2]) : 100;
+
+          const jobExpStr = job.experienceLevel || '';
+          const jobNumMatch = jobExpStr.match(/(\d+)/);
+
+          if (jobNumMatch) {
+            const jobYears = parseInt(jobNumMatch[1]);
+            // Check if job requirement falls within filter range (loosely)
+            // If job says "3 years", and filter is "2-5", it matches.
+            matchesExperience = jobYears >= filterMin && jobYears <= filterMax;
+          } else {
+            // Handle keywords if no number found
+            const lowerExp = jobExpStr.toLowerCase();
+            if (filterMin === 0 && lowerExp.includes('entry')) {
+              matchesExperience = true;
+            } else if (filterMin >= 5 && (lowerExp.includes('senior') || lowerExp.includes('lead'))) {
+              matchesExperience = true;
+            } else {
+              // Fallback to strict string match if numerical comparison wasn't possible
+              matchesExperience = lowerExp.includes(experience.toLowerCase());
+            }
+          }
+        } else {
+          // Not a range query, use standard string search
+          matchesExperience = (job.experienceLevel?.toLowerCase().includes(experience.toLowerCase()) ||
+            job.title.toLowerCase().includes(experience.toLowerCase())) ?? false;
+        }
+      }
 
       // Job type filter (Employment Type: In office, Remote, Hybrid)
       const matchesJobType = !employmentType.length || employmentType.some(type => {
