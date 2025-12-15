@@ -165,24 +165,41 @@ export default function JobListing() {
         job.experienceLevel?.toLowerCase().includes(experience.toLowerCase()) ||
         job.title.toLowerCase().includes(experience.toLowerCase());
 
-      // Job type filter
-      const matchesJobType = !jobType ||
-        job.employmentType?.some(type => type.toLowerCase().includes(jobType.toLowerCase()));
+      // Job type filter (Employment Type: In office, Remote, Hybrid)
+      const matchesJobType = !employmentType.length || employmentType.some(type => {
+        const t = type.toLowerCase();
+        const isRemote = job.isRemote ||
+          job.location?.toLowerCase().includes('remote') ||
+          job.description?.toLowerCase().includes('remote job') ||
+          job.title.toLowerCase().includes('remote');
+
+        const isHybrid = job.location?.toLowerCase().includes('hybrid') ||
+          job.description?.toLowerCase().includes('hybrid') ||
+          job.employmentType?.some(et => et.toLowerCase().includes('hybrid'));
+
+        if (t === 'remote') return isRemote;
+        if (t === 'hybrid') return isHybrid;
+        if (t === 'in office') return !isRemote && !isHybrid;
+
+        // Fallback for any other types if added later
+        return job.employmentType?.some(et => et.toLowerCase().includes(t));
+      });
 
       // Category filter
       const matchesCategory = !category ||
         job.category?.toLowerCase().includes(category.toLowerCase());
 
-      // Work schedule filter
+      // Working schedule filter
       const matchesWorkSchedule = workSchedule.length === 0 ||
         workSchedule.some(schedule =>
-          job.workSchedule?.some(ws => ws.toLowerCase().includes(schedule.toLowerCase()))
+          job.workSchedule?.some(ws => ws.toLowerCase().includes(schedule.toLowerCase())) ||
+          job.employmentType?.some(et => et.toLowerCase().includes(schedule.toLowerCase()))
         );
 
       return matchesKeyword && matchesLocation && matchesExperience &&
         matchesJobType && matchesCategory && matchesWorkSchedule;
     });
-  }, [allJobs, keyword, workLocation, experience, jobType, category, workSchedule]);
+  }, [allJobs, keyword, workLocation, experience, employmentType, category, workSchedule]);
 
   // Sort jobs
   const sortedJobs = useMemo(() => {
@@ -305,7 +322,7 @@ export default function JobListing() {
                 <div>
                   <h4 className="text-sm font-medium mb-3">Working schedule</h4>
                   <div className="space-y-2">
-                    {['Full time', 'Part time', 'Internship', 'Project work', 'Volunteering'].map((schedule) => (
+                    {['Full time', 'Part time', 'Internship'].map((schedule) => (
                       <label key={schedule} className="flex items-center">
                         <input
                           type="checkbox"
@@ -323,7 +340,7 @@ export default function JobListing() {
                 <div>
                   <h4 className="text-sm font-medium mb-3">Employment type</h4>
                   <div className="space-y-2">
-                    {['Full day', 'Flexible schedule', 'Shift work', 'Distant work', 'Shift method'].map((type) => (
+                    {['In office', 'Remote', 'Hybrid'].map((type) => (
                       <label key={type} className="flex items-center">
                         <input
                           type="checkbox"
@@ -357,7 +374,7 @@ export default function JobListing() {
                   <div>
                     <h4 className="text-sm font-medium mb-3">Working schedule</h4>
                     <div className="space-y-2">
-                      {['Full time', 'Part time', 'Internship', 'Project work', 'Volunteering'].map((schedule) => (
+                      {['Full time', 'Part time', 'Internship'].map((schedule) => (
                         <label key={schedule} className="flex items-center">
                           <input
                             type="checkbox"
@@ -375,7 +392,7 @@ export default function JobListing() {
                   <div>
                     <h4 className="text-sm font-medium mb-3">Employment type</h4>
                     <div className="space-y-2">
-                      {['Full day', 'Flexible schedule', 'Shift work', 'Distant work', 'Shift method'].map((type) => (
+                      {['In office', 'Remote', 'Hybrid'].map((type) => (
                         <label key={type} className="flex items-center">
                           <input
                             type="checkbox"
