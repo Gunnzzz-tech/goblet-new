@@ -4,9 +4,9 @@
   "description": "Modern job portal platform connecting job seekers with employers",
   "main": "index.js",
   "scripts": {
-    "dev": "node scripts/generate-snapshot.js && npx vite",
-    "build": "node scripts/generate-snapshot.js && npx vite build",
-    "start": "npx vite preview"
+    "dev": "node scripts/generate-snapshot.js && node node_modules/vite/bin/vite.js",
+    "build": "node scripts/generate-snapshot.js && node node_modules/vite/bin/vite.js build",
+    "start": "node node_modules/vite/bin/vite.js preview"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.9",
