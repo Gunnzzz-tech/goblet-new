@@ -331,6 +331,37 @@ class ApiClient {
           const locationParts = [city, state, country].filter(Boolean);
           const location = locationParts.join(', ') || 'Remote';
 
+          // Helper for inferring schedule
+          const inferWorkSchedule = (title: string, desc: string, type: string): string[] => {
+            const schedules: string[] = [];
+            const text = `${title} ${desc} ${type}`.toLowerCase();
+
+            if (text.includes('full time') || text.includes('full-time')) schedules.push('Full time');
+            if (text.includes('part time') || text.includes('part-time')) schedules.push('Part time');
+            if (text.includes('contract')) schedules.push('Contract');
+            if (text.includes('intern') || text.includes('internship')) schedules.push('Internship');
+
+            // Default to full time if nothing else found and it's a standard role
+            if (schedules.length === 0) schedules.push('Full time');
+
+            return [...new Set(schedules)];
+          };
+
+          // Helper for inferring employment type (location mode)
+          const inferEmploymentType = (title: string, desc: string, loc: string, type: string): string[] => {
+            const types: string[] = [];
+            const text = `${title} ${desc} ${loc} ${type}`.toLowerCase();
+
+            if (text.includes('remote')) types.push('Remote');
+            else if (text.includes('hybrid')) types.push('Hybrid');
+            else types.push('In office'); // Default to In office if not remote/hybrid
+
+            return types;
+          };
+
+          const workSchedule = inferWorkSchedule(title || '', description || '', jobType || '');
+          const employmentType = inferEmploymentType(title || '', description || '', location, jobType || '');
+
           // Parse salary
           let salaryMin = 0, salaryMax = 0;
           if (salary) {
@@ -351,9 +382,9 @@ class ApiClient {
             role: title,
             category: category || 'General',
             location,
-            isRemote: location.toLowerCase().includes('remote') || description.toLowerCase().includes('remote'),
-            workSchedule: jobType ? [jobType] : [],
-            employmentType: jobType ? [jobType] : [],
+            isRemote: employmentType.includes('Remote'),
+            workSchedule: workSchedule,
+            employmentType: employmentType,
             experienceLevel: experience || 'Not specified',
             salaryMin,
             salaryMax,

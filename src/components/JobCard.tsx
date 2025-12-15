@@ -82,37 +82,35 @@ export default function JobCard({ job, index }: JobCardProps) {
 
   const formattedDate = timeAgo(job.createdAt);
 
-  // Generate tags based on job title and type
-  const generateTags = (title: string, type?: string[]): string[] => {
+  // Generate tags based on job data
+  const generateTags = (job: Job): string[] => {
     // Always include AI Jobs tag first
     const tags: string[] = ['AI Jobs'];
-    const lowerTitle = title.toLowerCase();
 
-    // Experience level tags
-    if (lowerTitle.includes('senior')) tags.push('Senior level');
-    else if (lowerTitle.includes('junior')) tags.push('Junior level');
-    else if (lowerTitle.includes('mid') || lowerTitle.includes('middle')) tags.push('Middle level');
-    else tags.push('Entry level');
-
-    // Work schedule tags
-    const schedules = ['Full time', 'Part time', 'Contract', 'Internship'];
-    tags.push(schedules[Math.floor(Math.random() * schedules.length)]);
-
-    // Work type tags
-    const workTypes = ['Distant', 'On-site', 'Hybrid'];
-    tags.push(workTypes[Math.floor(Math.random() * workTypes.length)]);
-
-    // Additional tags based on type
-    if (type && type.length > 0) {
-      const typeStr = type[0].toLowerCase();
-      if (typeStr.includes('project')) tags.push('Project work');
-      if (typeStr.includes('flex')) tags.push('Flexible schedule');
+    // Experience level
+    if (job.experienceLevel && job.experienceLevel !== 'Not specified') {
+      tags.push(job.experienceLevel);
+    } else {
+      // Fallback inference if experience is missing but title hints at it
+      const lowerTitle = job.title.toLowerCase();
+      if (lowerTitle.includes('senior')) tags.push('Senior level');
+      else if (lowerTitle.includes('junior')) tags.push('Junior level');
+      else if (lowerTitle.includes('intern')) tags.push('Internship');
+      else tags.push('Entry level');
     }
 
-    // Add shift work randomly
-    if (Math.random() > 0.7) tags.push('Shift work');
+    // Work schedule (Full time, Part time, etc.)
+    if (job.workSchedule && job.workSchedule.length > 0) {
+      tags.push(...job.workSchedule);
+    }
 
-    return tags.slice(0, 4); // Limit to 4 tags
+    // Employment type (Remote, Hybrid, In office)
+    if (job.employmentType && job.employmentType.length > 0) {
+      tags.push(...job.employmentType);
+    }
+
+    // Remove duplicates and limit
+    return [...new Set(tags)].slice(0, 4);
   };
 
   // Handle apply button click
@@ -156,7 +154,7 @@ export default function JobCard({ job, index }: JobCardProps) {
   const salaryDisplay = getSalaryDisplay(job);
   // job.employmentType is string[] in Job, but old logic expected string or string[]? 
   // Let's adjust generateTags to accept string[]
-  const tags = generateTags(job.title, job.employmentType);
+  const tags = generateTags(job);
   const isBookmarked = Math.random() > 0.8; // Random bookmarks
   const hasApplyUrl = job.applyUrl && job.applyUrl.trim() !== '';
 
