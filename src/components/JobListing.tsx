@@ -1,6 +1,6 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
-import { Search, Loader2, MapPin, Briefcase, Calendar, ChevronDown, Filter, X } from 'lucide-react';
+import { Search, Loader2, MapPin, Briefcase, Calendar, ChevronDown, Filter, X, Check } from 'lucide-react';
 import { api, Job } from '../lib/api';
 import JobCard from './JobCard';
 import { gtm } from '../lib/gtm';
@@ -30,6 +30,10 @@ export default function JobListing() {
   const jobsPerPage = 20;
   const [sortBy, setSortBy] = useState('lastUpdated')
   const [showMobileFilters, setShowMobileFilters] = useState(false);
+
+  // Location dropdown state
+  const [showLocationDropdown, setShowLocationDropdown] = useState(false);
+  const locationDropdownRef = useRef<HTMLDivElement>(null);
 
   // Simplified categories state for AI/Non-AI filtering (Sidebar)
   const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
@@ -151,6 +155,34 @@ export default function JobListing() {
       }
     });
   }, [filteredJobs, sortBy]);
+
+  // Extract unique locations
+  const uniqueLocations = useMemo(() => {
+    const locations = allJobs
+      .map(job => job.location)
+      .filter(loc => loc && loc.trim() !== '') // Filter out empty/null
+      .map(loc => loc!.trim()); // Non-null assertion safe due to filter
+
+    // De-duplicate
+    return [...new Set(locations)].sort((a, b) => a.localeCompare(b));
+  }, [allJobs]);
+
+  // Handle outside click for location dropdown
+  useEffect(() => {
+    const handleClickOutside = (event: MouseEvent) => {
+      if (
+        locationDropdownRef.current &&
+        !locationDropdownRef.current.contains(event.target as Node)
+      ) {
+        setShowLocationDropdown(false);
+      }
+    };
+
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+    };
+  }, []);
 
   const toggleWorkSchedule = (schedule: string) => {
     setWorkSchedule((prev) =>
@@ -388,17 +420,49 @@ export default function JobListing() {
           <div className="flex-1 min-w-0">
             {/* Horizontal Filters Row */}
             <div className="flex flex-wrap items-center gap-4 mb-6">
-              {/* Work Location */}
-              <div className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full md:w-[180px] border border-gray-300">
-                <MapPin className="w-4 h-4 text-gray-400" />
-                <input
-                  type="text"
-                  placeholder="Work location"
-                  value={workLocation}
-                  onChange={(e) => setWorkLocation(e.target.value)}
-                  className="text-sm bg-transparent outline-none flex-1 min-w-0"
-                />
-                <ChevronDown className="w-3 h-3 text-gray-400" />
+              {/* Work Location Dropdown */}
+              <div className="relative w-full md:w-[180px]" ref={locationDropdownRef}>
+                <div
+                  className="flex items-center gap-2 bg-white rounded-lg px-3 py-2 w-full border border-gray-300 cursor-pointer hover:border-blue-400 transition-colors"
+                  onClick={() => setShowLocationDropdown(!showLocationDropdown)}
+                >
+                  <MapPin className="w-4 h-4 text-gray-400" />
+                  <span className={`text-sm flex-1 truncate ${workLocation ? 'text-gray-900' : 'text-gray-400'}`}>
+                    {workLocation || "Work location"}
+                  </span>
+                  <ChevronDown className={`w-3 h-3 text-gray-400 transition-transform ${showLocationDropdown ? 'rotate-180' : ''}`} />
+                </div>
+
+                {/* Dropdown Menu */}
+                {showLocationDropdown && (
+                  <div className="absolute z-50 mt-1 w-[240px] bg-white rounded-lg shadow-lg border border-gray-200 max-h-60 overflow-y-auto">
+                    <div className="p-1">
+                      <div
+                        className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-50 rounded flex items-center justify-between ${workLocation === '' ? 'bg-blue-50 text-blue-600' : 'text-gray-700'}`}
+                        onClick={() => {
+                          setWorkLocation('');
+                          setShowLocationDropdown(false);
+                        }}
+                      >
+                        All Locations
+                        {workLocation === '' && <Check className="w-4 h-4" />}
+                      </div>
+                      {uniqueLocations.map((loc) => (
+                        <div
+                          key={loc}
+                          className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-50 rounded flex items-center justify-between ${workLocation === loc ? 'bg-blue-50 text-blue-600' : 'text-gray-700'}`}
+                          onClick={() => {
+                            setWorkLocation(loc);
+                            setShowLocationDropdown(false);
+                          }}
+                        >
+                          {loc}
+                          {workLocation === loc && <Check className="w-4 h-4" />}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
 
               {/* Experience */}
