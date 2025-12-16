@@ -8,6 +8,8 @@ import ContactPage from './pages/Contact';
 import EmployerDashboard from './pages/EmployerDashboard';
 import ReferAndEarn from './pages/ReferAndEarn';
 import AuthCallback from './components/AuthCallback';
+import BlogListing from './pages/BlogListing';
+import BlogPost from './pages/BlogPost';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { AuthProvider } from './lib/auth-context';
 import { useEffect } from 'react';
@@ -57,6 +59,8 @@ function GTMPageViewTracker() {
         default:
           if (location.pathname.startsWith('/jobs/')) {
             pageTitle = 'Job Details | Job Portal';
+          } else if (location.pathname.startsWith('/blog')) {
+            pageTitle = 'Blog | Job Portal';
           }
       }
 
@@ -88,6 +92,8 @@ function App() {
               <Route path="contact" element={<ContactPage />} />
               <Route path="refer" element={<ReferAndEarn />} />
               <Route path="employer/dashboard" element={<EmployerDashboard />} />
+              <Route path="blog" element={<BlogListing />} />
+              <Route path="blog/:slug" element={<BlogPost />} />
             </Route>
             <Route path="/auth/callback" element={<AuthCallback />} />
           </Routes>
