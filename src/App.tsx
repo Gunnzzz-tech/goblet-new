@@ -81,6 +81,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Layout />}>
               <Route index element={<JobListing />} />
+              <Route path="jobs" element={<JobListing />} />
               <Route path="about-us" element={<LandingPage />} />
               <Route path="jobs/:slug" element={<JobDetails />} />
               <Route path="pricing" element={<PricingPage />} />
