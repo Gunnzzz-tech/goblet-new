@@ -70,7 +70,6 @@ export default function BlogPost() {
                         <div>
                             <div className="flex items-center gap-2 mb-0.5">
                                 <span className="font-medium text-gray-900">{post.author.name}</span>
-                                <button className="text-green-700 text-sm hover:text-green-800 font-medium">Follow</button>
                             </div>
                             <div className="flex items-center gap-2 text-sm text-gray-500">
                                 <span>{post.readTime}</span>
@@ -81,7 +80,10 @@ export default function BlogPost() {
                     </div>
 
                     <div className="flex items-center gap-4 text-gray-500">
-                        <div className="flex items-center gap-1 cursor-pointer hover:text-gray-900">
+                        <div className="flex items-center gap-1 cursor-pointer hover:text-gray-900" onClick={() => {
+                            navigator.clipboard.writeText(window.location.href);
+                            alert('Link copied to clipboard!');
+                        }}>
                             <Share className="w-5 h-5" />
                         </div>
                         <div className="flex items-center gap-1 cursor-pointer hover:text-gray-900">
@@ -135,7 +137,10 @@ export default function BlogPost() {
                     </div>
 
                     <div className="flex items-center gap-4">
-                        <button className="text-gray-500 hover:text-black transition-colors">
+                        <button className="text-gray-500 hover:text-black transition-colors" onClick={() => {
+                            navigator.clipboard.writeText(window.location.href);
+                            alert('Link copied to clipboard!');
+                        }}>
                             <Share className="w-5 h-5" />
                         </button>
                         <button className="text-gray-500 hover:text-black transition-colors">
