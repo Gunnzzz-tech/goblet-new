@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { blogPosts, BlogPost as BlogPostType } from '../data/blogs';
 import { MessageCircle, ThumbsUp, Share, Bookmark, MoreHorizontal } from 'lucide-react';
+import SEO from '../components/SEO';
 
 export default function BlogPost() {
     const { slug } = useParams();
@@ -49,6 +50,12 @@ export default function BlogPost() {
 
     return (
         <div className="min-h-screen bg-white font-serif"> {/* Using serif for reading experience */}
+            <SEO
+                title={post.title}
+                description={post.subtitle}
+                image={post.image}
+                type="article"
+            />
             <article className="max-w-3xl mx-auto px-5 pt-12 pb-24">
 
                 {/* Title & Subtitle */}

@@ -5,6 +5,7 @@ import { api, Job } from '../lib/api';
 import JobCard from './JobCard';
 import { gtm } from '../lib/gtm';
 import { Menu, Transition } from '@headlessui/react'
+import SEO from './SEO';
 
 export default function JobListing() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -324,8 +325,12 @@ export default function JobListing() {
 
 
   return (
-    <div className="min-h-screen bg-gray-50 py-6">
-      <div className="max-w-[1400px] mx-auto px-4 md:px-6">
+    <div className="min-h-screen bg-gray-50 pt-8 pb-12">
+      <SEO
+        title="Jobs"
+        description="Browse thousands of job opportunities. Find your next role with Joblet's AI-powered job matching."
+      />
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Search Bar & Mobile Filter Toggle */}
         <form onSubmit={handleSearch} className="mb-6">
           <div className="flex flex-col md:flex-row gap-4">

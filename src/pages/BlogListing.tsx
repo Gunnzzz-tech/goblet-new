@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { blogPosts } from '../data/blogs';
 import { Bookmark, MoreHorizontal } from 'lucide-react';
+import SEO from '../components/SEO';
 
 export default function BlogListing() {
     const [activeTab, setActiveTab] = useState<'foryou' | 'featured'>('foryou');
@@ -14,6 +15,11 @@ export default function BlogListing() {
 
     return (
         <div className="min-h-screen bg-white font-sans">
+            <SEO
+                title="Blog"
+                description="Read the latest insights and trends on job searching, career development, and the future of work."
+                type="blog"
+            />
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20">
                 <div className="flex flex-col lg:flex-row gap-12">
 
