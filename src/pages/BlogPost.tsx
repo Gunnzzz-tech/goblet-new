@@ -156,20 +156,7 @@ export default function BlogPost() {
                     </div>
                 </div>
 
-                {/* Author Bio Footer */}
-                <div className="mt-12 p-8 bg-gray-50 rounded-xl font-sans">
-                    <div className="flex items-start justify-between">
-                        <div>
-                            <h3 className="font-bold text-xl mb-2">Written by {post.author.name}</h3>
-                            <div className="text-gray-600 mb-4">{post.author.bio}</div>
-                            <div className="text-sm text-gray-500 mb-4">2K Followers • Editor for Joblet AI</div>
-                            <button className="px-4 py-2 bg-black text-white rounded-full text-sm font-medium hover:bg-gray-800 transition-colors">
-                                Message
-                            </button>
-                        </div>
-                        <img src={post.author.avatar} alt="" className="w-16 h-16 rounded-full object-cover hidden sm:block" />
-                    </div>
-                </div>
+
 
             </article>
         </div>
