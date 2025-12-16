@@ -117,7 +117,7 @@ export default function BlogListing() {
                     {/* Sidebar (Desktop Only) */}
                     <div className="hidden lg:block lg:w-1/3 pl-8 border-l border-gray-100 min-h-screen">
                         <div className="sticky top-24">
-                            <h3 className="font-bold text-gray-900 mb-6">Staff Picks</h3>
+                            <h3 className="font-bold text-gray-900 mb-6">Suggested</h3>
                             <ul className="space-y-6 mb-10">
                                 {blogPosts.slice(0, 3).map((post) => (
                                     <li key={`staff-${post.id}`} className="cursor-pointer group" onClick={() => navigate(`/blog/${post.slug}`)}>
