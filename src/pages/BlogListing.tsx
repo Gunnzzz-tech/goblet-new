@@ -141,25 +141,7 @@ export default function BlogListing() {
                                 ))}
                             </div>
 
-                            <div className="space-y-4">
-                                <h3 className="font-bold text-gray-900">Who to follow</h3>
-                                {[1, 2].map((i) => (
-                                    <div key={i} className="flex items-center justify-between">
-                                        <div className="flex items-center gap-3">
-                                            <div className="w-8 h-8 rounded-full bg-gray-200 overflow-hidden">
-                                                <img src={`https://i.pravatar.cc/150?u=${i}`} alt="" className="w-full h-full object-cover" />
-                                            </div>
-                                            <div>
-                                                <div className="font-bold text-sm">Tech Insider</div>
-                                                <div className="text-xs text-gray-500">Tech News & Reviews</div>
-                                            </div>
-                                        </div>
-                                        <button className="border border-gray-900 rounded-full px-3 py-1 text-sm font-medium hover:bg-gray-50">
-                                            Follow
-                                        </button>
-                                    </div>
-                                ))}
-                            </div>
+
                         </div>
                     </div>
 
