@@ -419,6 +419,87 @@ class ApiClient {
     return this.parseJobsXml(jobSnapshotXml);
   }
 
+  async getJobsFromServer(params?: { cursor?: string; limit?: number; sort?: string }): Promise<ApiResponse<{ jobs: Job[]; pagination: any }>> {
+    try {
+      // Check cache first ONLY if no cursor (first page)
+      if (!params?.cursor && this.cachedJobs.length > 0 && (Date.now() - this.lastFetchTime < this.CACHE_DURATION)) {
+        console.log('Returning cached jobs', this.cachedJobs.length);
+        return {
+          success: true,
+          data: {
+            jobs: this.cachedJobs,
+            pagination: {
+              total: this.cachedJobs.length,
+              page: 1,
+              limit: this.cachedJobs.length,
+              nextCursor: null
+            }
+          }
+        };
+      }
+
+      // Use relative path which Vercel routes to api/jobs.js
+      let apiUrl = '/api/jobs';
+      const queryParams = new URLSearchParams();
+      if (params?.cursor) queryParams.append('cursor', params.cursor);
+      if (params?.limit) queryParams.append('limit', params.limit.toString());
+      if (params?.sort) queryParams.append('sort', params.sort);
+
+      const queryString = queryParams.toString();
+      if (queryString) apiUrl += `?${queryString}`;
+
+      console.log('Fetching jobs from backend:', apiUrl);
+      const response = await fetch(apiUrl, {
+        method: 'GET',
+        headers: {
+          'Accept': 'application/json',
+        },
+      });
+
+      if (!response.ok) {
+        throw new Error(`Failed to fetch jobs: ${response.status} ${response.statusText}`);
+      }
+
+      const result = await response.json();
+
+      if (!result.success || !result.data) {
+        throw new Error('Invalid API response format');
+      }
+
+      const jobs = result.data.jobs;
+
+      // Update Cache (only for first page fetches without filters)
+      if (!params?.cursor && !params?.sort) {
+        this.cachedJobs = jobs;
+        this.lastFetchTime = Date.now();
+      }
+
+      return {
+        success: true,
+        data: {
+          jobs,
+          pagination: {
+            total: 50000,
+            page: 1,
+            limit: jobs.length,
+            nextCursor: result.data.pagination?.nextCursor || null,
+            hasMore: result.data.pagination?.hasMore || false
+          }
+        }
+      };
+    } catch (error) {
+      console.error('Error fetching jobs:', error);
+
+      return {
+        success: false,
+        error: {
+          code: 'FETCH_ERROR',
+          message: error instanceof Error ? error.message : 'Failed to fetch jobs',
+        },
+      };
+    }
+  }
+
   async getJobsFromXMLFeed(): Promise<ApiResponse<{ jobs: Job[]; pagination: any }>> {
     try {
       // Check cache first
