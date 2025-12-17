@@ -12,7 +12,10 @@ try {
         serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
     }
 } catch (error) {
-    console.warn('⚠️ Error parsing FIREBASE_SERVICE_ACCOUNT env var.');
+    console.error('⚠️ Error parsing FIREBASE_SERVICE_ACCOUNT env var:', error.message);
+    if (process.env.FIREBASE_SERVICE_ACCOUNT) {
+        console.error('Value starts with:', process.env.FIREBASE_SERVICE_ACCOUNT.substring(0, 20));
+    }
 }
 
 if (!admin.apps.length) {
