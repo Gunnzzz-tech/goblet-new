@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { blogPosts, BlogPost as BlogPostType } from '../data/blogs';
-import { MessageCircle, ThumbsUp, Share, Bookmark, MoreHorizontal } from 'lucide-react';
+import { MessageCircle, ThumbsUp, Bookmark, MoreHorizontal } from 'lucide-react';
 import SEO from '../components/SEO';
+import SharePopup from '../components/SharePopup';
 
 export default function BlogPost() {
     const { slug } = useParams();
@@ -87,12 +88,10 @@ export default function BlogPost() {
                     </div>
 
                     <div className="flex items-center gap-4 text-gray-500">
-                        <div className="flex items-center gap-1 cursor-pointer hover:text-gray-900" onClick={() => {
-                            navigator.clipboard.writeText(window.location.href);
-                            alert('Link copied to clipboard!');
-                        }}>
-                            <Share className="w-5 h-5" />
-                        </div>
+                        <SharePopup
+                            url={window.location.href}
+                            iconOnly={true}
+                        />
                         <div className="flex items-center gap-1 cursor-pointer hover:text-gray-900">
                             <Bookmark className="w-5 h-5" />
                         </div>
@@ -144,12 +143,10 @@ export default function BlogPost() {
                     </div>
 
                     <div className="flex items-center gap-4">
-                        <button className="text-gray-500 hover:text-black transition-colors" onClick={() => {
-                            navigator.clipboard.writeText(window.location.href);
-                            alert('Link copied to clipboard!');
-                        }}>
-                            <Share className="w-5 h-5" />
-                        </button>
+                        <SharePopup
+                            url={window.location.href}
+                            iconOnly={true}
+                        />
                         <button className="text-gray-500 hover:text-black transition-colors">
                             <Bookmark className="w-5 h-5" />
                         </button>
