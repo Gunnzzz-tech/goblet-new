@@ -437,7 +437,7 @@ class ApiClient {
         };
       }
 
-      // Use the proxy path configured in vite.config.ts
+      // Use relative path which Vercel routes to api/jobs.js
       const apiUrl = '/api/jobs';
 
       console.log('Fetching XML feed from:', apiUrl);
