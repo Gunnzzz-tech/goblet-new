@@ -128,23 +128,21 @@ export default function JobListing() {
           return (a.salaryMin || 0) - (b.salaryMin || 0);
         case 'relevant':
         default:
-          // For relevant, we could just keep default, or maybe prioritise exact matches if we had score.
-          // For now, keeping default order (often already loosely sorted or random)
           return 0;
       }
     });
   }, [filteredJobs, sortBy]);
 
-  // Extract unique locations
+  // Extract unique locations from loaded jobs
   const uniqueLocations = useMemo(() => {
-    const locations = allJobs
+    const locations = jobs
       .map(job => job.location)
       .filter(loc => loc && loc.trim() !== '') // Filter out empty/null
       .map(loc => loc!.trim()); // Non-null assertion safe due to filter
 
     // De-duplicate
     return [...new Set(locations)].sort((a, b) => a.localeCompare(b));
-  }, [allJobs]);
+  }, [jobs]);
 
   const filteredLocations = useMemo(() => {
     return workLocation
@@ -152,22 +150,9 @@ export default function JobListing() {
       : uniqueLocations;
   }, [uniqueLocations, workLocation]);
 
-  // Handle outside click for location and experience dropdowns
-  useEffect(() => {
-    const handleClickOutside = (event: MouseEvent) => {
-      if (locationDropdownRef.current && !locationDropdownRef.current.contains(event.target as Node)) {
-        setShowLocationDropdown(false);
-      }
-      if (experienceDropdownRef.current && !experienceDropdownRef.current.contains(event.target as Node)) {
-        setShowExperienceDropdown(false);
-      }
-    };
-
-    document.addEventListener('mousedown', handleClickOutside);
-    return () => {
-      document.removeEventListener('mousedown', handleClickOutside);
-    };
-  }, []);
+  // Pagination / Display List
+  // For infinite scroll/load more, we display the sorted, filtered list
+  const currentJobs = sortedJobs;
 
   const toggleWorkSchedule = (schedule: string) => {
     setWorkSchedule((prev) =>
@@ -216,10 +201,8 @@ export default function JobListing() {
   };
 
   // Pagination
-  const totalPages = Math.ceil(sortedJobs.length / jobsPerPage);
-  const startIndex = (currentPage - 1) * jobsPerPage;
-  const endIndex = startIndex + jobsPerPage;
-  const currentJobs = sortedJobs.slice(startIndex, endIndex);
+  // For infinite scroll/load more, we display all loaded jobs that match client-side filters
+  const currentJobs = filteredJobs;
 
 
 
