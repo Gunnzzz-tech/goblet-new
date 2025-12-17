@@ -1,7 +1,8 @@
 const admin = require('firebase-admin');
 const dotenv = require('dotenv');
 
-dotenv.config();
+const path = require('path');
+dotenv.config({ path: path.join(__dirname, '../.env') });
 
 // Initialize Firebase Admin
 // Checks for service account in environment variables or a local file

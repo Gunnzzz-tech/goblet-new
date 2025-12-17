@@ -1,5 +1,8 @@
 const fetch = require('node-fetch');
 const xml2js = require('xml2js');
+const dotenv = require('dotenv');
+const path = require('path');
+dotenv.config({ path: path.join(__dirname, '../.env') });
 const { db, admin } = require('./firebase');
 
 const XML_URL = 'https://joveo-e30ca98e.s3-accelerate.amazonaws.com/6072781b/80b07119-aab8-48e0-9606-d04b031cb0cb.xml';
