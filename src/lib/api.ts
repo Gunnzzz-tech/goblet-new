@@ -440,20 +440,25 @@ class ApiClient {
       // Use relative path which Vercel routes to api/jobs.js
       const apiUrl = '/api/jobs';
 
-      console.log('Fetching XML feed from:', apiUrl);
+      console.log('Fetching jobs from backend:', apiUrl);
       const response = await fetch(apiUrl, {
         method: 'GET',
         headers: {
-          'Accept': 'application/xml, text/xml, */*',
+          'Accept': 'application/json',
         },
       });
 
       if (!response.ok) {
-        throw new Error(`Failed to fetch XML: ${response.status} ${response.statusText}`);
+        throw new Error(`Failed to fetch jobs: ${response.status} ${response.statusText}`);
       }
 
-      const xmlText = await response.text();
-      const jobs = this.parseJobsXml(xmlText);
+      const result = await response.json();
+
+      if (!result.success || !result.data) {
+        throw new Error('Invalid API response format');
+      }
+
+      const jobs = result.data.jobs;
 
       // Update Cache
       this.cachedJobs = jobs;
@@ -465,8 +470,12 @@ class ApiClient {
           jobs,
           pagination: {
             total: jobs.length,
+            // Map cursor pagination to legacy pagination structure if needed, 
+            // or just pass through what we have.
+            // keeping 'page' and 'limit' generic for compatibility with existing UI if it depends on it.
             page: 1,
-            limit: jobs.length
+            limit: jobs.length,
+            nextCursor: result.data.pagination?.nextCursor
           }
         }
       };
