@@ -182,10 +182,9 @@ class ApiClient {
     workSchedule?: string;
     employment?: string;
     category?: string;
-    page?: number;
     limit?: number;
-    sort?: string;
-    order?: 'asc' | 'desc';
+    cursor?: string; // Changed from page to cursor
+    sort?: string; // 'newest' | 'oldest'
   }) {
     const queryParams = new URLSearchParams();
     if (params) {
@@ -196,7 +195,8 @@ class ApiClient {
       });
     }
     const queryString = queryParams.toString();
-    return this.request<{ jobs: Job[]; pagination: any }>(
+    // Points to http://localhost:5000/api/jobs
+    return this.request<{ jobs: Job[]; pagination: { nextCursor: string | null; hasMore: boolean } }>(
       `/jobs${queryString ? `?${queryString}` : ''}`
     );
   }
