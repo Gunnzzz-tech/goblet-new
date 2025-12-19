@@ -50,23 +50,22 @@ const SharePopup: React.FC<SharePopupProps> = ({ url, label, triggerClassName, i
             </PopoverTrigger>
 
             <PopoverContent className="w-auto max-w-[90vw] p-3" onClick={(e) => e.stopPropagation()}>
-                <div className="flex items-start gap-3">
-                    <div className="flex-1">
-                        <div className="text-xs text-muted-foreground mb-1">Share Link</div>
-                        <div className="bg-gray-100 rounded-md px-3 py-2 text-sm break-all whitespace-normal select-all">{url}</div>
+                <div>
+                    <div className="text-xs text-muted-foreground mb-1">Share Link</div>
+                    <div className="flex items-center gap-2">
+                        <div className="bg-gray-100 rounded-md px-3 py-2 text-sm break-all whitespace-normal select-all flex-1">{url}</div>
+                        <Button
+                            onClick={copyToClipboard}
+                            size="icon"
+                            variant="ghost"
+                            aria-label={copied ? 'Copied' : 'Copy link'}
+                            title={copied ? 'Copied' : 'Copy link'}
+                            className="text-gray-500 hover:text-gray-900 transition-colors p-0 hover:bg-transparent focus-visible:ring-0 focus-visible:border-transparent"
+                        >
+                            {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
+                        </Button>
                     </div>
-                    <Button
-                        onClick={copyToClipboard}
-                        size="icon"
-                        variant="ghost"
-                        aria-label={copied ? 'Copied' : 'Copy link'}
-                        title={copied ? 'Copied' : 'Copy link'}
-                        className="text-gray-600 hover:text-gray-900 p-1"
-                    >
-                        {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
-                    </Button>
                 </div>
-            </PopoverContent>
         </Popover>
     );
 };
