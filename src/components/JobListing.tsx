@@ -28,6 +28,7 @@ export default function JobListing() {
 
   const [sortBy, setSortBy] = useState('lastUpdated');
   const [showMobileFilters, setShowMobileFilters] = useState(false);
+  const [totalJobCount, setTotalJobCount] = useState<number>(0);
 
   // Dropdown states
   const [showLocationDropdown, setShowLocationDropdown] = useState(false);
@@ -35,15 +36,29 @@ export default function JobListing() {
   const [showExperienceDropdown, setShowExperienceDropdown] = useState(false);
   const experienceDropdownRef = useRef<HTMLDivElement>(null);
 
-  const experienceRanges = ['0-2 years', '2-5 years', '5-7 years', '7-9 years', '10+ years'];
+  const experienceRanges = ['Entry', 'Junior', 'Mid', 'Senior', 'Lead', 'Executive'];
 
-  const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
+  const [selectedCategories, setSelectedCategories] = useState<string[]>(
+    searchParams.get('category') ? [searchParams.get('category')!] : []
+  );
 
   const jobCategories = [
     "AI", "IT services", "Healthcare", "Manufacturing & production", "Supply chain",
     "Infrastructure", "Transport", "Real Estate", "Finance & accounting", "Consulting",
     "Sales & Marketing", "Hospitality", "Media, Entertainment", "Education", "Others"
   ];
+
+  const fetchTotalCount = async () => {
+    try {
+      const response = await fetch('/api/jobs/count');
+      const data = await response.json();
+      if (data.success) {
+        setTotalJobCount(data.data.total);
+      }
+    } catch (error) {
+      console.error('Failed to fetch total count:', error);
+    }
+  };
 
   const fetchJobs = async (isLoadingMore = false) => {
     // Prevent duplicate calls
@@ -60,7 +75,16 @@ export default function JobListing() {
       const response = await api.getJobsFromServer({
         cursor: cursorToUse,
         limit: 20,
-        sort: sortBy === 'oldest' ? 'oldest' : undefined // Basic sort mapping
+        sort: sortBy === 'oldest' ? 'oldest' : (sortBy === 'newest' || sortBy === 'lastUpdated' ? 'newest' : undefined),
+        keyword: keyword || undefined,
+        location: workLocation || undefined,
+        industry: selectedCategories.length > 0 ? selectedCategories.join(',') : undefined,
+        jobType: workSchedule.length > 0 ? workSchedule.join(',') : undefined,
+        remote: employmentType.includes('Remote') ? true : (employmentType.includes('In office') ? false : undefined),
+        experience: experience || undefined,
+        minSalary: salaryRange[0] > 0 ? salaryRange[0] : undefined,
+        maxSalary: salaryRange[1] < 500 ? salaryRange[1] : undefined,
+        date: dateFilter || undefined
       });
 
       if (response.success && response.data) {
@@ -81,10 +105,19 @@ export default function JobListing() {
     }
   };
 
-  // Initial Fetch
+  // Handle filtering and sorting updates
   useEffect(() => {
-    fetchJobs(false);
-  }, [sortBy]); // Refetch when sort changes (basic support)
+    const timer = setTimeout(() => {
+      fetchJobs(false);
+    }, 400); // 400ms debounce
+
+    return () => clearTimeout(timer);
+  }, [sortBy, keyword, workLocation, selectedCategories, workSchedule, employmentType, experience, jobType, salaryRange, dateFilter]);
+
+  // Initial Fetch for total count
+  useEffect(() => {
+    fetchTotalCount();
+  }, []);
 
   const handleLoadMore = () => {
     fetchJobs(true);
@@ -92,27 +125,13 @@ export default function JobListing() {
 
   // Memoize filtered results (Client-side filtering of LOADED jobs)
   // Note: For true scalability, move filtering to backend.
-  const filteredJobs = useMemo(() => {
-    return jobs.filter((job) => {
-      // Keyword filter
-      const matchesKeyword = !keyword ||
-        job.title.toLowerCase().includes(keyword.toLowerCase()) ||
-        job.company.name.toLowerCase().includes(keyword.toLowerCase()) ||
-        job.description?.toLowerCase().includes(keyword.toLowerCase());
+  // Filtering is now handled on the server
+  const filteredJobs = jobs;
 
-      // Location filter
-      const matchesLocation = !workLocation ||
-        job.location?.toLowerCase().includes(workLocation.toLowerCase());
-
-      return matchesKeyword && matchesLocation;
-      // ... Add other filters back if needed, but keeping it simple for stability first
-    });
-  }, [jobs, keyword, workLocation]);
-
-  // Sort jobs
+  // Sort jobs (optional, as backend also sorts, but keeps frontend UI responsive for sort-only changes)
   const sortedJobs = useMemo(() => {
     // Create a copy to avoid mutating the original array
-    const jobsToSort = [...filteredJobs];
+    const jobsToSort = [...jobs];
 
     return jobsToSort.sort((a, b) => {
       switch (sortBy) {
@@ -131,7 +150,7 @@ export default function JobListing() {
           return 0;
       }
     });
-  }, [filteredJobs, sortBy]);
+  }, [jobs, sortBy]);
 
   // Extract unique locations from loaded jobs
   const uniqueLocations = useMemo(() => {
@@ -166,6 +185,11 @@ export default function JobListing() {
     );
   };
 
+  const toggleCategory = (category: string) => {
+    setSelectedCategories((prev) =>
+      prev.includes(category) ? prev.filter((c) => c !== category) : [...prev, category]
+    );
+  };
 
 
   const handleSalaryRangeChange = (value: number) => {
@@ -176,9 +200,6 @@ export default function JobListing() {
     setSalaryRange(newRange);
   };
 
-  useEffect(() => {
-    fetchJobs();
-  }, []);
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
@@ -200,9 +221,7 @@ export default function JobListing() {
     navigate(`/jobs/${job.id}`, { state: { job } });
   };
 
-  // Pagination
-  // For infinite scroll/load more, we display all loaded jobs that match client-side filters
-  const currentJobs = filteredJobs;
+
 
 
 
@@ -662,7 +681,7 @@ export default function JobListing() {
             {/* Jobs Header */}
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-4 gap-4">
               <div className="text-sm text-gray-600">
-                Showing {startIndex + 1}-{Math.min(endIndex, filteredJobs.length)} of 50,000+ jobs
+                Showing {filteredJobs.length.toLocaleString()} of {totalJobCount.toLocaleString()} jobs
               </div>
 
               <div className="flex items-center gap-3 w-full md:w-auto overflow-x-auto pb-2 md:pb-0">

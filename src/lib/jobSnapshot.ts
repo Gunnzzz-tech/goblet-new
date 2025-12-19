@@ -1,53 +1,46 @@
 // Auto-generated snapshot for instant loading
-// Generated on 2025-12-16T10:36:54.111Z
+// Generated on 2025-12-19T08:59:43.064Z
 
 export const jobSnapshotXml = `<snapshot><job>
-  <date><![CDATA[2025-12-16 07:38:42.000 UTC]]></date>
-  <advertiser><![CDATA[Scale AI]]></advertiser>
-  <country><![CDATA[Remote]]></country>
-  <city><![CDATA[Remote]]></city>
-  <referencenumber><![CDATA[161]]></referencenumber>
-  <description><![CDATA[<h3><strong>Overview</strong></h3>
-<p><span style="font-weight: 400;">Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</span><span style="font-weight: 400;"><br /></span><span style="font-weight: 400;"><br /></span><span style="font-weight: 400;">We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</span><span style="font-weight: 400;"><br /><br /></span></p>
-<h3><strong>What you will be doing</strong></h3>
-<ul>
-<li style="font-weight: 400;"><strong>Evaluate AI-generated content</strong><span style="font-weight: 400;"> for factual accuracy and relevance in the domain.</span></li>
-<li style="font-weight: 400;"><strong>Develop and answer expert-related questions</strong><span style="font-weight: 400;"> to refine AI understanding.</span></li>
-<li style="font-weight: 400;"><strong>Assess and rank AI responses</strong><span style="font-weight: 400;"> based on scientific rigor.</span></li>
-</ul>
-<p><span style="font-weight: 400;"><br /><br /></span></p>
-<h3><strong>What we’re looking for</strong></h3>
-<ul>
-<li style="font-weight: 400;"><strong>PhD or Master's Degree in Civil engineering or related field. </strong><span style="font-weight: 400;">Can be currently enrolled.</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">Deep subject matter expertise with the </span><strong>ability to create complex, graduate-level problems that challenge AI reasoning.</strong></li>
-<li style="font-weight: 400;"><strong>Strong analytical and problem-solving skills</strong><span style="font-weight: 400;">, with experience in crafting rigorous, high-quality questions and solutions.</span></li>
-<li style="font-weight: 400;"><strong>Attention to detail to accurately assess AI capabilities</strong><span style="font-weight: 400;"> and evaluate peer submissions.</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">Fluency/High proficiency in </span><strong>English</strong><span style="font-weight: 400;">.</span></li>
-</ul>
-<h3> </h3>]]></description>
-  <title><![CDATA[Civil Engineering]]></title>
-  <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9e458a6cd8c7255802a328fb6fd59831fHIAMJCTEAABAAAAAABSA&jz=52tt5ee20f8da7fd3d010822525048b8fdb21HEAOMCAKAAAQAAAAAAFA&jcid=JoveoClickId]]></url>
-  <cpa>USD 1.00</cpa>
-  <postalcode><![CDATA[]]></postalcode>
-  <cpc></cpc>
-  <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[]]></state>
-  <category><![CDATA[]]></category>
-</job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
   <city><![CDATA[Houston]]></city>
-  <referencenumber><![CDATA[144-expVer-22]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting]]></title>
+  <referencenumber><![CDATA[150-expVer-2]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[generalists]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an90cce4dfb71f4aa105c4f1ec7b17fba80GMAMJCTEAABAAAAAABSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9e0c1ae41cec685ac545980b57050e8cfGUAMJCTEAABAAAAAABSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
@@ -55,963 +48,2257 @@ export const jobSnapshotXml = `<snapshot><job>
   <state><![CDATA[Texas]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Los Angeles]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2823]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Project Coordinator]]></title>
+  <city><![CDATA[Tulsa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-52181]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Model Assessor (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9c214326615d31cb4701e9e352f1a8b6eGMAMJCTEAABAAAAHBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an950e09f357e71d9f1ef80aa4e79f1c20aGUAMJCTEAABAAAGVZNSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Oklahoma]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Brooklyn]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2888]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Associate]]></title>
+  <city><![CDATA[Minneapolis]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-49755]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Financial Advisor (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9a9d8630b992c9bc1757c4f0fc5715971GMAMJCTEAABAAACIBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an99191c7d4d0bb09177dde4398eacb7aa0GUAMJCTEAABAAAC3YJSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Minnesota]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Brooklyn]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2864]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Clerk]]></title>
+  <city><![CDATA[West Raleigh]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-47436]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Freelance Cognitive Reviewer]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an969d70d78e794c53e4524cd41fcae377fGMAMJCTEAABAAABQBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9e9df7fd086ed08449c115fdbbb18b47fGUAMJCTEAABAAACMXFSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[North Carolina]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Brooklyn]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2882]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Controls Specialist]]></title>
+  <city><![CDATA[Minneapolis]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-46301]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Entry-Level Tester (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9bb7eaec3a9048ff93ebd98c3c8d173caGMAMJCTEAABAAACCBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an98a3f49c927036d659c2102cd21bf22d6GUAMJCTEAABAAAG5WRSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Minnesota]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2856]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Coordinator]]></title>
+  <city><![CDATA[Aurora]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-48178]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Dataset Curator AI (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9ce415a99f32252feb8568c1e03d609f2GMAMJCTEAABAAABIBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an971b95f2e4c05d6b54417715eae43374cGUAMJCTEAABAAABSXRSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Colorado]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2904]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Support Specialist]]></title>
+  <city><![CDATA[Tampa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-55898]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Media Insights Coordinator (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an98f563414f2518699ff23419e64b1dc68GMAMJCTEAABAAACYBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an94332500a74f73b67edb50076759109aeGUAMJCTEAABAAAC23JSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Florida]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2886]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Controls Specialist]]></title>
+  <city><![CDATA[Tulsa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-55514]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Content Policy Specialist (Remote)_]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an91b995dc6634a258080e5af3722968f88GMAMJCTEAABAAACGBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an90e91737050accb3e8af7d45d9243c806GUAMJCTEAABAAAG23BSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Oklahoma]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Manhattan]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2872]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Data Analyst]]></title>
+  <city><![CDATA[Honolulu]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-47448]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Business Operations Coordinator (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9005f625788adf9906d85857251c41daeGMAMJCTEAABAAABYBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9d1bc5d683523b1cfe7b2b870ddf9e9c4GUAMJCTEAABAAACYXFSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Hawaii]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Manhattan]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2890]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Associate]]></title>
+  <city><![CDATA[Wichita]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-53397]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Language Quality Reviewer (Remote)_]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9f008b7303d334e3bd4fb492c1e4f3da9GMAMJCTEAABAAACKBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9be3e837b3e1d1c6e0deca575e8d1837bGUAMJCTEAABAAAEV2BSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Kansas]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Brooklyn]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2900]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Support Specialist]]></title>
+  <city><![CDATA[Corpus Christi]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-54670]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Content Guidelines Writer (Remote)_]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9ca328cb150113575991603508f38dfb4GMAMJCTEAABAAACUBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9e9c260bcbb165db9b3ed5e774c3029d3GUAMJCTEAABAAAEO2VSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Texas]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Brooklyn]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2852]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Coordinator]]></title>
+  <city><![CDATA[Minneapolis]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-49381]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Investment Research Trainee (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9f3f8969e8db8f8db56011d9456182549GMAMJCTEAABAAABEBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9e3d656953b62090425adac451c80b4c1GUAMJCTEAABAAAHFYBSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Minnesota]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Los Angeles]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2871]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Data Analyst]]></title>
+  <city><![CDATA[Tulsa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-53644]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Junior Data Support Engineer]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9bb69a8dfc32a927a38f14f9d21efa276GMAMJCTEAABAAABXBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an906c3ccc572a8b36e8a7eb695ee5ddb16GUAMJCTEAABAAAEM2FSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Oklahoma]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[San Diego]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2933]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Operations Specialist]]></title>
+  <city><![CDATA[New Orleans]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-47334]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Transaction Monitoring Assistant (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an922e51a62a053555ddf1d809a1bdf6547GMAMJCTEAABAAADVBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9a58f561795e2b961c104424d148cbc17GUAMJCTEAABAAAHGXBSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Louisiana]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Brooklyn]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2870]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Data Analyst]]></title>
+  <city><![CDATA[New Orleans]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-44650]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Model Evaluator (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9255b78756d14d968d5497aa6ed18f3e1GMAMJCTEAABAAABWBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an94db745ca98a949a63a2048d96d61f824GUAMJCTEAABAAADKVZSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Louisiana]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Los Angeles]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2913]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Manager]]></title>
+  <city><![CDATA[West Raleigh]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-49548]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Writer � Freelance (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9c8ddbe00cde9003ffbea04500605f265GMAMJCTEAABAAADBBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9749b18fb241e7ce3c9a60ad9d89675a1GUAMJCTEAABAAAEMYFSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[North Carolina]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2892]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Associate]]></title>
+  <city><![CDATA[Corpus Christi]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-54813]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Performance Analyst]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9fb1782f39da30cd92149b9061c758e94GMAMJCTEAABAAACMBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an959b9fabd8d281f79261ad0b47493c8b1GUAMJCTEAABAAAA52ZSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Texas]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2868]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Clerk]]></title>
+  <city><![CDATA[Honolulu]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-46964]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[AI Prompt Quality Assurance Associate (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an923902f73ccc05d3a5ab48205f33c8a11GMAMJCTEAABAAABUBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9cace6e2bc3a6ab850af7978ce89fb6fbGUAMJCTEAABAAADUW5SA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Hawaii]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2874]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Data Analyst]]></title>
+  <city><![CDATA[New Orleans]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-46344]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Service Coordinator]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an947df21a0803c1c3ecc1ede8eb301948fGMAMJCTEAABAAAB2BNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an94173f288b2c933825c92b6f86e434bc5GUAMJCTEAABAAAAIWVSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Louisiana]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[San Diego]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2921]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Supervisor]]></title>
+  <city><![CDATA[Minneapolis]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-46642]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Digital Content Intern (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an93e0234e5d1bfaa638e2478c1b9627e81GMAMJCTEAABAAADJBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9bb2d0f9e98d3d344b9bbd4008dc6d2adGUAMJCTEAABAAABSWZSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Minnesota]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Brooklyn]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2822]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Project Coordinator]]></title>
+  <city><![CDATA[Arlington]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-54335]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[NLP Data Annotator (Remote)_]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9ce48505624478080e994a775a0a4386eGMAMJCTEAABAAAAGBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9c6b4e61409ff5bd4e1ac3777ec316753GUAMJCTEAABAAAB72RSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Texas]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[San Diego]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2927]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Assistant]]></title>
+  <city><![CDATA[Tulsa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-48529]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Research Analyst � AI Content (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9a0278d9f5596376701d946b5bca693c3GMAMJCTEAABAAADPBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an911d327f6a4b80ef98e536a432d95e9dcGUAMJCTEAABAAAERXVSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Oklahoma]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[San Diego]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2861]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Technician]]></title>
+  <city><![CDATA[Tampa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-51190]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Software Engineer I (Remote)_]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an96355059bf02eebf1109f78ff20ae0602GMAMJCTEAABAAABNBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an999cd9f28a0ff80f4d6dd1fe52f56617eGUAMJCTEAABAAAHWY5SA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Florida]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[San Diego]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2843]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Systems Analyst]]></title>
+  <city><![CDATA[New Orleans]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-49941]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Salesperson (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an97c351d5ae18060874f4d6aec50b734d5GMAMJCTEAABAAAA3BNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9151fbf8d5ee661838b90d821be1466a8GUAMJCTEAABAAAAVYNSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Louisiana]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[New York City]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2911]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Manager]]></title>
+  <city><![CDATA[Honolulu]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-46623]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Marketing Coordinator]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9415374780490b3ce37657ae7b4e72ce4GMAMJCTEAABAAAC7BNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an939ebc55ca6570318660ccbd7357a4699GUAMJCTEAABAAAA7WZSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Hawaii]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[New York City]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2917]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Supervisor]]></title>
+  <city><![CDATA[Tampa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-46504]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Digital Writing Intern (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9b2f45dd013a8402eb2e7ee114d259c65GMAMJCTEAABAAADFBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9ce7c7ff9a7140300022c2dcaae290ba8GUAMJCTEAABAAAFIWVSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Florida]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2880]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Compliance Analyst]]></title>
+  <city><![CDATA[Wichita]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-49206]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Junior Data Labeling Linguist (Remote)_]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9d6981dc417b3ce4c55b7d3c6fb4f9e08GMAMJCTEAABAAACABNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9626f13128d7a1e60b321913c887a65e4GUAMJCTEAABAAABWYBSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Kansas]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Los Angeles]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2907]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Analyst]]></title>
+  <city><![CDATA[New Orleans]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-54055]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Content Quality Reviewer (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an913ab45671d7aa78450ef1f1cfef4be28GMAMJCTEAABAAAC3BNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an95974653ac4a44ff077f0de042683418dGUAMJCTEAABAAABH2NSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Louisiana]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Los Angeles]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2835]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Consultant]]></title>
+  <city><![CDATA[Cleveland]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-54889]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[QA Tester]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an96e64b82b289b50f52d7cd3470d453167GMAMJCTEAABAAAATBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an95ba042e40bb4fed91186b11ad8ccac0cGUAMJCTEAABAAADJ2ZSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Ohio]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Los Angeles]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2883]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Controls Specialist]]></title>
+  <city><![CDATA[Cleveland]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-53833]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Transportation Supervisor]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9de14255daac5e9795c577fba4f552156GMAMJCTEAABAAACDBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9a1e5c3851297e520dfba3b94419c1888GUAMJCTEAABAAACJ2JSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Ohio]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[New York City]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2833]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Consultant]]></title>
+  <city><![CDATA[Arlington]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-52509]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Model Output Reviewer (Remote)_]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an93a3e13389913d70f54270ab85fb1aa42GMAMJCTEAABAAAARBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9c641b48d3367e310386aa7159f76f17cGUAMJCTEAABAAAA5ZVSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Texas]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Manhattan]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2866]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Clerk]]></title>
+  <city><![CDATA[Arlington]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-54434]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Writing Assessment Specialist (Remote)_]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an91c8b11f44a9a1ca7b27c273611749433GMAMJCTEAABAAABSBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9c7558a137e0e3a502786103cd61195c9GUAMJCTEAABAAAFC2RSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Texas]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Los Angeles]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2853]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Coordinator]]></title>
+  <city><![CDATA[Tulsa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-50542]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Learning Experience Assistant (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9b91fc91cb47101db8259c76cc42485d0GMAMJCTEAABAAABFBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9f1b2ac60ff2b316f517bb865482b89fbGUAMJCTEAABAAADOYVSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Oklahoma]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Manhattan]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2902]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Support Specialist]]></title>
+  <city><![CDATA[New Orleans]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-54132]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Long-Form Content Rater]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an966e0c9ed669528cb3d61caaf1415975aGMAMJCTEAABAAACWBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9fcd78d0bcfecd372ff20f29262af5490GUAMJCTEAABAAADU2NSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Louisiana]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Manhattan]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2914]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Manager]]></title>
+  <city><![CDATA[Minneapolis]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-46158]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Teaching Assistant (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an982296bc9272f02b747cad347ba4a4826GMAMJCTEAABAAADCBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an984118d9d843bb0f48f570773398ad46aGUAMJCTEAABAAACOWRSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Minnesota]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[San Diego]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2939]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Administrator]]></title>
+  <city><![CDATA[Tulsa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-55756]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Cloud Automation Associate (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an98e2bf8e155262ea46b67b27b6ba62656GMAMJCTEAABAAAD3BNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9b572a3c288d2f4f510e360a39237ebf8GUAMJCTEAABAAAGM3FSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Oklahoma]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Manhattan]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2878]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Compliance Analyst]]></title>
+  <city><![CDATA[Arlington]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-52201]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Machine Learning Text Evaluator (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an97e3f0dbb209ae1735ccd647618917b7cGMAMJCTEAABAAAB6BNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an982bf9c7029b87f8e8a91047066ddcfb8GUAMJCTEAABAAAHJZNSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Texas]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2928]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Assistant]]></title>
+  <city><![CDATA[Cleveland]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-52381]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Visual Content Analyst (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9035256994443bb894eff8e84b58e3e24GMAMJCTEAABAAADQBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an90b1f9fae135b0199b06b00cf6f91d854GUAMJCTEAABAAAE5ZRSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Ohio]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2862]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Technician]]></title>
+  <city><![CDATA[Tampa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-53225]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Remote Content Researcher]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an96ee38999442b731ba3d9790ac34e62ecGMAMJCTEAABAAABOBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9097de69933c9fbf096d19adc4453c3ecGUAMJCTEAABAAAHJZ5SA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Florida]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Brooklyn]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2834]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Consultant]]></title>
+  <city><![CDATA[New Orleans]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-50722]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Junior Cloud Operations Technician]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an91971b60c2ba1a2b0a3cf1bba78edb950GMAMJCTEAABAAAASBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9ae8a7f24c07c7c37207817e1dd4c5c0cGUAMJCTEAABAAABCYZSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Louisiana]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2898]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Operations Associate]]></title>
+  <city><![CDATA[Tulsa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-44624]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Content Reviewer (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an95d017ce2f62920c97c33531c8f3f0e5dGMAMJCTEAABAAACSBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an984b4c77bd9d3a81f2b7562876c0564dbGUAMJCTEAABAAACQVZSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Oklahoma]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Brooklyn]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2936]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Administrator]]></title>
+  <city><![CDATA[Tulsa]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-47033]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Junior Application Support Analyst]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an98c6bf420c2e5ddec8c28f07662b4ebbeGMAMJCTEAABAAADYBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an977d2ee8d6cc04ad9351fb857f177e3a1GUAMJCTEAABAAAFZW5SA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Oklahoma]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[New York City]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2863]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Clerk]]></title>
+  <city><![CDATA[Honolulu]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-52013]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Training Data Intern (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9b507e4226b4f5b28615d1b7b076a7ef4GMAMJCTEAABAAABPBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9a6b488e8f8d89a11dfd6b50afffb7f07GUAMJCTEAABAAABNZNSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Hawaii]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Queens]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2838]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Consultant]]></title>
+  <city><![CDATA[Cleveland]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-48410]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Business Data Analyst (Remote)_]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an93dfc982cc15507d4e9bcf757830fba29GMAMJCTEAABAAAAWBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9dd3c26c391a4689aa8e03702d4c7cff5GUAMJCTEAABAAAA2XVSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Ohio]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[San Diego]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2879]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Compliance Analyst]]></title>
+  <city><![CDATA[Aurora]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-49498]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Translator (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9396c8b951e85d8c8aa9c1d511d5be40bGMAMJCTEAABAAAB7BNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9db2acd844a26ba931aa02a4ce63cbb66GUAMJCTEAABAAAC2YFSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[California]]></state>
+  <state><![CDATA[Colorado]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[New York City]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2881]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Controls Specialist]]></title>
+  <city><![CDATA[New Orleans]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-45794]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Training Content Developer (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an91e14ad4d0b4318d2c4c362f82b57028eGMAMJCTEAABAAACBBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9d27284393c3e6d8bb8ee81a6d2baada9GUAMJCTEAABAAAHCWJSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Louisiana]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Manhattan]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2896]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Operations Associate]]></title>
+  <city><![CDATA[Minneapolis]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-46719]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Part-Time Evaluator (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an909b6cafb23b23c9b374b467fd969fb1dGMAMJCTEAABAAACQBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9ceae97a4cc6c41a13cf1ce37244abc5fGUAMJCTEAABAAAD7WZSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Minnesota]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Brooklyn]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2876]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Compliance Analyst]]></title>
+  <city><![CDATA[Aurora]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-51071]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Health & Safety Manager]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an99da33a3e69b6887d494a22c4d05cb63aGMAMJCTEAABAAAB4BNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9ccaaa4b61b41e9bdddfbd4d286031df1GUAMJCTEAABAAAD7Y5SA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Colorado]]></state>
   <category><![CDATA[]]></category>
 </job><job>
-  <date><![CDATA[2025-12-16 07:38:43.000 UTC]]></date>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
   <advertiser><![CDATA[Scale AI]]></advertiser>
   <country><![CDATA[United States]]></country>
-  <city><![CDATA[Manhattan]]></city>
-  <referencenumber><![CDATA[144-expVer-22-expVer-2836]]></referencenumber>
-  <description><![CDATA[<p><strong>Overview</strong><br />Outlier is a platform owned and operated by Scale AI and believes AI can only perform as well as the data it’s trained on. That’s why we work with contributors from all over the world, who help improve AI models by providing expert human feedback. This data has led to AI advancements for the world's leading AI labs and large language model builders.</p>
-<p>We’ve built a best-in-class remote work platform for our freelance contributors to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
-<p><strong>What you will be doing</strong><br />- We are looking for proficient accounting experts to teach AI how to interpret and solve complex reasoning problems.<br />- Create a challenging prompt that the model fails to answer correctly.<br />- Create a grading rubric on what a good answer would be.<br />- Write the correct answer that scores 100% on the rubric.<br />Provide clear, constructive feedback to improve AI-generated responses.</p>
-<p><strong>What we’re looking for</strong><br />- PhD or Master's Degree in Accounting or a related field. Can be currently enrolled.<br />- Deep subject matter expertise with the ability to create complex, graduate-level problems that challenge AI reasoning.<br />- Strong analytical and problem-solving skills, with experience in crafting rigorous, high-quality questions and solutions.<br />- Attention to detail to accurately assess AI capabilities and evaluate peer submissions.<br />- Fluency/High proficiency in English.</p>
-<p> </p>]]></description>
-  <title><![CDATA[Accounting Consultant]]></title>
+  <city><![CDATA[Wichita]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-47138]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Renewable Energy Specialist (Remote)]]></title>
   <type><![CDATA[]]></type>
-  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an96fdf5fc6062270f45e3690f8d2cf2dd0GMAMJCTEAABAAAAUBNSA&jz=52tt5329286da692a7f668996fa78ec937450GIAOMCDEAAAQAAAWABSA&jcid=JoveoClickId]]></url>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9d678b4fa33b76b5724ce58c6339529c2GUAMJCTEAABAAABCXBSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
   <cpa>USD 1.00</cpa>
   <postalcode><![CDATA[]]></postalcode>
   <cpc></cpc>
   <company><![CDATA[Outlier AI]]></company>
-  <state><![CDATA[New York]]></state>
+  <state><![CDATA[Kansas]]></state>
+  <category><![CDATA[]]></category>
+</job><job>
+  <date><![CDATA[2025-12-19 05:59:40.000 UTC]]></date>
+  <advertiser><![CDATA[Scale AI]]></advertiser>
+  <country><![CDATA[United States]]></country>
+  <city><![CDATA[Corpus Christi]]></city>
+  <referencenumber><![CDATA[150-expVer-2-expVer-55319]]></referencenumber>
+  <description><![CDATA[<p>Join a global community of talented professionals to shape the future of AI. Earn up to \$15 USD/hr and additional rewards based on quality of submission.</p>
+<p>Outlier is committed to improving the intelligence & safety of AI models. <strong>Owned and operated by Scale AI</strong>, we’ve recently been featured in Forbes for partnering experts with top AI labs to provide the high quality data for LLMs. We believe AI can only perform as well as the data it’s trained on. That’s why <strong>we work with contributors from all over the world</strong>, who help <strong>improve AI models by providing expert human feedback</strong>. This data has <strong>led to AI advancements for the world's leading AI labs</strong> and large language model builders.<br /><br />We’ve built a <strong>best-in-class remote work platform for our freelance contributors</strong> to provide valuable, specialized skills, and we in turn strive to provide them with a positive experience based on our core pillars of reliability, transparency, and flexibility.</p>
+<p><strong>What you will be doing</strong></p>
+<p><strong>We are looking for someone who speaks fluent English to contribute their expertise toward training and refining cutting-edge AI systems.</strong></p>
+<ul>
+<li><strong>Adopt a “user mindset” </strong>to produce natural data to meet the realistic needs you have or would use AI for.</li>
+<li>Use the tool of <strong>rubrics </strong>to address user needs in a structured way.</li>
+<li><strong>Evaluate AI outputs</strong> by reviewing and ranking reasoning and problem-solving responses from large language models.</li>
+<li><strong>Contribute across projects</strong> depending on your specific skillset and experience.</li>
+</ul>
+<p><strong>What we’re looking for</strong></p>
+<ul>
+<li><strong>Education</strong>: Bachelor’s degree or higher (or currently enrolled).</li>
+<li><strong>Analytical and Problem-Solving Skills</strong>: Ability to develop complex, professional-level prompts and evaluate nuanced AI reasoning.</li>
+<li><strong>Strong Writing</strong>: Clear, concise, and engaging writing to explain decisions or critique responses.</li>
+<li><strong>Attention to Detail</strong>: Commitment to accuracy and ability to assess technical aspects of model outputs.<br /><br /><strong>Nice to Haves:</strong></li>
+<li>Experience in fields like literature, creative writing, history, philosophy, theology, etc.</li>
+<li>Prior writing or editorial experience (content strategist, technical writer, editor, etc.).</li>
+<li>Interest or background in AI, machine learning, or creative tech tools.</li>
+</ul>
+<p><strong>Compensation and benefits</strong></p>
+<p>Earn up to \$15 USD/hr, paid out weekly</p>
+<p>Rates vary based on quality, accuracy, and time spent. Paid via PayPal & AirTM</p>
+<p><strong>Free access to<br />Model Playground</strong></p>
+<p>Interact, experiment and engage with leading large language models free of cost</p>
+<p><strong>Flexible schedule and<br />time commitment</strong></p>
+<p>No contracts, no 9-to-5. You control your schedule. (Most experts spend 5-10 hours/week, up to 40 hours working from home</p>
+<p><strong>Join a global community of<br />Coding experts</strong></p>
+<p>Join a global network of experts contributing to advanced AI tools</p>
+<p><strong>Disclaimer:</strong> For non-core work, such as during initial project onboarding or project overtime phases, lower rates may apply. Certain projects offer incentive payments. Please review the payment terms for each project.</p>
+<p><strong>Equal Opportunity Employer: </strong>Outlier is committed to fostering a diverse and inclusive work environment. We welcome applicants from all backgrounds and celebrate diversity in our workforce.</p>]]></description>
+  <title><![CDATA[Receptionist]]></title>
+  <type><![CDATA[]]></type>
+  <url><![CDATA[https://tnl2.jometer.com/v2/job?jx=53an9437014c0254306480aa264b66edb43a7GUAMJCTEAABAAAAX3BSA&jz=52tt5ec1280f0a2912a0f5960547ca52f9b17GMAOMCAKAAAQAAACAAFA&jcid=JoveoClickId]]></url>
+  <cpa>USD 1.00</cpa>
+  <postalcode><![CDATA[]]></postalcode>
+  <cpc></cpc>
+  <company><![CDATA[Outlier AI]]></company>
+  <state><![CDATA[Texas]]></state>
   <category><![CDATA[]]></category>
 </job></snapshot>`;

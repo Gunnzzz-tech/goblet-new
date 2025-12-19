@@ -11,6 +11,9 @@ let serviceAccount;
 try {
     if (process.env.FIREBASE_SERVICE_ACCOUNT) {
         serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
+        if (serviceAccount.private_key) {
+            serviceAccount.private_key = serviceAccount.private_key.replace(/\\n/g, '\n');
+        }
     } else {
         // Fallback to local file for development
         serviceAccount = require('./serviceAccountKey.json');
@@ -21,9 +24,12 @@ try {
 }
 
 if (serviceAccount) {
+    console.log('Service Account Loaded. Keys:', Object.keys(serviceAccount));
     admin.initializeApp({
-        credential: admin.credential.cert(serviceAccount)
+        credential: admin.credential.cert(serviceAccount),
+        projectId: serviceAccount.project_id
     });
+    console.log('✅ Firebase Admin Initialized with Project ID:', serviceAccount.project_id);
     console.log('✅ Firebase Admin Initialized');
 }
 

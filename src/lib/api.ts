@@ -39,6 +39,7 @@ export interface Job {
   };
   createdAt: string;
   applyUrl?: string;
+  tags?: string[]; // Auto-generated tags for filtering
 }
 
 export interface User {
@@ -419,10 +420,29 @@ class ApiClient {
     return this.parseJobsXml(jobSnapshotXml);
   }
 
-  async getJobsFromServer(params?: { cursor?: string; limit?: number; sort?: string }): Promise<ApiResponse<{ jobs: Job[]; pagination: any }>> {
+  async getJobsFromServer(params?: {
+    cursor?: string;
+    limit?: number;
+    sort?: string;
+    keyword?: string;
+    location?: string;
+    industry?: string;
+    jobType?: string;
+    remote?: boolean;
+    experience?: string;
+    minSalary?: number;
+    maxSalary?: number;
+    date?: string;
+  }): Promise<ApiResponse<{ jobs: Job[]; pagination: any }>> {
     try {
-      // Check cache first ONLY if no cursor (first page)
-      if (!params?.cursor && this.cachedJobs.length > 0 && (Date.now() - this.lastFetchTime < this.CACHE_DURATION)) {
+      // Check cache first ONLY if no cursor (first page) and no filters
+      const hasFilters = params && (
+        params.keyword || params.location || params.industry || params.jobType ||
+        params.remote !== undefined || params.experience || params.minSalary ||
+        params.maxSalary || params.date
+      );
+
+      if (!params?.cursor && !hasFilters && this.cachedJobs.length > 0 && (Date.now() - this.lastFetchTime < this.CACHE_DURATION)) {
         console.log('Returning cached jobs', this.cachedJobs.length);
         return {
           success: true,
@@ -444,6 +464,15 @@ class ApiClient {
       if (params?.cursor) queryParams.append('cursor', params.cursor);
       if (params?.limit) queryParams.append('limit', params.limit.toString());
       if (params?.sort) queryParams.append('sort', params.sort);
+      if (params?.keyword) queryParams.append('keyword', params.keyword);
+      if (params?.location) queryParams.append('location', params.location);
+      if (params?.industry) queryParams.append('industry', params.industry);
+      if (params?.jobType) queryParams.append('jobType', params.jobType);
+      if (params?.remote !== undefined) queryParams.append('remote', params.remote.toString());
+      if (params?.experience) queryParams.append('experience', params.experience);
+      if (params?.minSalary) queryParams.append('minSalary', params.minSalary.toString());
+      if (params?.maxSalary) queryParams.append('maxSalary', params.maxSalary.toString());
+      if (params?.date) queryParams.append('date', params.date);
 
       const queryString = queryParams.toString();
       if (queryString) apiUrl += `?${queryString}`;

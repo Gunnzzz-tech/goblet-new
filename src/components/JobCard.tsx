@@ -83,9 +83,13 @@ export default function JobCard({ job, index }: JobCardProps) {
   const formattedDate = timeAgo(job.createdAt);
 
   // Generate tags based on job data
-  const generateTags = (job: Job): string[] => {
-    // Always include AI Jobs tag first
-    const tags: string[] = ['AI Jobs'];
+  const generateTags = (): string[] => {
+    const tags: string[] = [];
+
+    // Add category as tag if it's not generic
+    if (job.category && job.category !== 'General' && job.category !== 'Others') {
+      tags.push(`${job.category} Jobs`);
+    }
 
     // Experience level
     if (job.experienceLevel && job.experienceLevel !== 'Not specified') {
@@ -130,13 +134,10 @@ export default function JobCard({ job, index }: JobCardProps) {
 
   // Handle card click (for viewing details if needed elsewhere)
   const handleCardClick = (e: React.MouseEvent) => {
-    // If you still want card click to navigate to details page,
-    // you can keep this logic. Otherwise, remove it.
-    // For now, I'll leave it empty since you want direct apply
     e.preventDefault();
   };
 
-  const getSalaryDisplay = (job: Job) => {
+  const getSalaryDisplay = () => {
     if (job.salaryMin && job.salaryMin > 0) {
       if (job.salaryMax && job.salaryMax > job.salaryMin) {
         return `$${job.salaryMin.toLocaleString()} - $${job.salaryMax.toLocaleString()}`;
@@ -151,10 +152,8 @@ export default function JobCard({ job, index }: JobCardProps) {
   const logoColor = logoColors[index % logoColors.length];
   const logo = getCompanyLogo(job.company.name);
 
-  const salaryDisplay = getSalaryDisplay(job);
-  // job.employmentType is string[] in Job, but old logic expected string or string[]? 
-  // Let's adjust generateTags to accept string[]
-  const tags = generateTags(job);
+  const salaryDisplay = getSalaryDisplay();
+  const tags = generateTags();
   const isBookmarked = Math.random() > 0.8; // Random bookmarks
   const hasApplyUrl = job.applyUrl && job.applyUrl.trim() !== '';
 
@@ -173,7 +172,6 @@ export default function JobCard({ job, index }: JobCardProps) {
           className="text-gray-700 hover:text-gray-900 z-10"
           onClick={(e) => {
             e.stopPropagation();
-            // Handle bookmark toggle (you can implement this later)
             console.log('Toggle bookmark for job:', job.id);
           }}
         >
@@ -210,13 +208,13 @@ export default function JobCard({ job, index }: JobCardProps) {
 
       {/* Footer */}
       <div className="flex items-center justify-between pt-2 border-t border-gray-300 border-opacity-30">
-        <div className="min-w-0 flex-1 pr-2"> {/* Added min-w-0 and pr-2 for spacing */}
+        <div className="min-w-0 flex-1 pr-2">
           {salaryDisplay && (
             <div className="text-gray-900 text-base mb-0.5">{salaryDisplay}</div>
           )}
           <div className="text-gray-600 text-xs line-clamp-2">{job.location || 'Remote'}</div>
         </div>
-        <div className="flex-shrink-0"> {/* Wrapper with flex-shrink-0 */}
+        <div className="flex-shrink-0">
           <button
             onClick={handleApply}
             disabled={!hasApplyUrl}

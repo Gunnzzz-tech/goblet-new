@@ -1,15 +1,20 @@
 const fetch = require('node-fetch');
 const xml2js = require('xml2js');
-const { db, admin } = require('./_firebase');
+// Import Supabase client. Depending on where this file is running (Vercel vs Local server folder), path might vary.
+// Vercel structure creates lambdas.
+// Note: api/ingest.js is usually for serverless.
+// If running locally via `node index.js` which points to `server/index.js`, we need to see what `server/ingest.js` does.
+// Assuming this file is `api/ingest.js`, let's make it work for Supabase.
+
+const { createClient } = require('@supabase/supabase-js');
+
+// Simple inline client creation for Vercel environment where relative paths can be tricky
+const supabaseUrl = process.env.SUPABASE_URL || 'https://tfbjiyknoagcxjzeoqzw.supabase.co';
+const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_ANON_KEY;
+const supabase = createClient(supabaseUrl, supabaseKey);
 
 const XML_URL = 'https://joveo-e30ca98e.s3-accelerate.amazonaws.com/6072781b/80b07119-aab8-48e0-9606-d04b031cb0cb.xml';
 
-/**
- * GET /api/ingest
- * Triggers XML feed ingestion.
- * Note on Vercel: Serverless functions have timeout limits (10s on Hobby, 60s on Pro).
- * Large feeds might timeout. Consider parsing only a subset or using a proper background worker if strictly on Vercel.
- */
 module.exports = async (req, res) => {
     // Enable CORS
     res.setHeader('Access-Control-Allow-Credentials', true);
@@ -20,14 +25,7 @@ module.exports = async (req, res) => {
         return;
     }
 
-    // Optional: Add a secret key check to prevent unauthorized triggering
-    /*
-    if (req.query.secret !== process.env.INGEST_SECRET) {
-        return res.status(401).json({ error: 'Unauthorized' });
-    }
-    */
-
-    console.log('🚀 Starting Job Ingestion...');
+    console.log('🚀 Starting Job Ingestion (Supabase)...');
 
     try {
         // 1. Fetch XML
@@ -50,31 +48,29 @@ module.exports = async (req, res) => {
             return res.status(200).json({ message: 'No jobs found in XML.' });
         }
 
-        // 3. Batch Write to Firestore
-        // Vercel Limit Optimization: Process only first N jobs if needed to avoid timeout, or process chunks.
-        // For now, we process as many as possible.
-        const batchSize = 400;
-        let batch = db.batch();
-        let opsCount = 0;
+        // 3. Batch Write to Supabase
+        const batchSize = 100; // Supabase handles batches well, 100-500 is safe
         let totalProcessed = 0;
-        // Safety Break for Serverless Timeout prevention (e.g. process max 500 jobs per invocation)
-        // Adjust MAX_JOBS_PER_RUN based on your Vercel plan timeouts.
-        const MAX_JOBS_PER_RUN = 1000;
+        let batch = [];
+
+        // Note: For Vercel timeouts, ensure this doesn't run too long.
+        // Supabase is faster than Firestore, but 50k jobs is still a lot.
+        // We might want to cap it for Vercel or assume this runs locally.
+        const MAX_JOBS = 50000;
 
         for (const [index, rawJob] of jobs.entries()) {
-            if (totalProcessed >= MAX_JOBS_PER_RUN) break;
+            if (totalProcessed >= MAX_JOBS) break;
 
             const id = rawJob.referencenumber || rawJob.id || `job-${index}`;
-            const now = new Date();
-
             const title = rawJob.title || 'No Title';
             const location = [rawJob.city, rawJob.state, rawJob.country].filter(Boolean).join(', ') || 'Remote';
 
-            let salaryMin = 0, salaryMax = 0;
+            // Salary Parsing
+            let salaryMin = null, salaryMax = null;
             if (rawJob.salary) {
                 const match = rawJob.salary.toString().match(/(\d+)/g);
                 if (match) {
-                    salaryMin = parseFloat(match[0]) || 0;
+                    salaryMin = parseFloat(match[0]);
                     salaryMax = parseFloat(match[1]) || salaryMin;
                 }
             }
@@ -82,47 +78,41 @@ module.exports = async (req, res) => {
             const jobData = {
                 id: id,
                 title: title,
-                description: rawJob.description || '',
-                role: title,
-                category: rawJob.category || 'General',
+                company: rawJob.company || 'Unknown',
                 location: location,
-                isRemote: rawJob.jobtype?.toLowerCase().includes('remote') || location.toLowerCase().includes('remote'),
-                company: {
-                    name: rawJob.company || 'Unknown',
-                    industry: rawJob.category || 'General'
-                },
-                salaryMin,
-                salaryMax,
-                salaryType: 'yearly',
-                createdAt: rawJob.date ? new Date(rawJob.date) : now,
-                // Use JS dates instead of serverTimestamp for consistency in this script
-                updatedAt: now,
-                applyUrl: rawJob.url || '',
-                rawSource: 'xml_feed',
-                searchKeywords: [title, rawJob.company, location, rawJob.category].filter(Boolean).map(s => s.toLowerCase())
+                description: rawJob.description || '',
+                url: rawJob.url || '',
+                date: rawJob.date ? new Date(rawJob.date) : new Date(),
+                salaryMin: salaryMin,
+                salaryMax: salaryMax,
+                jobType: rawJob.jobtype || null,
+                industry: rawJob.category || null,
+                remote: (rawJob.jobtype?.toLowerCase().includes('remote') || location.toLowerCase().includes('remote')),
+                sourceRef: rawJob.referencenumber || null,
+                updatedAt: new Date()
             };
 
-            const docRef = db.collection('jobs').doc(id);
-            batch.set(docRef, jobData, { merge: true });
-
-            opsCount++;
+            batch.push(jobData);
             totalProcessed++;
 
-            if (opsCount >= batchSize) {
-                await batch.commit();
-                batch = db.batch();
-                opsCount = 0;
+            if (batch.length >= batchSize) {
+                const { error } = await supabase.from('jobs').upsert(batch);
+                if (error) {
+                    console.error('Batch Insert Error:', error);
+                }
+                batch = [];
             }
         }
 
-        if (opsCount > 0) {
-            await batch.commit();
+        if (batch.length > 0) {
+            const { error } = await supabase.from('jobs').upsert(batch);
+            if (error) console.error('Final Batch Insert Error:', error);
         }
 
         console.log('✅ Ingestion Complete!');
         res.status(200).json({
             success: true,
-            message: `Ingested ${totalProcessed} jobs.`,
+            message: `Ingested ${totalProcessed} jobs via Supabase.`,
             totalFound: jobs.length
         });
 
