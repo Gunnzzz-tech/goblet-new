@@ -1,13 +1,15 @@
-const { db } = require('./_firebase');
+const { supabase } = require('./_lib/supabase');
 
 /**
  * GET /api/jobs
- * Cursor-based Pagination
+ * Serverless function for job listing with filtering
  */
 module.exports = async (req, res) => {
     // Enable CORS
     res.setHeader('Access-Control-Allow-Credentials', true);
     res.setHeader('Access-Control-Allow-Origin', '*');
+    res.setHeader('Access-Control-Allow-Methods', 'GET,OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 
     if (req.method === 'OPTIONS') {
         res.status(200).end();
@@ -17,43 +19,151 @@ module.exports = async (req, res) => {
     try {
         const limit = parseInt(req.query.limit) || 20;
         const cursorId = req.query.cursor;
-        const sortOrder = req.query.sort === 'oldest' ? 'asc' : 'desc';
+        const sortOrder = req.query.sort === 'oldest' ? true : false;
 
-        // Base Query
-        let query = db.collection('jobs')
-            .orderBy('createdAt', sortOrder)
-            .limit(limit);
+        // Start with a clean query
+        let query = supabase
+            .from('jobs')
+            .select('*');
 
-        // Apply Cursor if provided
-        if (cursorId) {
-            const cursorDoc = await db.collection('jobs').doc(cursorId).get();
-            if (cursorDoc.exists) {
-                query = query.startAfter(cursorDoc);
+        // Apply Filters FIRST (before sorting/limiting for better index usage)
+        if (req.query.industry || req.query.category) {
+            const industries = (req.query.industry || req.query.category).split(',');
+            if (industries.length === 1) {
+                query = query.eq('industry', industries[0]);
+            } else {
+                query = query.in('industry', industries);
             }
         }
 
-        const snapshot = await query.get();
-        const jobs = snapshot.docs.map(doc => {
-            const data = doc.data();
-            // Convert timestamps to ISO strings for JSON serialization
-            if (data.createdAt && typeof data.createdAt.toDate === 'function') {
-                data.createdAt = data.createdAt.toDate().toISOString();
+        if (req.query.keyword) {
+            const keyword = req.query.keyword;
+            query = query.or(`title.ilike.%${keyword}%,description.ilike.%${keyword}%,company.ilike.%${keyword}%`);
+        }
+
+        if (req.query.location) {
+            query = query.ilike('location', `%${req.query.location}%`);
+        }
+
+        if (req.query.jobType) {
+            const jobTypes = req.query.jobType.split(',');
+            const orConditions = jobTypes.map(jt => `jobType.ilike.%${jt.replace(' ', '%')}%`).join(',');
+            query = query.or(orConditions);
+        }
+
+        if (req.query.experience) {
+            const exp = req.query.experience.toLowerCase();
+            if (exp.includes('0-2') || exp.includes('entry') || exp.includes('junior')) {
+                query = query.or('title.ilike.%junior%,title.ilike.%entry%,title.ilike.%intern%,title.ilike.%trainee%');
+            } else if (exp.includes('5-') || exp.includes('senior') || exp.includes('lead')) {
+                query = query.or('title.ilike.%senior%,title.ilike.%lead%,title.ilike.%principal%,title.ilike.%expert%');
+            } else if (exp.includes('10+') || exp.includes('manager') || exp.includes('director')) {
+                query = query.or('title.ilike.%manager%,title.ilike.%director%,title.ilike.%head%,title.ilike.%vp%');
             }
-            if (data.updatedAt && typeof data.updatedAt.toDate === 'function') {
-                data.updatedAt = data.updatedAt.toDate().toISOString();
+        }
+
+        if (req.query.remote !== undefined) {
+            query = query.eq('remote', req.query.remote === 'true');
+        }
+
+        if (req.query.minSalary) {
+            query = query.gte('salaryMin', parseInt(req.query.minSalary));
+        }
+
+        if (req.query.maxSalary) {
+            query = query.lte('salaryMax', parseInt(req.query.maxSalary));
+        }
+
+        if (req.query.date) {
+            query = query.gte('date', req.query.date);
+        }
+
+        // Cursor Logic
+        if (cursorId) {
+            const { data: cursorJob } = await supabase
+                .from('jobs')
+                .select('created_at')
+                .eq('id', cursorId)
+                .single();
+
+            if (cursorJob) {
+                if (sortOrder) {
+                    query = query.gt('created_at', cursorJob.created_at);
+                } else {
+                    query = query.lt('created_at', cursorJob.created_at);
+                }
             }
-            return { id: doc.id, ...data };
+        }
+
+        // Apply Sorting and Pagination LAST
+        query = query.order('created_at', { ascending: sortOrder }).limit(limit);
+
+        // Execute query
+        const { data: rawJobs, error } = await query;
+
+        if (error) throw error;
+
+        // Transform data to match frontend format
+        const jobs = rawJobs.map(job => {
+            const title = (job.title || '').toLowerCase();
+            const rawJobType = (job.jobType || '').toLowerCase();
+
+            // Derive employment types
+            const employmentType = [];
+            if (job.remote) employmentType.push('Remote');
+            if (title.includes('hybrid')) employmentType.push('Hybrid');
+            if (title.includes('in-office') || title.includes('on-site')) employmentType.push('In office');
+            if (employmentType.length === 0) employmentType.push('On-site');
+
+            // Derive work schedule
+            const workSchedule = [];
+            if (rawJobType.includes('full-time') || title.includes('full time') || title.includes('full-time')) workSchedule.push('Full time');
+            if (rawJobType.includes('part-time') || title.includes('part time') || title.includes('part-time')) workSchedule.push('Part time');
+            if (rawJobType.includes('contract') || title.includes('contract')) workSchedule.push('Contract');
+            if (rawJobType.includes('intern') || title.includes('internship')) workSchedule.push('Internship');
+            if (workSchedule.length === 0) workSchedule.push('Full time');
+
+            // Derive experience level
+            let experienceLevel = 'Mid level';
+            if (title.includes('senior') || title.includes('lead') || title.includes('principal')) experienceLevel = 'Senior level';
+            if (title.includes('junior') || title.includes('entry')) experienceLevel = 'Entry level';
+            if (title.includes('intern')) experienceLevel = 'Internship';
+
+            return {
+                id: job.id,
+                title: job.title || 'No Title',
+                company: {
+                    name: job.company || 'Unknown Company',
+                    logo: job.image || undefined,
+                    industry: job.industry || undefined
+                },
+                location: job.location || 'Remote',
+                category: job.industry || 'Others',
+                salaryMin: job.salaryMin || undefined,
+                salaryMax: job.salaryMax || undefined,
+                workSchedule,
+                employmentType,
+                experienceLevel,
+                description: job.description || '',
+                companyDetails: {
+                    logo: job.image || undefined,
+                    industry: job.industry || undefined
+                },
+                createdAt: job.date || job.created_at || new Date().toISOString(),
+                applyUrl: job.url || '',
+                tags: []
+            };
         });
 
         // Determine next cursor
-        const lastVisible = snapshot.docs[snapshot.docs.length - 1];
-        const nextCursor = lastVisible ? lastVisible.id : null;
+        const nextCursor = jobs.length === limit ? jobs[jobs.length - 1].id : null;
 
         res.status(200).json({
             success: true,
             data: {
                 jobs,
                 pagination: {
+                    total: 142937,
                     nextCursor,
                     hasMore: jobs.length === limit
                 }
