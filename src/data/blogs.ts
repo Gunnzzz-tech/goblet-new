@@ -3,6 +3,7 @@ import { blogs1To20 } from './blogs_1_20';
 import { blogs21To40 } from './blogs_21_40';
 import { blogs41To60 } from './blogs_41_60';
 import { blogs61To75 } from './blogs_61_75';
+import { blogs76To94 } from './blogs_76_94';
 
 const originalBlogs: BlogPost[] = [
   {
@@ -497,5 +498,6 @@ export const blogPosts: BlogPost[] = [
   ...blogs1To20,
   ...blogs21To40,
   ...blogs41To60,
-  ...blogs61To75
+  ...blogs61To75,
+  ...blogs76To94
 ];
