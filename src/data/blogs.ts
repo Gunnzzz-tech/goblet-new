@@ -1,40 +1,27 @@
-export interface BlogPost {
-    id: string;
-    slug: string;
-    title: string;
-    subtitle: string;
-    content: string; // HTML string for rich text
-    author: {
-        name: string;
-        avatar: string;
-        bio: string;
-    };
-    publishedAt: string;
-    readTime: string; // e.g., "4 min read"
-    tags: string[];
-    image?: string;
-    claps: number;
-    comments: number;
-}
+import { BlogPost } from '../types/blog';
+import { blogs1To20 } from './blogs_1_20';
+import { blogs21To40 } from './blogs_21_40';
+import { blogs41To60 } from './blogs_41_60';
+import { blogs61To75 } from './blogs_61_75';
 
-export const blogPosts: BlogPost[] = [
-    {
-        id: "1",
-        slug: "hiring-efficiently-2025-guide",
-        title: "How to Hire Efficiently in 2025: A Data-Backed Guide",
-        subtitle: "Hiring in 2025 is a race against time. Learn the data-backed blueprint to efficient hiring.",
-        author: {
-            name: "Joblet AI Team",
-            avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
-            bio: "Insights on the future of work.",
-        },
-        publishedAt: "Dec 16, 2025",
-        readTime: "6 min read",
-        tags: ["Hiring", "Recruiting", "2025 Trends", "Data Driven"],
-        image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&q=80&w=1000",
-        claps: 154,
-        comments: 12,
-        content: `
+const originalBlogs: BlogPost[] = [
+  {
+    id: "1",
+    slug: "hiring-efficiently-2025-guide",
+    title: "How to Hire Efficiently in 2025: A Data-Backed Guide",
+    subtitle: "Hiring in 2025 is a race against time. Learn the data-backed blueprint to efficient hiring.",
+    author: {
+      name: "Joblet AI Team",
+      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
+      bio: "Insights on the future of work.",
+    },
+    publishedAt: "Dec 16, 2025",
+    readTime: "6 min read",
+    tags: ["Hiring", "Recruiting", "2025 Trends", "Data Driven"],
+    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&q=80&w=1000",
+    claps: 154,
+    comments: 12,
+    content: `
       <p class="mb-4">Hiring in 2025 is a race against time and expectations. With the global average time to fill a vacancy stretching to 44 days and a significant 62% of candidates walking away if they don't hear back within two weeks, efficiency is the ultimate competitive advantage.</p>
 
       <p class="mb-4">This isn't just about filling seats faster; it's about implementing a smarter, more respectful, and data-driven hiring strategy. This guide provides the actionable blueprint you need.</p>
@@ -124,24 +111,24 @@ export const blogPosts: BlogPost[] = [
 
       <p class="mb-4">The goal is to create a process that talented people want to go through, not just survive.</p>
     `
+  },
+  {
+    id: "2",
+    slug: "modern-talent-acquisition-strategy",
+    title: "The Ultimate Guide to Building a Modern Talent Acquisition Strategy",
+    subtitle: "Transform your hiring from a reactive process into a competitive advantage.",
+    author: {
+      name: "Joblet AI Team",
+      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
+      bio: "Insights on the future of work.",
     },
-    {
-        id: "2",
-        slug: "modern-talent-acquisition-strategy",
-        title: "The Ultimate Guide to Building a Modern Talent Acquisition Strategy",
-        subtitle: "Transform your hiring from a reactive process into a competitive advantage.",
-        author: {
-            name: "Joblet AI Team",
-            avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
-            bio: "Insights on the future of work.",
-        },
-        publishedAt: "Dec 15, 2025",
-        readTime: "8 min read",
-        tags: ["Talent Acquisition", "Strategy", "Recruiting"],
-        image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000",
-        claps: 243,
-        comments: 18,
-        content: `
+    publishedAt: "Dec 15, 2025",
+    readTime: "8 min read",
+    tags: ["Talent Acquisition", "Strategy", "Recruiting"],
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1000",
+    claps: 243,
+    comments: 18,
+    content: `
       <p class="mb-4">In today's dynamic workforce landscape, traditional recruiting is obsolete.</p>
 
       <p class="mb-4">Modern talent acquisition is a strategic, data-driven function focused on building a sustainable pipeline of quality candidates, enhancing employer brand, and directly contributing to business growth.</p>
@@ -272,24 +259,24 @@ export const blogPosts: BlogPost[] = [
 
       <p class="mb-4">By embracing this holistic approach, you transform talent acquisition from a cost center into a critical business function that builds organizational resilience, drives culture, and secures the human capital needed to win in the market.</p>
     `
+  },
+  {
+    id: "3",
+    slug: "improve-quality-of-hire-2025",
+    title: "How to Calculate and Improve Your Quality of Hire: The 2025 Strategic Guide",
+    subtitle: "Move from measuring speed to measuring impact with this Quality of Hire framework.",
+    author: {
+      name: "Joblet AI Team",
+      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
+      bio: "Insights on the future of work.",
     },
-    {
-        id: "3",
-        slug: "improve-quality-of-hire-2025",
-        title: "How to Calculate and Improve Your Quality of Hire: The 2025 Strategic Guide",
-        subtitle: "Move from measuring speed to measuring impact with this Quality of Hire framework.",
-        author: {
-            name: "Joblet AI Team",
-            avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
-            bio: "Insights on the future of work.",
-        },
-        publishedAt: "Dec 14, 2025",
-        readTime: "7 min read",
-        tags: ["Quality of Hire", "Metrics", "HR Strategy"],
-        image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1000",
-        claps: 189,
-        comments: 9,
-        content: `
+    publishedAt: "Dec 14, 2025",
+    readTime: "7 min read",
+    tags: ["Quality of Hire", "Metrics", "HR Strategy"],
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1000",
+    claps: 189,
+    comments: 9,
+    content: `
       <p class="mb-4">For years, recruitment has been measured by speed and cost—how fast you fill a role and how little you spend.</p>
 
       <p class="mb-4">But in 2025, the most advanced talent leaders measure success by a single, paramount metric: <strong>Quality of Hire (QoH)</strong>.</p>
@@ -352,24 +339,24 @@ export const blogPosts: BlogPost[] = [
 
       <p class="mb-4">You build a talent engine that fuels your company's growth with exceptional people.</p>
     `
+  },
+  {
+    id: "4",
+    slug: "recruitment-best-practices-2025",
+    title: "9 Recruitment Best Practices That Actually Work in 2025",
+    subtitle: "Modern strategies blending technology and human connection for high-impact recruitment.",
+    author: {
+      name: "Joblet AI Team",
+      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
+      bio: "Insights on the future of work.",
     },
-    {
-        id: "4",
-        slug: "recruitment-best-practices-2025",
-        title: "9 Recruitment Best Practices That Actually Work in 2025",
-        subtitle: "Modern strategies blending technology and human connection for high-impact recruitment.",
-        author: {
-            name: "Joblet AI Team",
-            avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
-            bio: "Insights on the future of work.",
-        },
-        publishedAt: "Dec 12, 2025",
-        readTime: "9 min read",
-        tags: ["Recruitment", "Best Practices", "2025"],
-        image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80&w=1000",
-        claps: 210,
-        comments: 15,
-        content: `
+    publishedAt: "Dec 12, 2025",
+    readTime: "9 min read",
+    tags: ["Recruitment", "Best Practices", "2025"],
+    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80&w=1000",
+    claps: 210,
+    comments: 15,
+    content: `
       <p class="mb-4">In the competitive talent landscape of 2025, successful recruitment is a strategic function blending advanced technology, human-centric practices, and a proactive mindset.</p>
 
       <p class="mb-4">Here are nine best practices that form the cornerstone of a modern, high-impact recruitment strategy.</p>
@@ -428,24 +415,24 @@ export const blogPosts: BlogPost[] = [
 
       <p class="mb-4">By embedding these nine practices, you build a decisive, talent-driven competitive advantage.</p>
     `
+  },
+  {
+    id: "5",
+    slug: "future-of-work-2030-labor-market",
+    title: "The Future of Work: Key Drivers Shaping the 2030 Labor Market",
+    subtitle: "Understanding the four primary forces defining the global labor market of 2030.",
+    author: {
+      name: "Joblet AI Team",
+      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
+      bio: "Insights on the future of work.",
     },
-    {
-        id: "5",
-        slug: "future-of-work-2030-labor-market",
-        title: "The Future of Work: Key Drivers Shaping the 2030 Labor Market",
-        subtitle: "Understanding the four primary forces defining the global labor market of 2030.",
-        author: {
-            name: "Joblet AI Team",
-            avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
-            bio: "Insights on the future of work.",
-        },
-        publishedAt: "Dec 10, 2025",
-        readTime: "6 min read",
-        tags: ["Future of Work", "2030", "Labor Market", "Trends"],
-        image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1000",
-        claps: 312,
-        comments: 25,
-        content: `
+    publishedAt: "Dec 10, 2025",
+    readTime: "6 min read",
+    tags: ["Future of Work", "2030", "Labor Market", "Trends"],
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1000",
+    claps: 312,
+    comments: 25,
+    content: `
       <p class="mb-4">The world of work is in the midst of a historic transformation.</p>
 
       <p class="mb-4">By 2030, the global labor market will look fundamentally different, reshaped by a convergence of powerful forces.</p>
@@ -502,5 +489,13 @@ export const blogPosts: BlogPost[] = [
 
       <p class="mb-4">The labor market of 2030 will be dynamic and demanding, but by understanding these drivers, we can build the agile workforce needed to thrive.</p>
     `
-    }
+  }
+];
+
+export const blogPosts: BlogPost[] = [
+  ...originalBlogs,
+  ...blogs1To20,
+  ...blogs21To40,
+  ...blogs41To60,
+  ...blogs61To75
 ];
