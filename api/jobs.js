@@ -47,7 +47,16 @@ module.exports = async (req, res) => {
 
         if (req.query.jobType) {
             const jobTypes = req.query.jobType.split(',');
-            const orConditions = jobTypes.map(jt => `jobType.ilike.%${jt.replace(' ', '%')}%`).join(',');
+            // Search in both title and jobType fields for better matching
+            const orConditions = jobTypes.flatMap(jt => {
+                const searchTerm = jt.toLowerCase().replace(' ', '-'); // "Full time" -> "full-time"
+                return [
+                    `jobType.ilike.%${jt}%`,
+                    `jobType.ilike.%${searchTerm}%`,
+                    `title.ilike.%${jt}%`,
+                    `title.ilike.%${searchTerm}%`
+                ];
+            }).join(',');
             query = query.or(orConditions);
         }
 
