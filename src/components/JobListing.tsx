@@ -684,7 +684,7 @@ export default function JobListing() {
                 Showing {filteredJobs.length.toLocaleString()} of {totalJobCount.toLocaleString()} jobs
               </div>
 
-              <div className="flex items-center gap-3 w-full md:w-auto overflow-x-auto pb-2 md:pb-0">
+              <div className="flex items-center gap-3 w-full md:w-auto">
                 <span className="text-gray-500 text-sm whitespace-nowrap">Sort by:</span>
 
                 <Menu as="div" className="relative">
