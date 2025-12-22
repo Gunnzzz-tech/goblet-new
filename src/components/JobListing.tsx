@@ -26,7 +26,7 @@ export default function JobListing() {
   const [workSchedule, setWorkSchedule] = useState<string[]>([]);
   const [employmentType, setEmploymentType] = useState<string[]>([]);
 
-  const [sortBy, setSortBy] = useState('lastUpdated');
+  const [sortBy, setSortBy] = useState('featured');
   const [showMobileFilters, setShowMobileFilters] = useState(false);
   const [totalJobCount, setTotalJobCount] = useState<number>(0);
 
@@ -75,7 +75,7 @@ export default function JobListing() {
       const response = await api.getJobsFromServer({
         cursor: cursorToUse,
         limit: 20,
-        sort: sortBy === 'oldest' ? 'oldest' : (sortBy === 'newest' || sortBy === 'lastUpdated' ? 'newest' : undefined),
+        sort: sortBy === 'oldest' ? 'oldest' : (sortBy === 'newest' || sortBy === 'lastUpdated' ? 'newest' : (sortBy === 'featured' ? 'featured' : undefined)),
         keyword: keyword || undefined,
         location: workLocation || undefined,
         industry: selectedCategories.length > 0 ? selectedCategories.join(',') : undefined,
@@ -691,6 +691,7 @@ export default function JobListing() {
                   {/* Menu button content omitted, assuming standard button */}
                   <Menu.Button className="flex items-center gap-2 bg-white px-4 py-2 text-sm font-medium text-gray-900 rounded-lg border border-gray-300 hover:bg-gray-50 shadow-sm whitespace-nowrap">
                     {sortBy === 'lastUpdated' && 'Last updated'}
+                    {sortBy === 'featured' && 'Featured'}
                     {sortBy === 'newest' && 'Newest first'}
                     {sortBy === 'salaryHigh' && 'Salary: High to Low'}
                     {sortBy === 'salaryLow' && 'Salary: Low to High'}
@@ -708,6 +709,17 @@ export default function JobListing() {
                   >
                     <Menu.Items className="absolute right-0 mt-2 w-56 origin-top-right divide-y divide-gray-100 rounded-md bg-white shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none z-10">
                       <div className="p-2">
+                        <Menu.Item>
+                          {({ active }) => (
+                            <button
+                              onClick={() => setSortBy('featured')}
+                              className={`${active ? 'bg-blue-50 text-blue-600' : 'text-gray-900'
+                                } group flex w-full items-center rounded-md px-3 py-2 text-sm`}
+                            >
+                              Featured
+                            </button>
+                          )}
+                        </Menu.Item>
                         <Menu.Item>
                           {({ active }) => (
                             <button

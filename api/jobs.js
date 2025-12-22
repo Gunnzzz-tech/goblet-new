@@ -111,7 +111,13 @@ module.exports = async (req, res) => {
         }
 
         // Apply Sorting and Pagination LAST
-        query = query.order('created_at', { ascending: sortOrder }).limit(limit);
+        if (req.query.sort === 'featured') {
+            // "Featured" = Diverse mix. Sorting by title provides alphabetical diversity
+            // which mixes categories better than chronological order
+            query = query.order('title', { ascending: true }).limit(limit);
+        } else {
+            query = query.order('created_at', { ascending: sortOrder }).limit(limit);
+        }
 
         // Execute query
         const { data: rawJobs, error } = await query;
