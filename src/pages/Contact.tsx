@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send } from 'lucide-react';
+import { Send, CheckCircle } from 'lucide-react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
@@ -34,30 +34,44 @@ export default function ContactPage() {
     setError('');
     
     try {
-      // Save to Supabase (primary)
-      await saveContactToSupabase({
+      // Send email notification
+      const response = await fetch('https://formsubmit.co/ajax/18a3149d55376047021da74162be6ea5', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json', 
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name: data.name,
+          email: data.email,
+          message: data.message,
+          _subject: 'New Contact Form Submission',
+        })
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to send email');
+      }
+
+      setSuccess(true);
+      reset();
+      setTimeout(() => setSuccess(false), 5000);
+
+      // Save to databases (Fire and forget - don't await to prevent blocking UI)
+      saveContactToSupabase({
         name: data.name,
         email: data.email,
         subject: 'Contact Form Submission',
         message: data.message,
-      });
+      }).catch(err => console.warn('Supabase backup failed:', err));
 
-      // Try Firebase as backup (don't fail if it doesn't work)
-      try {
-        await addDoc(collection(db, 'contacts'), {
-          name: data.name,
-          email: data.email,
-          message: data.message,
-          createdAt: serverTimestamp(),
-          status: 'new',
-        });
-      } catch (firebaseErr) {
-        console.warn('Firebase backup failed:', firebaseErr);
-      }
-      
-      setSuccess(true);
-      reset();
-      setTimeout(() => setSuccess(false), 5000);
+      addDoc(collection(db, 'contacts'), {
+        name: data.name,
+        email: data.email,
+        message: data.message,
+        createdAt: serverTimestamp(),
+        status: 'new',
+      }).catch(err => console.warn('Firebase backup failed:', err));
     } catch (err) {
       console.error('Failed to submit contact form:', err);
       setError('Failed to send message. Please try again.');
@@ -69,30 +83,12 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen bg-background py-16">
       <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-2xl mx-auto">
           <div className="text-center mb-12">
             <h1 className="text-4xl font-bold text-primary mb-4">Get in Touch</h1>
             <p className="text-xl text-gray-600">
               Have a question or need help? We'd love to hear from you.
             </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
-            <div className="card text-center">
-              <div className="bg-accent/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <Mail className="h-8 w-8 text-accent" />
-              </div>
-              <h3 className="text-lg font-semibold mb-2">Email</h3>
-              <p className="text-gray-600">support@joblet.ai</p>
-            </div>
-
-            <div className="card text-center">
-              <div className="bg-accent/10 p-4 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
-                <Phone className="h-8 w-8 text-accent" />
-              </div>
-              <h3 className="text-lg font-semibold mb-2">Phone</h3>
-              <p className="text-gray-600">+1 (555) 123-4567</p>
-            </div>
           </div>
 
           <div className="card">
@@ -166,26 +162,15 @@ export default function ContactPage() {
               </button>
             </form>
           </div>
-
-          {/* Office Location */}
-          <div className="mt-12 card">
-            <div className="flex items-start gap-4">
-              <div className="bg-accent/10 p-3 rounded-lg">
-                <MapPin className="h-6 w-6 text-accent" />
-              </div>
-              <div>
-                <h3 className="text-lg font-semibold mb-2">Office Location</h3>
-                <p className="text-gray-600">
-                  123 Job Street<br />
-                  San Francisco, CA 94102<br />
-                  United States
-                </p>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
+
+      {success && (
+        <div className="fixed bottom-6 right-6 bg-green-600 text-white px-6 py-4 rounded-lg shadow-xl z-50 flex items-center gap-3 animate-in slide-in-from-bottom-5 fade-in duration-300">
+          <CheckCircle className="h-8 w-8" />
+          <p className="font-medium text-lg">Message sent! We will contact you back in 24 hours</p>
+        </div>
+      )}
     </div>
   );
 }
-
