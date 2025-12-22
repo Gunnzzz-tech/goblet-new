@@ -15,8 +15,14 @@ export default function Footer() {
             The leading platform for talent. Connecting skilled workers with meaningful career opportunities.
           </p>
           <div className="footer-social">
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <img src="/images/linkedin-logo.png" alt="LinkedIn" className="h-6 w-auto" />
+            <a
+              href="https://www.linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              style={{ width: 'auto', height: 'auto', background: 'transparent', borderRadius: '0' }}
+            >
+              <img src="/images/linkedin-logo.png" alt="LinkedIn" className="h-10 w-auto" />
             </a>
           </div>
         </div>
