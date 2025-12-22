@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { blogPosts } from '../data/blogs';
 import { Bookmark, MoreHorizontal } from 'lucide-react';
@@ -12,6 +12,12 @@ export default function BlogListing() {
     const displayPosts = activeTab === 'foryou'
         ? blogPosts
         : [...blogPosts].sort((a, b) => b.claps - a.claps);
+
+    const suggestedPosts = useMemo(() => {
+        return [...blogPosts]
+            .sort(() => 0.5 - Math.random())
+            .slice(0, 3);
+    }, []);
 
     return (
         <div className="min-h-screen bg-white font-sans">
@@ -125,7 +131,7 @@ export default function BlogListing() {
                         <div className="sticky top-24">
                             <h3 className="font-bold text-gray-900 mb-6">Suggested</h3>
                             <ul className="space-y-6 mb-10">
-                                {blogPosts.slice(0, 3).map((post) => (
+                                {suggestedPosts.map((post) => (
                                     <li key={`staff-${post.id}`} className="cursor-pointer group" onClick={() => navigate(`/blog/${post.slug}`)}>
                                         <div className="flex items-center gap-2 mb-2">
                                             <img src={post.author.avatar} className="w-5 h-5 rounded-full" />
