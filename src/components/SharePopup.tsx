@@ -66,6 +66,7 @@ const SharePopup: React.FC<SharePopupProps> = ({ url, label, triggerClassName, i
                         </Button>
                     </div>
                 </div>
+            </PopoverContent>
         </Popover>
     );
 };
