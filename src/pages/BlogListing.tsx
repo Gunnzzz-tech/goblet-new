@@ -165,7 +165,7 @@ export default function BlogListing() {
 
                     {/* Sidebar (Desktop Only) */}
                     <div className="hidden lg:block lg:w-1/3 pl-8 border-l border-gray-100 min-h-screen">
-                        <div className="sticky top-24">
+                        <div className="sticky top-24 max-h-[calc(100vh-8rem)] overflow-y-auto pr-2 custom-scrollbar">
                             <h3 className="font-bold text-gray-900 mb-6">Suggested</h3>
                             <ul className="space-y-6 mb-10">
                                 {suggestedPosts.map((post) => (
