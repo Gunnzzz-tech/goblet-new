@@ -36,7 +36,7 @@ export default function JobListing() {
   const [showExperienceDropdown, setShowExperienceDropdown] = useState(false);
   const experienceDropdownRef = useRef<HTMLDivElement>(null);
 
-  const experienceRanges = ['Entry', 'Junior', 'Mid', 'Senior', 'Lead', 'Executive'];
+  const experienceRanges = ['0-1 Years', '2-5 Years', '5-7 Years', '7-10 Years', '10+ Years'];
 
   const [selectedCategories, setSelectedCategories] = useState<string[]>(
     searchParams.get('category') ? [searchParams.get('category')!] : []

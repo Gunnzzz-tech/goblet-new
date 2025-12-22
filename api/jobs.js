@@ -62,12 +62,18 @@ module.exports = async (req, res) => {
 
         if (req.query.experience) {
             const exp = req.query.experience.toLowerCase();
-            if (exp.includes('0-2') || exp.includes('entry') || exp.includes('junior')) {
-                query = query.or('title.ilike.%junior%,title.ilike.%entry%,title.ilike.%intern%,title.ilike.%trainee%');
-            } else if (exp.includes('5-') || exp.includes('senior') || exp.includes('lead')) {
-                query = query.or('title.ilike.%senior%,title.ilike.%lead%,title.ilike.%principal%,title.ilike.%expert%');
-            } else if (exp.includes('10+') || exp.includes('manager') || exp.includes('director')) {
-                query = query.or('title.ilike.%manager%,title.ilike.%director%,title.ilike.%head%,title.ilike.%vp%');
+            if (exp.includes('0-1')) {
+                query = query.or('title.ilike.%junior%,title.ilike.%entry%,title.ilike.%intern%,title.ilike.%trainee%,title.ilike.%apprentice%');
+            } else if (exp.includes('2-5')) {
+                // Approximate mid-level by looking for associate or excluding senior/lead/manager if possible, 
+                // but supabase OR syntax is limited. We'll search for common mid-level indicators.
+                query = query.or('title.ilike.%associate%,title.ilike.%staff%,title.ilike.%analyst%,title.ilike.%coordinator%');
+            } else if (exp.includes('5-7')) {
+                query = query.or('title.ilike.%senior%,title.ilike.%sr.%');
+            } else if (exp.includes('7-10')) {
+                query = query.or('title.ilike.%lead%,title.ilike.%principal%,title.ilike.%manager%,title.ilike.%architect%');
+            } else if (exp.includes('10+')) {
+                query = query.or('title.ilike.%director%,title.ilike.%vp%,title.ilike.%head%,title.ilike.%chief%,title.ilike.%exec%');
             }
         }
 
