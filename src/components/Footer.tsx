@@ -16,7 +16,7 @@ export default function Footer() {
           </p>
           <div className="footer-social">
             <a
-              href="https://www.linkedin.com"
+              href="https://www.linkedin.com/company/joblet-ai/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
