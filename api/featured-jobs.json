@@ -1,0 +1,168 @@
+{
+  "lastUpdated": "2025-12-22T12:07:50.455Z",
+  "count": 20,
+  "jobIds": [
+    "7005979602-expVer-5",
+    "31778600",
+    "19535518",
+    "24017212",
+    "7005979602-expVer-3",
+    "7005979602-expVer-2",
+    "7005979602-expVer-4",
+    "25233-expVer-559",
+    "25233-expVer-765",
+    "25233-expVer-643",
+    "25113-expVer-301",
+    "25233-expVer-859",
+    "25233-expVer-783",
+    "25233-expVer-964",
+    "139-expVer-32-expVer-1750",
+    "139-expVer-32-expVer-877",
+    "139-expVer-32-expVer-1258",
+    "151-expVer-1-expVer-6483",
+    "151-expVer-1-expVer-753",
+    "151-expVer-1-expVer-8177"
+  ],
+  "jobs": [
+    {
+      "id": "7005979602-expVer-5",
+      "title": "Clinical Nurse (RN) PCU / Full-time",
+      "company": "Christus Health",
+      "industry": "General Operations",
+      "location": "Lamy, New Mexico, United States"
+    },
+    {
+      "id": "31778600",
+      "title": "Magnetic Resonance Imaging Technologist - Imaging MRI",
+      "company": "Christus Health",
+      "industry": "Diagnostic Imaging",
+      "location": "San Antonio, TX, US"
+    },
+    {
+      "id": "19535518",
+      "title": "Radiology Technologist - Olympia Hills Surgery Center",
+      "company": "Christus Health",
+      "industry": "Diagnostic Imaging",
+      "location": "Universal City, TX, US"
+    },
+    {
+      "id": "24017212",
+      "title": "Ultrasound Technologist-Imaging Ultrasound-Full Time",
+      "company": "Christus Health",
+      "industry": "Diagnostic Imaging",
+      "location": "Alexandria, LA, US"
+    },
+    {
+      "id": "7005979602-expVer-3",
+      "title": "Clinical Nurse (RN) PCU / Full-time",
+      "company": "Christus Health",
+      "industry": "General Operations",
+      "location": "Glorieta, New Mexico, United States"
+    },
+    {
+      "id": "7005979602-expVer-2",
+      "title": "Clinical Nurse (RN) PCU / Full-time",
+      "company": "Christus Health",
+      "industry": "General Operations",
+      "location": "Agua Fria, New Mexico, United States"
+    },
+    {
+      "id": "7005979602-expVer-4",
+      "title": "Clinical Nurse (RN) PCU / Full-time",
+      "company": "Christus Health",
+      "industry": "General Operations",
+      "location": "Cañada de los Alamos, New Mexico, United States"
+    },
+    {
+      "id": "25233-expVer-559",
+      "title": "Facilities Maintenance Engineer",
+      "company": "GBS UK",
+      "industry": "Education",
+      "location": "Shenstone, England, United Kingdom"
+    },
+    {
+      "id": "25233-expVer-765",
+      "title": "Facilities Operations Engineer",
+      "company": "GBS UK",
+      "industry": "Education",
+      "location": "Kingsbury, England, United Kingdom"
+    },
+    {
+      "id": "25233-expVer-643",
+      "title": "Facilities Maintenance Engineer",
+      "company": "GBS UK",
+      "industry": "Education",
+      "location": "Coventry, England, United Kingdom"
+    },
+    {
+      "id": "25113-expVer-301",
+      "title": "EAP and Academic Skills Tutor",
+      "company": "GBS UK",
+      "industry": "Education",
+      "location": "Washwood Heath, England, United Kingdom"
+    },
+    {
+      "id": "25233-expVer-859",
+      "title": "Campus Maintenance Technician",
+      "company": "GBS UK",
+      "industry": "Education",
+      "location": "Leek Wootton, England, United Kingdom"
+    },
+    {
+      "id": "25233-expVer-783",
+      "title": "Facilities Operations Engineer",
+      "company": "GBS UK",
+      "industry": "Education",
+      "location": "Hockley, England, United Kingdom"
+    },
+    {
+      "id": "25233-expVer-964",
+      "title": "Infrastructure Maintenance Engineer",
+      "company": "GBS UK",
+      "industry": "Education",
+      "location": "Cannock, England, United Kingdom"
+    },
+    {
+      "id": "139-expVer-32-expVer-1750",
+      "title": "Finance Reporting Specialist",
+      "company": "Outlier AI",
+      "industry": "AI",
+      "location": "Kansas City, Missouri, United States"
+    },
+    {
+      "id": "139-expVer-32-expVer-877",
+      "title": "Finance Clerk",
+      "company": "Outlier AI",
+      "industry": "AI",
+      "location": "Pittsburgh, Pennsylvania, United States"
+    },
+    {
+      "id": "139-expVer-32-expVer-1258",
+      "title": "Finance Consultant",
+      "company": "Outlier AI",
+      "industry": "AI",
+      "location": "Miami, Florida, United States"
+    },
+    {
+      "id": "151-expVer-1-expVer-6483",
+      "title": "AI Search Relevance Analyst (Remote)",
+      "company": "Outlier AI",
+      "industry": "AI",
+      "location": "London, Ontario, Canada"
+    },
+    {
+      "id": "151-expVer-1-expVer-753",
+      "title": "Ranking Specialist (Remote)",
+      "company": "Outlier AI",
+      "industry": "AI",
+      "location": "Saskatoon, Saskatchewan, Canada"
+    },
+    {
+      "id": "151-expVer-1-expVer-8177",
+      "title": "Generative AI Text Reviewer (Remote)",
+      "company": "Outlier AI",
+      "industry": "AI",
+      "location": "Calgary, Alberta, Canada"
+    }
+  ]
+}

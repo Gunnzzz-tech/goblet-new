@@ -111,9 +111,93 @@ module.exports = async (req, res) => {
         }
 
         // Apply Sorting and Pagination LAST
-        if (req.query.sort === 'featured') {
-            // "Featured" = Diverse mix. Sorting by title provides alphabetical diversity
-            // which mixes categories better than chronological order
+        if (req.query.sort === 'featured' && !cursorId) {
+            // First page with "featured" sort: Use curated list of diverse jobs
+            try {
+                const featuredJobsData = require('./featured-jobs.json');
+                const featuredJobIds = featuredJobsData.jobIds || [];
+
+                if (featuredJobIds.length > 0) {
+                    // Fetch jobs by the featured IDs
+                    query = supabase
+                        .from('jobs')
+                        .select('*')
+                        .in('id', featuredJobIds);
+
+                    // Apply same filters as before
+                    if (req.query.industry || req.query.category) {
+                        const industries = (req.query.industry || req.query.category).split(',');
+                        if (industries.length === 1) {
+                            query = query.eq('industry', industries[0]);
+                        } else {
+                            query = query.in('industry', industries);
+                        }
+                    }
+
+                    if (req.query.keyword) {
+                        const keyword = req.query.keyword;
+                        query = query.or(`title.ilike.%${keyword}%,description.ilike.%${keyword}%,company.ilike.%${keyword}%`);
+                    }
+
+                    if (req.query.location) {
+                        query = query.ilike('location', `%${req.query.location}%`);
+                    }
+
+                    if (req.query.jobType) {
+                        const jobTypes = req.query.jobType.split(',');
+                        const orConditions = jobTypes.flatMap(jt => {
+                            const searchTerm = jt.toLowerCase().replace(' ', '-');
+                            return [
+                                `jobType.ilike.%${jt}%`,
+                                `jobType.ilike.%${searchTerm}%`,
+                                `title.ilike.%${jt}%`,
+                                `title.ilike.%${searchTerm}%`
+                            ];
+                        }).join(',');
+                        query = query.or(orConditions);
+                    }
+
+                    if (req.query.experience) {
+                        const exp = req.query.experience.toLowerCase();
+                        if (exp.includes('0-1')) {
+                            query = query.or('title.ilike.%junior%,title.ilike.%entry%,title.ilike.%intern%,title.ilike.%trainee%,title.ilike.%apprentice%');
+                        } else if (exp.includes('2-5')) {
+                            query = query.or('title.ilike.%associate%,title.ilike.%staff%,title.ilike.%analyst%,title.ilike.%coordinator%');
+                        } else if (exp.includes('5-7')) {
+                            query = query.or('title.ilike.%senior%,title.ilike.%sr.%');
+                        } else if (exp.includes('7-10')) {
+                            query = query.or('title.ilike.%lead%,title.ilike.%principal%,title.ilike.%manager%,title.ilike.%architect%');
+                        } else if (exp.includes('10+')) {
+                            query = query.or('title.ilike.%director%,title.ilike.%vp%,title.ilike.%head%,title.ilike.%chief%,title.ilike.%exec%');
+                        }
+                    }
+
+                    if (req.query.remote !== undefined) {
+                        query = query.eq('remote', req.query.remote === 'true');
+                    }
+
+                    if (req.query.minSalary) {
+                        query = query.gte('salaryMin', parseInt(req.query.minSalary));
+                    }
+
+                    if (req.query.maxSalary) {
+                        query = query.lte('salaryMax', parseInt(req.query.maxSalary));
+                    }
+
+                    if (req.query.date) {
+                        query = query.gte('date', req.query.date);
+                    }
+                } else {
+                    // Fallback if featured list is empty
+                    query = query.order('title', { ascending: true }).limit(limit);
+                }
+            } catch (error) {
+                console.error('Error loading featured jobs:', error);
+                // Fallback to alphabetical sorting
+                query = query.order('title', { ascending: true }).limit(limit);
+            }
+        } else if (req.query.sort === 'featured') {
+            // Subsequent pages with "featured" sort: Use alphabetical order
             query = query.order('title', { ascending: true }).limit(limit);
         } else {
             query = query.order('created_at', { ascending: sortOrder }).limit(limit);
