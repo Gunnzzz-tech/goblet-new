@@ -22,7 +22,7 @@ export default function Footer() {
               aria-label="LinkedIn"
               style={{ width: 'auto', height: 'auto', background: 'transparent', borderRadius: '0' }}
             >
-              <img src="/images/linkedin-logo.png" alt="LinkedIn" className="h-10 w-auto" />
+              <img src="/images/linkedin-logo.png" alt="LinkedIn" className="h-20 w-auto" />
             </a>
           </div>
         </div>
