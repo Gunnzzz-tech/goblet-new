@@ -6,12 +6,42 @@ import SEO from '../components/SEO';
 
 export default function BlogListing() {
     const [activeTab, setActiveTab] = useState<'foryou' | 'featured'>('foryou');
+    const [selectedTopic, setSelectedTopic] = useState<string | null>(null);
     const navigate = useNavigate();
 
-    // For demo purposes, we'll just shuffle or filter the same list
-    const displayPosts = activeTab === 'foryou'
-        ? blogPosts
-        : [...blogPosts].sort((a, b) => b.claps - a.claps);
+    // Get all unique tags and sort by frequency
+    const allTags = useMemo(() => {
+        const tagCounts: Record<string, number> = {};
+        blogPosts.forEach(post => {
+            post.tags.forEach(tag => {
+                tagCounts[tag] = (tagCounts[tag] || 0) + 1;
+            });
+        });
+        return Object.entries(tagCounts)
+            .sort((a, b) => b[1] - a[1]) // Sort by count descending
+            .map(([tag]) => tag);
+    }, []);
+
+    const displayPosts = useMemo(() => {
+        let posts = [...blogPosts];
+
+        // 1. Filter by topic/tag if selected
+        if (selectedTopic) {
+            posts = posts.filter(post => post.tags.includes(selectedTopic));
+        }
+
+        // 2. Tab logic (only applies if no topic is selected, or we can combine them. 
+        // Usually specific tag filter overrides "For You" vs "Featured" broad buckets, 
+        // or fits within them. Let's make Tag filter override tabs for clarity, or work within "For You")
+        // Implementation decision: If a tag is selected, ignore tabs. If no tag, use tabs.
+        if (selectedTopic) {
+            return posts;
+        }
+
+        return activeTab === 'foryou'
+            ? posts
+            : posts.sort((a, b) => b.claps - a.claps);
+    }, [activeTab, selectedTopic]);
 
     const suggestedPosts = useMemo(() => {
         return [...blogPosts]
@@ -34,8 +64,8 @@ export default function BlogListing() {
                         {/* Tabs */}
                         <div className="flex items-center gap-8 border-b border-gray-200 mb-10 overflow-x-auto no-scrollbar">
                             <button
-                                onClick={() => setActiveTab('foryou')}
-                                className={`pb-4 text-sm font-medium transition-colors whitespace-nowrap ${activeTab === 'foryou'
+                                onClick={() => { setActiveTab('foryou'); setSelectedTopic(null); }}
+                                className={`pb-4 text-sm font-medium transition-colors whitespace-nowrap ${activeTab === 'foryou' && !selectedTopic
                                     ? 'text-gray-900 border-b-2 border-gray-900'
                                     : 'text-gray-500 hover:text-gray-900'
                                     }`}
@@ -43,14 +73,21 @@ export default function BlogListing() {
                                 For you
                             </button>
                             <button
-                                onClick={() => setActiveTab('featured')}
-                                className={`pb-4 text-sm font-medium transition-colors whitespace-nowrap ${activeTab === 'featured'
+                                onClick={() => { setActiveTab('featured'); setSelectedTopic(null); }}
+                                className={`pb-4 text-sm font-medium transition-colors whitespace-nowrap ${activeTab === 'featured' && !selectedTopic
                                     ? 'text-gray-900 border-b-2 border-gray-900'
                                     : 'text-gray-500 hover:text-gray-900'
                                     }`}
                             >
                                 Featured
                             </button>
+                            {selectedTopic && (
+                                <button
+                                    className="pb-4 text-sm font-medium text-gray-900 border-b-2 border-gray-900 transition-colors whitespace-nowrap"
+                                >
+                                    Topic: {selectedTopic}
+                                </button>
+                            )}
                         </div>
 
                         {/* Blog List */}
@@ -146,8 +183,15 @@ export default function BlogListing() {
 
                             <h3 className="font-bold text-gray-900 mb-6">Recommended Topics</h3>
                             <div className="flex flex-wrap gap-2 mb-10">
-                                {['Artificial Intelligence', 'Machine Learning', 'Data Science', 'Programming', 'Career', 'Remote Work', 'Productivity'].map(topic => (
-                                    <button key={topic} className="px-4 py-2 bg-gray-100 rounded-full text-sm text-gray-700 hover:bg-gray-200 transition-colors">
+                                {allTags.slice(0, 20).map(topic => (
+                                    <button
+                                        key={topic}
+                                        onClick={() => setSelectedTopic(topic === selectedTopic ? null : topic)}
+                                        className={`px-4 py-2 rounded-full text-sm transition-colors ${selectedTopic === topic
+                                            ? 'bg-black text-white'
+                                            : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                                            }`}
+                                    >
                                         {topic}
                                     </button>
                                 ))}
