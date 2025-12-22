@@ -1,168 +1,170 @@
 {
-  "lastUpdated": "2025-12-22T12:18:38.197Z",
+  "lastUpdated": "2025-12-22T12:26:28.259Z",
   "count": 20,
+  "totalJobsScanned": 50000,
+  "totalCompanies": 15,
   "jobIds": [
-    "31222100-expVer-3",
-    "31222100-expVer-1",
-    "25114-expVer-759",
-    "25114-expVer-1577",
-    "124031-expVer-14",
-    "124031-expVer-19",
-    "6-expVer-18580",
-    "6-expVer-22084",
-    "34075-expVer-149",
-    "150-expVer-2-expVer-34704",
-    "150-expVer-2-expVer-35054",
-    "r-1087330-expVer-19",
-    "r-1083477-expVer-199",
-    "81504-expVer-22-expVer-96",
-    "81504-expVer-22-expVer-167",
-    "150-expVer-2-expVer-35138",
-    "81504-expVer-22-expVer-157",
-    "124031-expVer-18",
-    "25114-expVer-577",
-    "6-expVer-22481"
+    "15002-en_US-expVer-5",
+    "12657100",
+    "25109-expVer-226",
+    "25126-expVer-1097",
+    "25262-expVer-6",
+    "121862-expVer-2",
+    "12-expVer-10005",
+    "c6aba4b7-83e1-4c90-bd49-ca7e1a65cddb-expVer-34",
+    "34577-expVer-33",
+    "150-expVer-2-expVer-45044",
+    "2025-66236-expVer-12",
+    "1276285354_0-expVer-71",
+    "250053-expVer-11",
+    "r-1087330-expVer-9",
+    "81504-expVer-17-expVer-188",
+    "150-expVer-2-expVer-51278",
+    "15-expVer-6107",
+    "25114-expVer-524",
+    "2025-66236-expVer-44",
+    "81504-expVer-18-expVer-122"
   ],
   "jobs": [
     {
-      "id": "31222100-expVer-3",
-      "title": "Speech Pathologist - Rehabilitation Hospital Physical Therapy Rehab - Full Time",
-      "company": "Christus Health",
-      "industry": "Healthcare",
-      "location": "Wake Village, Texas, United States"
+      "id": "15002-en_US-expVer-5",
+      "title": "Maintenance Technician",
+      "company": "Amrize",
+      "industry": "Manufacturing & production",
+      "location": "Maple Bluff, Wisconsin, United States"
     },
     {
-      "id": "31222100-expVer-1",
-      "title": "Speech Pathologist - Rehabilitation Hospital Physical Therapy Rehab - Full Time",
+      "id": "12657100",
+      "title": "MLT/MLS, Medical Laboratory Technician/Medical Laboratory Scientist - Longview - Full Time",
       "company": "Christus Health",
-      "industry": "Healthcare",
-      "location": "Leary, Texas, United States"
+      "industry": "Clinical Laboratory",
+      "location": "Longview, TX, US"
     },
     {
-      "id": "25114-expVer-759",
-      "title": "EAP and Academic Skills Tutor",
+      "id": "25109-expVer-226",
+      "title": "Construction Studies Lecturer",
       "company": "GBS UK",
       "industry": "Education",
-      "location": "Walthamstow, England, United Kingdom"
+      "location": "Wombwell, England, United Kingdom"
     },
     {
-      "id": "25114-expVer-1577",
-      "title": "Academic Writing Tutor",
-      "company": "GBS UK",
+      "id": "25126-expVer-1097",
+      "title": "Governance and Compliance Manager",
+      "company": "Gedu Global",
       "industry": "Education",
-      "location": "Hornsey, England, United Kingdom"
+      "location": "Darenth, England, United Kingdom"
     },
     {
-      "id": "124031-expVer-14",
-      "title": "Project Engineer II - Aerospace/Aircraft Engine Controls",
+      "id": "25262-expVer-6",
+      "title": "Business Development Manager- Patiala, Punjab (Remote)",
+      "company": "Gedu Services",
+      "industry": "Education",
+      "location": "Loni, Uttar Pradesh, India"
+    },
+    {
+      "id": "121862-expVer-2",
+      "title": "QCS Field Service Engineer II - Demopolis, AL",
       "company": "Kornferry Honeywell",
       "industry": "Consulting",
-      "location": "Ahwatukee Foothills, Arizona, United States"
+      "location": "Creola, Alabama, United States"
     },
     {
-      "id": "124031-expVer-19",
-      "title": "Project Engineer II - Aerospace/Aircraft Engine Controls",
-      "company": "Kornferry Honeywell",
-      "industry": "Consulting",
-      "location": "Mesa, Arizona, United States"
-    },
-    {
-      "id": "6-expVer-18580",
-      "title": "Online Research Participants (Pay up to $3,000/study)",
+      "id": "12-expVer-10005",
+      "title": "Remote Out of Office Position / Data Entry",
       "company": "Maxion Research",
       "industry": "Others",
-      "location": "Strongsville, Ohio, United States"
+      "location": "Minnehaha, Washington, United States"
     },
     {
-      "id": "6-expVer-22084",
-      "title": "Online Research Participants (Pay up to $3,000/study)",
-      "company": "Maxion Research",
-      "industry": "Others",
-      "location": "Portland, Tennessee, United States"
+      "id": "c6aba4b7-83e1-4c90-bd49-ca7e1a65cddb-expVer-34",
+      "title": "St Paul MN - W2 Courier",
+      "company": "Medzoomer",
+      "industry": "Supply chain",
+      "location": "Vadnais Heights, Minnesota, United States"
     },
     {
-      "id": "34075-expVer-149",
-      "title": "Registered Nurse",
+      "id": "34577-expVer-33",
+      "title": "Registered Nurse - RN",
       "company": "MetroHealth",
       "industry": "Healthcare",
-      "location": "Avon Center, Ohio, United States"
+      "location": "North Ridgeville, Ohio, United States"
     },
     {
-      "id": "150-expVer-2-expVer-34704",
-      "title": "Junior Software Support Specialist",
+      "id": "150-expVer-2-expVer-45044",
+      "title": "Data Operations Trainee (Remote)",
       "company": "Outlier AI",
       "industry": "AI",
-      "location": "Chicago, Illinois, United States"
+      "location": "Cleveland, Ohio, United States"
     },
     {
-      "id": "150-expVer-2-expVer-35054",
-      "title": "Computer Vision Labeling Assistant (Remote)",
-      "company": "Outlier AI",
-      "industry": "AI",
-      "location": "Chicago, Illinois, United States"
-    },
-    {
-      "id": "r-1087330-expVer-19",
-      "title": "Customer Sales and Service Representative",
-      "company": "Verizon",
+      "id": "2025-66236-expVer-12",
+      "title": "Retail Sales Associate - Charter",
+      "company": "SPECTRUM",
       "industry": "IT services",
-      "location": "Freetown, Massachusetts, United States"
+      "location": "Amanda, Ohio, United States"
     },
     {
-      "id": "r-1083477-expVer-199",
+      "id": "1276285354_0-expVer-71",
+      "title": "Tunnel Laborer - Manchester, NH",
+      "company": "Skillit",
+      "industry": "Infrastructure",
+      "location": "Quinebaug, Connecticut, United States"
+    },
+    {
+      "id": "250053-expVer-11",
+      "title": "Lecturer in Business - Greenford",
+      "company": "Unknown",
+      "industry": "Transport",
+      "location": "Acton, England, United Kingdom"
+    },
+    {
+      "id": "r-1087330-expVer-9",
       "title": "Customer Sales and Service Representative - Verizon",
       "company": "Verizon",
       "industry": "IT services",
-      "location": "Brentwood, Pennsylvania, United States"
+      "location": "Ocean Grove, Massachusetts, United States"
     },
     {
-      "id": "81504-expVer-22-expVer-96",
-      "title": "Registered Nurse (RN), Float Critical Care / ICU",
-      "company": "Yale New Haven Health",
-      "industry": "Healthcare",
-      "location": "Woodmont, Connecticut, United States"
-    },
-    {
-      "id": "81504-expVer-22-expVer-167",
+      "id": "81504-expVer-17-expVer-188",
       "title": "RN Float Pool – Critical Care",
       "company": "Yale New Haven Health",
       "industry": "Healthcare",
-      "location": "Milford, Connecticut, United States"
+      "location": "Orange, Connecticut, United States"
     },
     {
-      "id": "150-expVer-2-expVer-35138",
-      "title": "Strategy Analyst",
+      "id": "150-expVer-2-expVer-51278",
+      "title": "Content Quality Specialist (Remote)",
       "company": "Outlier AI",
-      "industry": "AI",
-      "location": "Charlotte, North Carolina, United States"
+      "industry": "Media, Entertainment",
+      "location": "Tampa, Florida, United States"
     },
     {
-      "id": "81504-expVer-22-expVer-157",
-      "title": "Critical Care Float Nurse / Float RN (ICU)",
-      "company": "Yale New Haven Health",
+      "id": "15-expVer-6107",
+      "title": "Health & Wellness Research Volunteer - Earn Up to $3000",
+      "company": "Maxion Research",
       "industry": "Healthcare",
-      "location": "Norwalk, Connecticut, United States"
+      "location": "Los Angeles, California, USA"
     },
     {
-      "id": "124031-expVer-18",
-      "title": "Project Engineer II - Aerospace/Aircraft Engine Controls",
-      "company": "Kornferry Honeywell",
-      "industry": "Consulting",
-      "location": "Scottsdale, Arizona, United States"
-    },
-    {
-      "id": "25114-expVer-577",
+      "id": "25114-expVer-524",
       "title": "EAP In-sessional Lecturer",
       "company": "GBS UK",
-      "industry": "Education",
-      "location": "Hornsey, England, United Kingdom"
+      "industry": "Others",
+      "location": "Blackwall, England, United Kingdom"
     },
     {
-      "id": "6-expVer-22481",
-      "title": "Online Research Participants (Pay up to $3,000/study)",
-      "company": "Maxion Research",
+      "id": "2025-66236-expVer-44",
+      "title": "Retail Sales Associate",
+      "company": "SPECTRUM",
+      "industry": "IT services",
+      "location": "Stoutsville, Ohio, United States"
+    },
+    {
+      "id": "81504-expVer-18-expVer-122",
+      "title": "RN Float Pool – Critical Care",
+      "company": "Yale New Haven Health",
       "industry": "Others",
-      "location": "Shady Hills, Florida, United States"
+      "location": "North Branford, Connecticut, United States"
     }
   ]
 }

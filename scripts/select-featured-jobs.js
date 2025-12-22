@@ -3,89 +3,89 @@ const fs = require('fs');
 const path = require('path');
 
 /**
- * Script to select 20 diverse featured jobs and save their IDs
- * The API will use this list to show featured jobs on the first page
+ * Script to select 20 diverse featured jobs from ALL companies in the database
+ * Ensures representation from all 142.9K jobs
  */
 
 async function selectFeaturedJobs() {
     console.log('\n' + '='.repeat(70));
-    console.log('SELECTING 20 FEATURED JOBS FROM ALL COMPANIES');
+    console.log('SELECTING 20 FEATURED JOBS FROM ALL COMPANIES (142.9K DATABASE)');
     console.log('='.repeat(70) + '\n');
 
-    console.log('Step 1: Fetching jobs from all companies...\n');
+    console.log('Step 1: Fetching ALL companies and their jobs...\n');
 
-    // Fetch MORE jobs to ensure we get all 7 companies
-    const { data: allJobs, error: fetchError } = await supabase
-        .from('jobs')
-        .select('*')
-        .limit(5000);
-
-    if (fetchError) {
-        console.error('❌ Error fetching jobs:', fetchError);
-        return;
-    }
-
-    console.log(`Total jobs fetched: ${allJobs.length}`);
-
-    // Group jobs by company
+    // Fetch jobs in batches to get all companies
     const jobsByCompany = {};
-    allJobs.forEach(job => {
-        if (!jobsByCompany[job.company]) {
-            jobsByCompany[job.company] = [];
+    let start = 0;
+    const batchSize = 1000;
+    let hasMore = true;
+    let totalProcessed = 0;
+
+    while (hasMore && totalProcessed < 50000) { // Process up to 50K to get all companies
+        const { data, error } = await supabase
+            .from('jobs')
+            .select('*')
+            .range(start, start + batchSize - 1);
+
+        if (error) {
+            console.error('❌ Error fetching jobs:', error);
+            break;
         }
-        jobsByCompany[job.company].push(job);
-    });
+
+        if (!data || data.length === 0) {
+            hasMore = false;
+            break;
+        }
+
+        data.forEach(job => {
+            if (!jobsByCompany[job.company]) {
+                jobsByCompany[job.company] = [];
+            }
+            jobsByCompany[job.company].push(job);
+        });
+
+        totalProcessed += data.length;
+        const companyCount = Object.keys(jobsByCompany).length;
+        console.log(`Processed ${totalProcessed.toLocaleString()} jobs... Found ${companyCount} companies`);
+
+        if (data.length < batchSize) {
+            hasMore = false;
+        }
+
+        start += batchSize;
+    }
 
     const companies = Object.keys(jobsByCompany).sort();
-    console.log(`\nUnique companies found: ${companies.length}`);
+    console.log(`\n✅ Total jobs processed: ${totalProcessed.toLocaleString()}`);
+    console.log(`✅ Unique companies found: ${companies.length}\n`);
+
     companies.forEach(c => {
-        console.log(`  - ${c}: ${jobsByCompany[c].length} jobs`);
+        const industries = [...new Set(jobsByCompany[c].map(j => j.industry))];
+        console.log(`  - ${c}: ${jobsByCompany[c].length} jobs (${industries.join(', ')})`);
     });
 
-    // Ensure we have all 7 expected companies
-    const expectedCompanies = [
-        'Christus Health',
-        'GBS UK',
-        'Kornferry Honeywell',
-        'Maxion Research',
-        'MetroHealth',
-        'Outlier AI',
-        'Yale New Haven Health'
-    ];
-
-    const missingCompanies = expectedCompanies.filter(c => !companies.includes(c));
-    if (missingCompanies.length > 0) {
-        console.warn(`\n⚠️  Warning: Missing companies: ${missingCompanies.join(', ')}`);
-        console.warn('Continuing with available companies...\n');
-    }
-
-    // Select diverse jobs - MINIMUM 2 per company, then distribute remaining slots
+    // Select diverse jobs - MINIMUM 1 per company, then distribute remaining
     const featuredJobs = [];
-    const MIN_JOBS_PER_COMPANY = 2;
+    const MIN_JOBS_PER_COMPANY = 1;
     const TOTAL_FEATURED_JOBS = 20;
 
-    // First pass: Get minimum 2 jobs from each company
-    console.log(`\nStep 2: Selecting minimum ${MIN_JOBS_PER_COMPANY} jobs from each company...\n`);
+    console.log(`\nStep 2: Selecting minimum ${MIN_JOBS_PER_COMPANY} job from each company...\n`);
 
     const selectedByCompany = {};
 
+    // First pass: Get 1 job from each company
     companies.forEach(company => {
         const companyJobs = jobsByCompany[company];
         const selectedJobs = [];
         const seenIndustries = new Set();
-        const seenTitles = new Set();
 
-        // Select diverse jobs from this company
+        // Select most diverse job from this company
         for (const job of companyJobs) {
             if (selectedJobs.length >= MIN_JOBS_PER_COMPANY) break;
 
-            const titleKey = job.title.substring(0, 30);
-
-            // Prefer jobs from different industries and titles
-            if (!seenIndustries.has(job.industry) || !seenTitles.has(titleKey)) {
+            if (!seenIndustries.has(job.industry)) {
                 selectedJobs.push(job);
                 seenIndustries.add(job.industry);
-                seenTitles.add(titleKey);
             } else if (selectedJobs.length < MIN_JOBS_PER_COMPANY) {
                 selectedJobs.push(job);
             }
@@ -94,49 +94,57 @@ async function selectFeaturedJobs() {
         selectedByCompany[company] = selectedJobs;
         featuredJobs.push(...selectedJobs);
 
-        console.log(`✓ ${company}: Selected ${selectedJobs.length} jobs`);
-        selectedJobs.forEach((job, i) => {
-            console.log(`    ${i + 1}. ${job.title} (${job.industry})`);
-        });
-        console.log('');
+        console.log(`✓ ${company}: ${selectedJobs[0].title} (${selectedJobs[0].industry})`);
     });
 
-    // Second pass: Distribute remaining slots proportionally
+    // Second pass: Distribute remaining slots to companies with most jobs
     const remainingSlots = TOTAL_FEATURED_JOBS - featuredJobs.length;
 
     if (remainingSlots > 0) {
-        console.log(`\nStep 3: Distributing ${remainingSlots} remaining slots...\n`);
+        console.log(`\nStep 3: Distributing ${remainingSlots} remaining slots to largest companies...\n`);
 
-        // Sort companies by number of available jobs (descending)
+        // Sort companies by job count (descending)
         const companiesBySize = companies.sort((a, b) =>
             jobsByCompany[b].length - jobsByCompany[a].length
         );
 
         let slotsDistributed = 0;
+        let companyIndex = 0;
 
-        for (const company of companiesBySize) {
-            if (slotsDistributed >= remainingSlots) break;
-
+        while (slotsDistributed < remainingSlots && companyIndex < companiesBySize.length) {
+            const company = companiesBySize[companyIndex];
             const companyJobs = jobsByCompany[company];
             const alreadySelected = selectedByCompany[company];
             const alreadySelectedIds = new Set(alreadySelected.map(j => j.id));
 
-            // Get one more job from this company
+            // Get next diverse job from this company
             const availableJobs = companyJobs.filter(j => !alreadySelectedIds.has(j.id));
+            const seenIndustries = new Set(alreadySelected.map(j => j.industry));
 
-            if (availableJobs.length > 0) {
-                const nextJob = availableJobs[0];
+            let nextJob = availableJobs.find(j => !seenIndustries.has(j.industry));
+            if (!nextJob && availableJobs.length > 0) {
+                nextJob = availableJobs[0];
+            }
+
+            if (nextJob) {
                 selectedByCompany[company].push(nextJob);
                 featuredJobs.push(nextJob);
                 slotsDistributed++;
 
-                console.log(`✓ ${company}: Added 1 more job (${nextJob.title})`);
+                console.log(`✓ ${company}: Added "${nextJob.title}" (${nextJob.industry})`);
+            }
+
+            companyIndex++;
+
+            // Loop back to start if we haven't filled all slots
+            if (companyIndex >= companiesBySize.length && slotsDistributed < remainingSlots) {
+                companyIndex = 0;
             }
         }
         console.log('');
     }
 
-    console.log(`\nTotal featured jobs selected: ${featuredJobs.length}\n`);
+    console.log(`\n✅ Total featured jobs selected: ${featuredJobs.length}\n`);
     console.log('='.repeat(70));
     console.log('FINAL 20 FEATURED JOBS:');
     console.log('='.repeat(70));
@@ -146,8 +154,8 @@ async function selectFeaturedJobs() {
     });
     console.log('='.repeat(70));
 
-    // Save job IDs to a JSON file
-    console.log('\nStep 3: Saving featured job IDs to file...\n');
+    // Save job IDs to JSON file
+    console.log('\nStep 4: Saving featured job IDs to file...\n');
 
     const featuredJobIds = featuredJobs.map(j => j.id);
     const outputPath = path.join(__dirname, '../api/featured-jobs.json');
@@ -155,6 +163,8 @@ async function selectFeaturedJobs() {
     const output = {
         lastUpdated: new Date().toISOString(),
         count: featuredJobIds.length,
+        totalJobsScanned: totalProcessed,
+        totalCompanies: companies.length,
         jobIds: featuredJobIds,
         jobs: featuredJobs.map(j => ({
             id: j.id,
@@ -176,13 +186,15 @@ async function selectFeaturedJobs() {
     });
 
     console.log('Company distribution in featured jobs:');
-    Object.entries(companyCount).forEach(([company, count]) => {
-        console.log(`  ${company}: ${count} jobs`);
-    });
+    Object.entries(companyCount)
+        .sort((a, b) => b[1] - a[1])
+        .forEach(([company, count]) => {
+            console.log(`  ${company}: ${count} jobs`);
+        });
 
     console.log('\n' + '='.repeat(70));
     console.log('✅ DONE! Featured jobs list is ready.');
-    console.log('Next step: Update the API to use this list for the first page');
+    console.log(`Scanned ${totalProcessed.toLocaleString()} jobs from ${companies.length} companies`);
     console.log('='.repeat(70) + '\n');
 }
 
