@@ -5,9 +5,9 @@ try { require('dotenv').config(); } catch (e) { }
 
 // Support for a separate Blog Database if needed, otherwise fallback to main
 const supabaseUrl = process.env.BLOG_SUPABASE_URL || process.env.SUPABASE_URL || 'https://tfbjiyknoagcxjzeoqzw.supabase.co';
-const supabaseKey = process.env.BLOG_SUPABASE_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_ANON_KEY;
+const supabaseKey = process.env.BLOG_SUPABASE_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRmYmppeWtub2FnY3hqemVvcXp3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjUyNTM5MzQsImV4cCI6MjA4MDgyOTkzNH0.Mm200p-HjpEgZWLMxI684xmhbCIWcxtcNlVCdkQ3KGk';
 
-const supabase = createClient(supabaseUrl, supabaseKey || 'placeholder-key');
+const supabase = createClient(supabaseUrl, supabaseKey);
 
 module.exports = async (req, res) => {
     // Enable CORS
