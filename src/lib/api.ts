@@ -202,6 +202,16 @@ class ApiClient {
     );
   }
 
+  async getSuggestions(query: string) {
+    // Points to /api/suggestions
+    return this.request<{ suggestions: string[] }>(`/suggestions?q=${encodeURIComponent(query)}`);
+  }
+
+  async getLocationSuggestions(query: string) {
+    // Points to /api/location-suggestions
+    return this.request<{ suggestions: string[] }>(`/location-suggestions?q=${encodeURIComponent(query)}`);
+  }
+
   async getJobById(id: string) {
     return this.request<Job>(`/jobs/${id}`);
   }

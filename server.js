@@ -1,6 +1,21 @@
+const fs = require('fs');
+const path = require('path');
+
+// Try to load .env explicitly
+const envPath = path.resolve(__dirname, '.env');
+if (fs.existsSync(envPath)) {
+    try {
+        require('dotenv').config({ path: envPath });
+        console.log('✅ Loaded .env file');
+    } catch (e) {
+        console.warn('⚠️ Found .env but failed to load dotenv:', e.message);
+    }
+} else {
+    console.warn('⚠️ No .env file found. Ensure SUPABASE_URL and keys are set.');
+}
+
 const express = require('express');
 const cors = require('cors');
-const path = require('path');
 
 const app = express();
 const PORT = 5000;
@@ -12,6 +27,8 @@ app.use(express.json());
 // Import API routes
 const jobsHandler = require('./api/jobs');
 const countHandler = require('./api/jobs/count');
+const suggestionsHandler = require('./api/suggestions');
+const locationSuggestionsHandler = require('./api/location-suggestions');
 
 // API Routes
 app.get('/api/jobs', async (req, res) => {
@@ -20,6 +37,14 @@ app.get('/api/jobs', async (req, res) => {
 
 app.get('/api/jobs/count', async (req, res) => {
     await countHandler(req, res);
+});
+
+app.get('/api/suggestions', async (req, res) => {
+    await suggestionsHandler(req, res);
+});
+
+app.get('/api/location-suggestions', async (req, res) => {
+    await locationSuggestionsHandler(req, res);
 });
 
 // Health check
@@ -34,6 +59,8 @@ app.listen(PORT, () => {
     console.log(`\nAvailable endpoints:`);
     console.log(`  - GET /api/jobs`);
     console.log(`  - GET /api/jobs/count`);
+    console.log(`  - GET /api/suggestions`);
+    console.log(`  - GET /api/location-suggestions`);
     console.log(`  - GET /api/health`);
     console.log(`\n${'='.repeat(70)}\n`);
 });
