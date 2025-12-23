@@ -27,6 +27,15 @@ module.exports = async (req, res) => {
         return res.status(200).json({ success: true, data: { suggestions: [] } });
     }
 
+    // Fallback data in case DB is empty or fails
+    const FALLBACK_BLOG_TITLES = [
+        "How to Hire Efficiently in 2025: A Data-Backed Guide",
+        "The Ultimate Guide to Building a Modern Talent Acquisition Strategy",
+        "How to Calculate and Improve Your Quality of Hire: The 2025 Strategic Guide",
+        "9 Recruitment Best Practices That Actually Work in 2025",
+        "The Future of Work: Key Drivers Shaping the 2030 Labor Market"
+    ];
+
     try {
         const { data, error } = await supabase
             .from('blog_posts')
@@ -34,12 +43,22 @@ module.exports = async (req, res) => {
             .ilike('title', `%${q}%`)
             .limit(10);
 
-        if (error) throw error;
+        if (error) {
+            console.warn('Supabase Error (falling back to static data):', error.message);
+            throw error;
+        }
 
         const uniqueTitles = [...new Set(data.map(p => p.title))].slice(0, 5);
         res.status(200).json({ success: true, data: { suggestions: uniqueTitles } });
     } catch (error) {
-        console.error('Blog Suggestion Error:', error);
-        res.status(500).json({ success: false, error: { message: error.message } });
+        console.error('Blog Suggestion Error, using fallback:', error.message);
+
+        // Fallback filtering logic
+        const lowerQ = q.toLowerCase();
+        const fallbackSuggestions = FALLBACK_BLOG_TITLES
+            .filter(title => title.toLowerCase().includes(lowerQ))
+            .slice(0, 5);
+
+        res.status(200).json({ success: true, data: { suggestions: fallbackSuggestions } });
     }
 };
