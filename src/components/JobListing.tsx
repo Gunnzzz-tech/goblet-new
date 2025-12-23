@@ -897,4 +897,3 @@ export default function JobListing() {
     </div >
   );
 }
-
