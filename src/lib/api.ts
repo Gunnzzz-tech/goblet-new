@@ -203,18 +203,18 @@ class ApiClient {
   }
 
   async getSuggestions(query: string) {
-    // Points to /api/suggestions
-    return this.request<{ suggestions: string[] }>(`/suggestions?q=${encodeURIComponent(query)}`);
+    // Points to /api/job-autocomplete
+    return this.request<{ suggestions: string[] }>(`/job-autocomplete?q=${encodeURIComponent(query)}`);
   }
 
   async getLocationSuggestions(query: string) {
-    // Points to /api/location-suggestions
-    return this.request<{ suggestions: string[] }>(`/location-suggestions?q=${encodeURIComponent(query)}`);
+    // Points to /api/location-autocomplete
+    return this.request<{ suggestions: string[] }>(`/location-autocomplete?q=${encodeURIComponent(query)}`);
   }
 
   async getBlogSuggestions(query: string) {
-    // Points to /api/blog-suggestions
-    return this.request<{ suggestions: string[] }>(`/blog-suggestions?q=${encodeURIComponent(query)}`);
+    // Points to /api/blog-autocomplete
+    return this.request<{ suggestions: string[] }>(`/blog-autocomplete?q=${encodeURIComponent(query)}`);
   }
 
   async getJobById(id: string) {
