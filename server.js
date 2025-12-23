@@ -29,6 +29,8 @@ const jobsHandler = require('./api/jobs');
 const countHandler = require('./api/jobs/count');
 const suggestionsHandler = require('./api/suggestions');
 const locationSuggestionsHandler = require('./api/location-suggestions');
+const blogSuggestionsHandler = require('./api/blog-suggestions');
+const blogsHandler = require('./api/blogs');
 
 // API Routes
 app.get('/api/jobs', async (req, res) => {
@@ -47,6 +49,14 @@ app.get('/api/location-suggestions', async (req, res) => {
     await locationSuggestionsHandler(req, res);
 });
 
+app.get('/api/blog-suggestions', async (req, res) => {
+    await blogSuggestionsHandler(req, res);
+});
+
+app.get('/api/blogs', async (req, res) => {
+    await blogsHandler(req, res);
+});
+
 // Health check
 app.get('/api/health', (req, res) => {
     res.json({ status: 'ok', message: 'Local API server is running' });
@@ -61,6 +71,11 @@ app.listen(PORT, () => {
     console.log(`  - GET /api/jobs/count`);
     console.log(`  - GET /api/suggestions`);
     console.log(`  - GET /api/location-suggestions`);
+    console.log(`  - GET /api/blog-suggestions`);
+    console.log(`  - GET /api/blogs`);
     console.log(`  - GET /api/health`);
     console.log(`\n${'='.repeat(70)}\n`);
 });
+
+Ctrl+L
+Explain
