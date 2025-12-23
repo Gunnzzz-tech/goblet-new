@@ -38,7 +38,7 @@ module.exports = async (req, res) => {
 
         if (req.query.keyword) {
             const keyword = req.query.keyword;
-            query = query.or(`title.ilike.%${keyword}%,description.ilike.%${keyword}%,company.ilike.%${keyword}%`);
+            query = query.ilike('title', `%${keyword}%`);
         }
 
         if (req.query.location) {
