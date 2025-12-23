@@ -1,12 +1,16 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { blogPosts } from '../data/blogs';
-import { Bookmark, MoreHorizontal } from 'lucide-react';
+import { Bookmark, MoreHorizontal, Search } from 'lucide-react';
 import SEO from '../components/SEO';
+import { api } from '../lib/api';
 
 export default function BlogListing() {
     const [activeTab, setActiveTab] = useState<'foryou' | 'featured'>('foryou');
     const [selectedTopic, setSelectedTopic] = useState<string | null>(null);
+    const [searchKeyword, setSearchKeyword] = useState('');
+    const [suggestions, setSuggestions] = useState<string[]>([]);
+    const [showSuggestions, setShowSuggestions] = useState(false);
     const navigate = useNavigate();
 
     // Get all unique tags and sort by frequency
@@ -22,8 +26,33 @@ export default function BlogListing() {
             .map(([tag]) => tag);
     }, []);
 
+    // Fetch suggestions when searchKeyword changes
+    useEffect(() => {
+        const timer = setTimeout(() => {
+            if (searchKeyword.trim().length >= 2) {
+                api.getBlogSuggestions(searchKeyword).then(response => {
+                    if (response.success && response.data) {
+                        setSuggestions(response.data.suggestions);
+                    }
+                });
+            } else {
+                setSuggestions([]);
+            }
+        }, 200); // 200ms debounce
+        return () => clearTimeout(timer);
+    }, [searchKeyword]);
+
     const displayPosts = useMemo(() => {
         let posts = [...blogPosts];
+
+        // 0. Filter by Search Query
+        if (searchKeyword) {
+            const lowerQuery = searchKeyword.toLowerCase();
+            posts = posts.filter(post =>
+                post.title.toLowerCase().includes(lowerQuery) ||
+                post.tags.some(tag => tag.toLowerCase().includes(lowerQuery))
+            );
+        }
 
         // 1. Filter by topic/tag if selected
         if (selectedTopic) {
@@ -61,6 +90,36 @@ export default function BlogListing() {
 
                     {/* Main Content Feed */}
                     <div className="lg:w-2/3">
+                        {/* Search Bar */}
+                        <div className="mb-8 relative">
+                            <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" />
+                            <input
+                                type="text"
+                                value={searchKeyword}
+                                onChange={(e) => setSearchKeyword(e.target.value)}
+                                onFocus={() => setShowSuggestions(true)}
+                                onBlur={() => setTimeout(() => setShowSuggestions(false), 200)}
+                                placeholder="Search articles, topics..."
+                                className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-shadow"
+                            />
+                            {showSuggestions && suggestions.length > 0 && (
+                                <div className="absolute z-50 w-full bg-white mt-1 border border-gray-200 rounded-lg shadow-lg max-h-60 overflow-y-auto">
+                                    {suggestions.map((suggestion, index) => (
+                                        <div
+                                            key={index}
+                                            className="px-4 py-2 hover:bg-gray-50 cursor-pointer text-sm text-gray-700"
+                                            onMouseDown={() => {
+                                                setSearchKeyword(suggestion);
+                                                setShowSuggestions(false);
+                                            }}
+                                        >
+                                            {suggestion}
+                                        </div>
+                                    ))}
+                                </div>
+                            )}
+                        </div>
+
                         {/* Tabs */}
                         <div className="flex items-center gap-8 border-b border-gray-200 mb-10 overflow-x-auto no-scrollbar">
                             <button
