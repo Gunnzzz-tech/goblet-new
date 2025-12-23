@@ -1,12 +1,9 @@
-const { createClient } = require('@supabase/supabase-js');
+const { supabase } = require('./_lib/supabase');
 
-// Load environment variables if not already loaded
-try { require('dotenv').config(); } catch (e) { }
-
-const supabaseUrl = process.env.SUPABASE_URL || 'https://tfbjiyknoagcxjzeoqzw.supabase.co';
-const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRmYmppeWtub2FnY3hqemVvcXp3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjUyNTM5MzQsImV4cCI6MjA4MDgyOTkzNH0.Mm200p-HjpEgZWLMxI684xmhbCIWcxtcNlVCdkQ3KGk';
-const supabase = createClient(supabaseUrl, supabaseKey);
-
+/**
+ * GET /api/location-suggestions
+ * Serverless function for location autocomplete suggestions
+ */
 module.exports = async (req, res) => {
     // Enable CORS
     res.setHeader('Access-Control-Allow-Credentials', true);
@@ -25,22 +22,18 @@ module.exports = async (req, res) => {
         return res.status(200).json({ success: true, data: { suggestions: [] } });
     }
 
-    if (!supabaseKey || supabaseKey === 'placeholder-key') {
-        console.warn('Supabase key missing. Location suggestions disabled.');
-        return res.status(200).json({ success: true, data: { suggestions: [] } });
-    }
-
     try {
+        // Use ILIKE with wildcards to search for locations
         const { data, error } = await supabase
             .from('jobs')
             .select('location')
             .ilike('location', `%${q}%`)
-            .limit(20);
+            .limit(50); // Fetch more to allow for deduplication
 
         if (error) throw error;
 
-        // Deduplicate locations and take top 5
-        const uniqueLocations = [...new Set(data.map(j => j.location))].slice(0, 5);
+        // Deduplicate locations and take top 10
+        const uniqueLocations = [...new Set(data.map(j => j.location).filter(Boolean))].slice(0, 10);
 
         res.status(200).json({ success: true, data: { suggestions: uniqueLocations } });
     } catch (error) {

@@ -1,12 +1,9 @@
-const { createClient } = require('@supabase/supabase-js');
+const { supabase } = require('./_lib/supabase');
 
-// Load environment variables if not already loaded
-try { require('dotenv').config(); } catch (e) { }
-
-const supabaseUrl = process.env.SUPABASE_URL || 'https://tfbjiyknoagcxjzeoqzw.supabase.co';
-const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRmYmppeWtub2FnY3hqemVvcXp3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjUyNTM5MzQsImV4cCI6MjA4MDgyOTkzNH0.Mm200p-HjpEgZWLMxI684xmhbCIWcxtcNlVCdkQ3KGk';
-const supabase = createClient(supabaseUrl, supabaseKey);
-
+/**
+ * GET /api/suggestions
+ * Serverless function for job title autocomplete suggestions
+ */
 module.exports = async (req, res) => {
     // Enable CORS
     res.setHeader('Access-Control-Allow-Credentials', true);
@@ -22,11 +19,6 @@ module.exports = async (req, res) => {
     const { q } = req.query;
 
     if (!q || q.trim().length < 2) {
-        return res.status(200).json({ success: true, data: { suggestions: [] } });
-    }
-
-    if (!supabaseKey || supabaseKey === 'placeholder-key') {
-        console.warn('Supabase key missing. Search suggestions disabled.');
         return res.status(200).json({ success: true, data: { suggestions: [] } });
     }
 

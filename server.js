@@ -41,8 +41,16 @@ app.get('/api/jobs/count', async (req, res) => {
     await countHandler(req, res);
 });
 
+app.get('/api/suggestions', async (req, res) => {
+    await suggestionsHandler(req, res);
+});
+
 app.get('/api/job-autocomplete', async (req, res) => {
     await suggestionsHandler(req, res);
+});
+
+app.get('/api/location-suggestions', async (req, res) => {
+    await locationSuggestionsHandler(req, res);
 });
 
 app.get('/api/location-autocomplete', async (req, res) => {
@@ -69,7 +77,9 @@ app.listen(PORT, () => {
     console.log(`\nAvailable endpoints:`);
     console.log(`  - GET /api/jobs`);
     console.log(`  - GET /api/jobs/count`);
+    console.log(`  - GET /api/suggestions`);
     console.log(`  - GET /api/job-autocomplete`);
+    console.log(`  - GET /api/location-suggestions`);
     console.log(`  - GET /api/location-autocomplete`);
     console.log(`  - GET /api/blog-autocomplete`);
     console.log(`  - GET /api/blogs`);

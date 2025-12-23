@@ -1,199 +1,164 @@
-# Deployment Guide for Taskify
+# Joblet.ai - Deployment Guide
 
-Your production build is ready! Choose one of the deployment options below:
+## 🚀 Deploying to Vercel
 
-## Option 1: Deploy to Vercel (Recommended) ⭐
+### Prerequisites
+- GitHub account
+- Vercel account (sign up at [vercel.com](https://vercel.com))
+- Supabase account with your database set up
 
-### Step 1: Install Vercel CLI
-```bash
-npm install -g vercel
-```
-
-### Step 2: Login to Vercel
-```bash
-vercel login
-```
-
-### Step 3: Deploy
-```bash
-vercel
-```
-
-Follow the prompts:
-- Set up and deploy? **Y**
-- Which scope? Select your account
-- Link to existing project? **N**
-- What's your project's name? **taskify** (or your preferred name)
-- In which directory is your code located? **./**
-- Want to override the settings? **N**
-
-### Step 4: Production Deployment
-```bash
-vercel --prod
-```
-
-Your site will be live at: `https://taskify-xxx.vercel.app`
-
----
-
-## Option 2: Deploy to Netlify
-
-### Option A: Using Netlify CLI
-
-1. **Install Netlify CLI**
-```bash
-npm install -g netlify-cli
-```
-
-2. **Login**
-```bash
-netlify login
-```
-
-3. **Deploy**
-```bash
-netlify deploy
-```
-
-4. **Production Deploy**
-```bash
-netlify deploy --prod
-```
-
-### Option B: Using Netlify Web Interface
-
-1. Go to [Netlify](https://www.netlify.com/)
-2. Click "Add new site" → "Import an existing project"
-3. Connect your Git repository (GitHub/GitLab/Bitbucket)
-4. Configure build settings:
-   - **Build command**: `npm run build`
-   - **Publish directory**: `dist`
-5. Click "Deploy site"
-
----
-
-## Option 3: Deploy to GitHub Pages
-
-1. **Install gh-pages**
-```bash
-npm install --save-dev gh-pages
-```
-
-2. **Add to package.json scripts**:
-```json
-"predeploy": "npm run build",
-"deploy": "gh-pages -d dist"
-```
-
-3. **Update vite.config.ts**:
-```typescript
-export default defineConfig({
-  base: '/AYURVAIDYA-2.0/',
-  // ... rest of config
-})
-```
-
-4. **Deploy**:
-```bash
-npm run deploy
-```
-
----
-
-## Environment Variables Setup
-
-### For Vercel:
-```bash
-vercel env add VITE_FIREBASE_API_KEY
-vercel env add VITE_FIREBASE_AUTH_DOMAIN
-# ... add all environment variables
-```
-
-Or use the Vercel dashboard: Project Settings → Environment Variables
-
-### For Netlify:
-Site Settings → Build & Deploy → Environment Variables
-
-Add these variables:
-- `VITE_FIREBASE_API_KEY`
-- `VITE_FIREBASE_AUTH_DOMAIN`
-- `VITE_FIREBASE_PROJECT_ID`
-- `VITE_FIREBASE_STORAGE_BUCKET`
-- `VITE_FIREBASE_MESSAGING_SENDER_ID`
-- `VITE_FIREBASE_APP_ID`
-- `VITE_FIREBASE_MEASUREMENT_ID`
-- `VITE_SUPABASE_URL`
-- `VITE_SUPABASE_ANON_KEY`
-
----
-
-## Custom Domain Setup
-
-### Vercel:
-1. Go to Project Settings → Domains
-2. Add your custom domain
-3. Update your domain's DNS records as instructed
-
-### Netlify:
-1. Go to Domain Settings
-2. Add custom domain
-3. Follow DNS configuration instructions
-
----
-
-## Post-Deployment Checklist
-
-- [ ] Verify all pages load correctly
-- [ ] Test authentication (login/register)
-- [ ] Test job listings and filtering
-- [ ] Test contact form submission
-- [ ] Test refer & earn feature
-- [ ] Check Firebase/Supabase connections
-- [ ] Test on mobile devices
-- [ ] Set up analytics (Google Analytics, etc.)
-- [ ] Configure SEO meta tags
-- [ ] Set up monitoring (Sentry, LogRocket, etc.)
-
----
-
-## Troubleshooting
-
-### Build Fails
-- Check Node version (use Node 18+)
-- Clear node_modules: `rm -rf node_modules && npm install`
-- Check for TypeScript errors: `npm run build`
-
-### 404 on Refresh
-- Make sure rewrites/redirects are configured (already done in vercel.json/netlify.toml)
-
-### Environment Variables Not Working
-- Prefix all variables with `VITE_`
-- Restart dev server after adding new variables
-- Rebuild after changing production environment variables
-
----
-
-## Quick Commands Reference
+### Step 1: Push to GitHub
 
 ```bash
-# Build for production
-npm run build
+# Add all changes
+git add .
 
-# Preview production build locally
-npm run start
+# Commit changes
+git commit -m "Production ready: Added suggestions API endpoints"
 
-# Deploy to Vercel
-vercel --prod
-
-# Deploy to Netlify
-netlify deploy --prod
+# Push to GitHub
+git push origin main
 ```
 
----
+### Step 2: Deploy to Vercel
 
-## Your Site is Built! ✨
+1. Go to [vercel.com](https://vercel.com) and sign in
+2. Click "Add New Project"
+3. Import your GitHub repository
+4. Configure your project:
+   - **Framework Preset**: Vite
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `dist`
+   - **Install Command**: `npm install`
 
-The `dist` folder contains your production-ready files.
-Choose a deployment method above and make your site live in minutes!
+### Step 3: Configure Environment Variables
 
-**Recommended**: Use Vercel for the best React/Vite experience with automatic deployments.
+In your Vercel project settings, add the following environment variables:
+
+#### Frontend Variables (VITE_*)
+```
+VITE_FIREBASE_API_KEY=your_firebase_api_key
+VITE_FIREBASE_AUTH_DOMAIN=your_firebase_auth_domain
+VITE_FIREBASE_PROJECT_ID=your_firebase_project_id
+VITE_FIREBASE_STORAGE_BUCKET=your_firebase_storage_bucket
+VITE_FIREBASE_MESSAGING_SENDER_ID=your_firebase_sender_id
+VITE_FIREBASE_APP_ID=your_firebase_app_id
+VITE_FIREBASE_MEASUREMENT_ID=your_firebase_measurement_id
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+#### Backend API Variables
+```
+SUPABASE_URL=your_supabase_url
+SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key
+SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+### Step 4: Deploy
+
+Click "Deploy" and Vercel will automatically build and deploy your application.
+
+## 📋 Available API Endpoints
+
+Once deployed, your API will be available at:
+
+- `GET /api/jobs` - Job listings with filtering and pagination
+- `GET /api/jobs/count` - Total job count
+- `GET /api/suggestions` - Job title autocomplete suggestions
+- `GET /api/job-autocomplete` - Alias for suggestions
+- `GET /api/location-suggestions` - Location autocomplete suggestions
+- `GET /api/location-autocomplete` - Alias for location suggestions
+- `GET /api/blog-suggestions` - Blog post autocomplete suggestions
+- `GET /api/blog-autocomplete` - Alias for blog suggestions
+- `GET /api/blogs` - Blog posts listing
+
+## 🔧 Local Development
+
+### Running the Full Stack Locally
+
+```bash
+# Install dependencies
+npm install
+
+# Run both frontend and backend
+npm run dev:local
+```
+
+This will start:
+- Frontend dev server on `http://localhost:5173`
+- Backend API server on `http://localhost:5000`
+
+### Running Frontend Only
+
+```bash
+npm run dev
+```
+
+### Running Backend API Only
+
+```bash
+npm run dev:api
+```
+
+## 🗄️ Database Setup
+
+Ensure your Supabase database has the following indexes for optimal performance:
+
+```sql
+-- Index for job title search (used by suggestions API)
+CREATE INDEX IF NOT EXISTS idx_jobs_title_trgm ON jobs USING gin (title gin_trgm_ops);
+
+-- Index for location search
+CREATE INDEX IF NOT EXISTS idx_jobs_location_trgm ON jobs USING gin (location gin_trgm_ops);
+
+-- Index for created_at (used for pagination)
+CREATE INDEX IF NOT EXISTS idx_jobs_created_at ON jobs (created_at DESC);
+
+-- Index for industry filtering
+CREATE INDEX IF NOT EXISTS idx_jobs_industry ON jobs (industry);
+```
+
+## 🔍 Troubleshooting
+
+### Suggestions Not Working
+
+If autocomplete suggestions aren't appearing:
+
+1. Check that the `SUPABASE_SERVICE_ROLE_KEY` is set in Vercel environment variables
+2. Verify the database indexes are created
+3. Check Vercel function logs for errors
+
+### API Routes Not Found
+
+If you get 404 errors on API routes:
+
+1. Ensure `vercel.json` is properly configured
+2. Check that all API files are in the `/api` directory
+3. Redeploy the application
+
+## 📝 Environment Variables Reference
+
+| Variable | Required | Description |
+|----------|----------|-------------|
+| `VITE_SUPABASE_URL` | Yes | Supabase project URL |
+| `VITE_SUPABASE_ANON_KEY` | Yes | Supabase anonymous key (public) |
+| `SUPABASE_URL` | Yes | Supabase project URL (for API) |
+| `SUPABASE_SERVICE_ROLE_KEY` | Yes | Supabase service role key (private) |
+| `VITE_FIREBASE_*` | Optional | Firebase configuration for analytics |
+
+## 🎯 Production Checklist
+
+- [ ] All environment variables configured in Vercel
+- [ ] Database indexes created in Supabase
+- [ ] `.env` file not committed to Git
+- [ ] Build succeeds locally with `npm run build`
+- [ ] All API endpoints tested
+- [ ] CORS headers properly configured
+- [ ] Error handling implemented
+
+## 📚 Additional Resources
+
+- [Vercel Documentation](https://vercel.com/docs)
+- [Vite Documentation](https://vitejs.dev/)
+- [Supabase Documentation](https://supabase.com/docs)
