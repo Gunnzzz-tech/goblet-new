@@ -212,6 +212,11 @@ class ApiClient {
     return this.request<{ suggestions: string[] }>(`/location-suggestions?q=${encodeURIComponent(query)}`);
   }
 
+  async getBlogSuggestions(query: string) {
+    // Points to /api/blog-suggestions
+    return this.request<{ suggestions: string[] }>(`/blog-suggestions?q=${encodeURIComponent(query)}`);
+  }
+
   async getJobById(id: string) {
     return this.request<Job>(`/jobs/${id}`);
   }
