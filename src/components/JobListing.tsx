@@ -36,6 +36,11 @@ export default function JobListing() {
   const [showExperienceDropdown, setShowExperienceDropdown] = useState(false);
   const experienceDropdownRef = useRef<HTMLDivElement>(null);
 
+  // Search Suggestions State
+  const [suggestions, setSuggestions] = useState<string[]>([]);
+  const [showSuggestions, setShowSuggestions] = useState(false);
+  const [locationSuggestions, setLocationSuggestions] = useState<string[]>([]);
+
   const experienceRanges = ['0-1 Years', '2-5 Years', '5-7 Years', '7-10 Years', '10+ Years'];
 
   const [selectedCategories, setSelectedCategories] = useState<string[]>(
@@ -114,6 +119,38 @@ export default function JobListing() {
     return () => clearTimeout(timer);
   }, [sortBy, keyword, workLocation, selectedCategories, workSchedule, employmentType, experience, jobType, salaryRange, dateFilter]);
 
+  // Fetch suggestions when keyword changes
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      if (keyword.trim().length >= 2) {
+        api.getSuggestions(keyword).then(response => {
+          if (response.success && response.data) {
+            setSuggestions(response.data.suggestions);
+          }
+        });
+      } else {
+        setSuggestions([]);
+      }
+    }, 200); // 200ms debounce for suggestions
+    return () => clearTimeout(timer);
+  }, [keyword]);
+
+  // Fetch location suggestions when workLocation changes
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      if (workLocation.trim().length >= 2) {
+        api.getLocationSuggestions(workLocation).then(response => {
+          if (response.success && response.data) {
+            setLocationSuggestions(response.data.suggestions);
+          }
+        });
+      } else {
+        setLocationSuggestions([]);
+      }
+    }, 200);
+    return () => clearTimeout(timer);
+  }, [workLocation]);
+
   // Initial Fetch for total count
   useEffect(() => {
     fetchTotalCount();
@@ -163,11 +200,11 @@ export default function JobListing() {
     return [...new Set(locations)].sort((a, b) => a.localeCompare(b));
   }, [jobs]);
 
-  const filteredLocations = useMemo(() => {
-    return workLocation
-      ? uniqueLocations.filter(loc => loc.toLowerCase().includes(workLocation.toLowerCase()))
-      : uniqueLocations;
-  }, [uniqueLocations, workLocation]);
+  // Use API suggestions if searching, otherwise fallback to unique locations from loaded jobs
+  const displayLocations = useMemo(() => {
+    if (workLocation.trim().length >= 2) return locationSuggestions;
+    return uniqueLocations;
+  }, [workLocation, locationSuggestions, uniqueLocations]);
 
   // Pagination / Display List
   // For infinite scroll/load more, we display the sorted, filtered list
@@ -241,9 +278,27 @@ export default function JobListing() {
                 type="text"
                 value={keyword}
                 onChange={(e) => setKeyword(e.target.value)}
+                onFocus={() => setShowSuggestions(true)}
+                onBlur={() => setTimeout(() => setShowSuggestions(false), 200)}
                 placeholder="Search jobs..."
                 className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
+              {showSuggestions && suggestions.length > 0 && (
+                <div className="absolute z-50 w-full bg-white mt-1 border border-gray-200 rounded-lg shadow-lg max-h-60 overflow-y-auto">
+                  {suggestions.map((suggestion, index) => (
+                    <div
+                      key={index}
+                      className="px-4 py-2 hover:bg-gray-50 cursor-pointer text-sm text-gray-700"
+                      onMouseDown={() => {
+                        setKeyword(suggestion);
+                        setShowSuggestions(false);
+                      }}
+                    >
+                      {suggestion}
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
             <div className="flex gap-2">
               <button
@@ -379,7 +434,7 @@ export default function JobListing() {
                               All Locations
                               {workLocation === '' && <Check className="w-4 h-4" />}
                             </div>
-                            {filteredLocations.map((loc) => (
+                            {displayLocations.map((loc) => (
                               <div
                                 key={loc}
                                 className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-50 rounded flex items-center justify-between ${workLocation === loc ? 'bg-blue-50 text-blue-600' : 'text-gray-700'}`}
@@ -585,7 +640,7 @@ export default function JobListing() {
                         All Locations
                         {workLocation === '' && <Check className="w-4 h-4" />}
                       </div>
-                      {filteredLocations.map((loc) => (
+                      {displayLocations.map((loc) => (
                         <div
                           key={loc}
                           className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-50 rounded flex items-center justify-between ${workLocation === loc ? 'bg-blue-50 text-blue-600' : 'text-gray-700'}`}
