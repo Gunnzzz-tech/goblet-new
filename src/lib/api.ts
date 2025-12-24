@@ -1,5 +1,4 @@
 import { jobSnapshotXml } from './jobSnapshot';
-import { BlogPost } from '../types/blog';
 
 // Use relative path for production, localhost for development
 const API_BASE_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:5000/api' : '/api');
@@ -217,10 +216,6 @@ class ApiClient {
   async getBlogSuggestions(query: string) {
     // Points to /api/blog-suggestions
     return this.request<{ suggestions: string[] }>(`/blog-suggestions?q=${encodeURIComponent(query)}`);
-  }
-
-  async getBlogs() {
-    return this.request<BlogPost[]>('/blogs');
   }
 
   async getJobById(id: string) {
