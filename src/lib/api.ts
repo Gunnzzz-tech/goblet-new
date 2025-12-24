@@ -214,8 +214,8 @@ class ApiClient {
   }
 
   async getBlogSuggestions(query: string) {
-    // Points to /api/blog-autocomplete
-    return this.request<{ suggestions: string[] }>(`/blog-autocomplete?q=${encodeURIComponent(query)}`);
+    // Points to /api/blog-suggestions
+    return this.request<{ suggestions: string[] }>(`/blog-suggestions?q=${encodeURIComponent(query)}`);
   }
 
   async getJobById(id: string) {
