@@ -119,6 +119,19 @@ class ApiClient {
         headers,
       });
 
+      const contentType = response.headers.get('content-type');
+      if (!contentType || !contentType.includes('application/json')) {
+        const text = await response.text();
+        console.error('API Error: Received non-JSON response', text.substring(0, 200));
+        return {
+          success: false,
+          error: {
+            code: 'INVALID_RESPONSE',
+            message: `API Error: Server returned ${response.status} ${response.statusText} (${contentType}). If running locally without 'vercel dev', ensure VITE_API_URL points to a live backend.`,
+          },
+        };
+      }
+
       const data = await response.json();
 
       if (!response.ok) {

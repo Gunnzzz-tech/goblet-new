@@ -64,7 +64,7 @@ export default function Navbar() {
                         Find Jobs
                       </Link>
                       <Link
-                        to="/contact"
+                        to="/post-job"
                         className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-primary"
                         onClick={() => setShowJobsDropdown(false)}
                       >
@@ -161,7 +161,7 @@ export default function Navbar() {
                 Find Jobs
               </Link>
               <Link
-                to="/contact"
+                to="/post-job"
                 className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
                 onClick={() => setIsMenuOpen(false)}
               >

@@ -33,7 +33,7 @@ const blogSuggestionsHandler = require('./api/blog-suggestions');
 const blogsHandler = require('./api/blogs');
 
 // API Routes
-app.get('/api/jobs', async (req, res) => {
+app.all('/api/jobs', async (req, res) => {
     await jobsHandler(req, res);
 });
 
@@ -86,6 +86,3 @@ app.listen(PORT, () => {
     console.log(`  - GET /api/health`);
     console.log(`\n${'='.repeat(70)}\n`);
 });
-
-Ctrl + L
-Explain

@@ -10,6 +10,7 @@ import ReferAndEarn from './pages/ReferAndEarn';
 import AuthCallback from './components/AuthCallback';
 import BlogListing from './pages/BlogListing';
 import BlogPost from './pages/BlogPost';
+import PostJob from './pages/PostJob'; // Import the new page
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { AuthProvider } from './lib/auth-context';
 import { useEffect } from 'react';
@@ -60,6 +61,7 @@ function App() {
                 <Route path="employer/dashboard" element={<EmployerDashboard />} />
                 <Route path="blog" element={<BlogListing />} />
                 <Route path="blog/:slug" element={<BlogPost />} />
+                <Route path="post-job" element={<PostJob />} />
               </Route>
               <Route path="/auth/callback" element={<AuthCallback />} />
             </Routes>
