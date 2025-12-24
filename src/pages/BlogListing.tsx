@@ -119,6 +119,7 @@ export default function BlogListing() {
                                 </div>
                             )}
                         </div>
+                        
 
                         {/* Tabs */}
                         <div className="flex items-center gap-8 border-b border-gray-200 mb-10 overflow-x-auto no-scrollbar">
