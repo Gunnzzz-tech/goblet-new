@@ -3,7 +3,7 @@ export interface BlogPost {
     slug: string;
     title: string;
     subtitle: string;
-    content: string; // HTML string for rich text
+    content?: string; // HTML string for rich text
     author: {
         name: string;
         avatar: string;
@@ -14,5 +14,5 @@ export interface BlogPost {
     tags: string[];
     image?: string;
     claps: number;
-    comments: number;
+    comments?: number;
 }

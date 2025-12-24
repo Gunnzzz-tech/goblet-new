@@ -1,11 +1,13 @@
 import { useState, useMemo, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { blogPosts } from '../data/blogs';
-import { Bookmark, MoreHorizontal, Search } from 'lucide-react';
+import { Bookmark, MoreHorizontal, Search, Loader2 } from 'lucide-react';
 import SEO from '../components/SEO';
 import { api } from '../lib/api';
+import { BlogPost } from '../types/blog';
 
 export default function BlogListing() {
+    const [posts, setPosts] = useState<BlogPost[]>([]);
+    const [loading, setLoading] = useState(true);
     const [activeTab, setActiveTab] = useState<'foryou' | 'featured'>('foryou');
     const [selectedTopic, setSelectedTopic] = useState<string | null>(null);
     const [searchKeyword, setSearchKeyword] = useState('');
@@ -13,10 +15,22 @@ export default function BlogListing() {
     const [showSuggestions, setShowSuggestions] = useState(false);
     const navigate = useNavigate();
 
+    useEffect(() => {
+        const fetchPosts = async () => {
+            setLoading(true);
+            const response = await api.getBlogs();
+            if (response.success && response.data) {
+                setPosts(response.data);
+            }
+            setLoading(false);
+        };
+        fetchPosts();
+    }, []);
+
     // Get all unique tags and sort by frequency
     const allTags = useMemo(() => {
         const tagCounts: Record<string, number> = {};
-        blogPosts.forEach(post => {
+        posts.forEach(post => {
             post.tags.forEach(tag => {
                 tagCounts[tag] = (tagCounts[tag] || 0) + 1;
             });
@@ -24,7 +38,7 @@ export default function BlogListing() {
         return Object.entries(tagCounts)
             .sort((a, b) => b[1] - a[1]) // Sort by count descending
             .map(([tag]) => tag);
-    }, []);
+    }, [posts]);
 
     // Fetch suggestions when searchKeyword changes
     useEffect(() => {
@@ -43,12 +57,12 @@ export default function BlogListing() {
     }, [searchKeyword]);
 
     const displayPosts = useMemo(() => {
-        let posts = [...blogPosts];
+        let filteredPosts = [...posts];
 
         // 0. Filter by Search Query
         if (searchKeyword) {
             const lowerQuery = searchKeyword.toLowerCase();
-            posts = posts.filter(post =>
+            filteredPosts = filteredPosts.filter(post =>
                 post.title.toLowerCase().includes(lowerQuery) ||
                 post.tags.some(tag => tag.toLowerCase().includes(lowerQuery))
             );
@@ -56,27 +70,24 @@ export default function BlogListing() {
 
         // 1. Filter by topic/tag if selected
         if (selectedTopic) {
-            posts = posts.filter(post => post.tags.includes(selectedTopic));
+            filteredPosts = filteredPosts.filter(post => post.tags.includes(selectedTopic));
         }
 
-        // 2. Tab logic (only applies if no topic is selected, or we can combine them. 
-        // Usually specific tag filter overrides "For You" vs "Featured" broad buckets, 
-        // or fits within them. Let's make Tag filter override tabs for clarity, or work within "For You")
-        // Implementation decision: If a tag is selected, ignore tabs. If no tag, use tabs.
+        // 2. Tab logic
         if (selectedTopic) {
-            return posts;
+            return filteredPosts;
         }
 
         return activeTab === 'foryou'
-            ? posts
-            : posts.sort((a, b) => b.claps - a.claps);
-    }, [activeTab, selectedTopic, searchKeyword]);
+            ? filteredPosts
+            : filteredPosts.sort((a, b) => b.claps - a.claps);
+    }, [posts, activeTab, selectedTopic, searchKeyword]);
 
     const suggestedPosts = useMemo(() => {
-        return [...blogPosts]
+        return [...posts]
             .sort(() => 0.5 - Math.random())
             .slice(0, 3);
-    }, []);
+    }, [posts]);
 
     return (
         <div className="min-h-screen bg-white font-sans">
@@ -151,76 +162,82 @@ export default function BlogListing() {
                         </div>
 
                         {/* Blog List */}
-                        <div className="space-y-12">
-                            {displayPosts.map((post) => (
-                                <article key={post.id} className="group cursor-pointer" onClick={() => navigate(`/blog/${post.slug}`)}>
-                                    <div className="flex flex-col md:flex-row gap-6 md:items-center justify-between">
-                                        <div className="flex-1 min-w-0 pr-4">
-                                            {/* Author Header */}
-                                            <div className="flex items-center gap-2 mb-3">
-                                                <img
-                                                    src={post.author.avatar}
-                                                    alt={post.author.name}
-                                                    className="w-6 h-6 rounded-full object-cover"
-                                                />
-                                                <span className="text-sm font-medium text-gray-900">{post.author.name}</span>
-                                                {post.author.bio && (
-                                                    <>
-                                                        <span className="text-gray-400 text-xs">•</span>
-                                                        <span className="text-gray-500 text-sm truncate hidden sm:block max-w-[200px]">{post.author.bio}</span>
-                                                    </>
-                                                )}
-                                                <span className="text-gray-400 text-sm">{post.publishedAt.includes('ago') ? '' : 'in'} {post.tags[0]}</span>
-                                            </div>
-
-                                            {/* Content Preview */}
-                                            <div className="mb-2">
-                                                <h2 className="text-xl md:text-2xl font-bold text-gray-900 group-hover:underline decoration-gray-900 decoration-2 underline-offset-4 mb-2 line-clamp-2 leading-tight">
-                                                    {post.title}
-                                                </h2>
-                                                <p className="text-gray-600 text-base line-clamp-2 md:line-clamp-3 leading-relaxed">
-                                                    {post.subtitle}
-                                                </p>
-                                            </div>
-
-                                            {/* Footer Metadata */}
-                                            <div className="flex items-center justify-between mt-6">
-                                                <div className="flex items-center gap-4 text-sm text-gray-500">
-                                                    <span>{post.publishedAt}</span>
-                                                    <span>{post.readTime}</span>
-                                                    {post.tags.slice(0, 1).map(tag => (
-                                                        <span key={tag} className="bg-gray-100 px-2 py-1 rounded-full text-xs hidden sm:inline-block">
-                                                            {tag}
-                                                        </span>
-                                                    ))}
+                        {loading ? (
+                            <div className="flex justify-center items-center h-64">
+                                <Loader2 className="h-8 w-8 animate-spin text-blue-500" />
+                            </div>
+                        ) : (
+                            <div className="space-y-12">
+                                {displayPosts.map((post) => (
+                                    <article key={post.id} className="group cursor-pointer" onClick={() => navigate(`/blog/${post.slug}`)}>
+                                        <div className="flex flex-col md:flex-row gap-6 md:items-center justify-between">
+                                            <div className="flex-1 min-w-0 pr-4">
+                                                {/* Author Header */}
+                                                <div className="flex items-center gap-2 mb-3">
+                                                    <img
+                                                        src={post.author.avatar}
+                                                        alt={post.author.name}
+                                                        className="w-6 h-6 rounded-full object-cover"
+                                                    />
+                                                    <span className="text-sm font-medium text-gray-900">{post.author.name}</span>
+                                                    {post.author.bio && (
+                                                        <>
+                                                            <span className="text-gray-400 text-xs">•</span>
+                                                            <span className="text-gray-500 text-sm truncate hidden sm:block max-w-[200px]">{post.author.bio}</span>
+                                                        </>
+                                                    )}
+                                                    <span className="text-gray-400 text-sm">{post.publishedAt.includes('ago') ? '' : 'in'} {post.tags[0]}</span>
                                                 </div>
 
-                                                <div className="flex items-center gap-4 text-gray-500">
-                                                    <button className="hover:text-gray-900 transition-colors" onClick={(e) => { e.stopPropagation(); }}>
-                                                        <Bookmark className="w-5 h-5" />
-                                                    </button>
-                                                    <button className="hover:text-gray-900 transition-colors" onClick={(e) => { e.stopPropagation(); }}>
-                                                        <MoreHorizontal className="w-5 h-5" />
-                                                    </button>
+                                                {/* Content Preview */}
+                                                <div className="mb-2">
+                                                    <h2 className="text-xl md:text-2xl font-bold text-gray-900 group-hover:underline decoration-gray-900 decoration-2 underline-offset-4 mb-2 line-clamp-2 leading-tight">
+                                                        {post.title}
+                                                    </h2>
+                                                    <p className="text-gray-600 text-base line-clamp-2 md:line-clamp-3 leading-relaxed">
+                                                        {post.subtitle}
+                                                    </p>
+                                                </div>
+
+                                                {/* Footer Metadata */}
+                                                <div className="flex items-center justify-between mt-6">
+                                                    <div className="flex items-center gap-4 text-sm text-gray-500">
+                                                        <span>{post.publishedAt}</span>
+                                                        <span>{post.readTime}</span>
+                                                        {post.tags.slice(0, 1).map(tag => (
+                                                            <span key={tag} className="bg-gray-100 px-2 py-1 rounded-full text-xs hidden sm:inline-block">
+                                                                {tag}
+                                                            </span>
+                                                        ))}
+                                                    </div>
+
+                                                    <div className="flex items-center gap-4 text-gray-500">
+                                                        <button className="hover:text-gray-900 transition-colors" onClick={(e) => { e.stopPropagation(); }}>
+                                                            <Bookmark className="w-5 h-5" />
+                                                        </button>
+                                                        <button className="hover:text-gray-900 transition-colors" onClick={(e) => { e.stopPropagation(); }}>
+                                                            <MoreHorizontal className="w-5 h-5" />
+                                                        </button>
+                                                    </div>
                                                 </div>
                                             </div>
+
+                                            {/* Thumbnail Image */}
+                                            {post.image && (
+                                                <div className="w-full md:w-40 md:h-28 h-48 shrink-0 rounded-lg overflow-hidden bg-gray-100">
+                                                    <img
+                                                        src={post.image}
+                                                        alt={post.title}
+                                                        className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                                                    />
+                                                </div>
+                                            )}
                                         </div>
-
-                                        {/* Thumbnail Image */}
-                                        {post.image && (
-                                            <div className="w-full md:w-40 md:h-28 h-48 shrink-0 rounded-lg overflow-hidden bg-gray-100">
-                                                <img
-                                                    src={post.image}
-                                                    alt={post.title}
-                                                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                                                />
-                                            </div>
-                                        )}
-                                    </div>
-                                    <div className="border-b border-gray-100 mt-10"></div>
-                                </article>
-                            ))}
-                        </div>
+                                        <div className="border-b border-gray-100 mt-10"></div>
+                                    </article>
+                                ))}
+                            </div>
+                        )}
                     </div>
 
                     {/* Sidebar (Desktop Only) */}
