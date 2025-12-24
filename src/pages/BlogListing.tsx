@@ -70,7 +70,7 @@ export default function BlogListing() {
         return activeTab === 'foryou'
             ? posts
             : posts.sort((a, b) => b.claps - a.claps);
-    }, [activeTab, selectedTopic]);
+    }, [activeTab, selectedTopic, searchKeyword]);
 
     const suggestedPosts = useMemo(() => {
         return [...blogPosts]
