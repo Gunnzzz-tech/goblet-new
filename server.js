@@ -70,6 +70,7 @@ app.get('/api/health', (req, res) => {
     res.json({ status: 'ok', message: 'Local API server is running' });
 });
 
+
 app.listen(PORT, () => {
     console.log(`\n${'='.repeat(70)}`);
     console.log(`🚀 Local API Server running on http://localhost:${PORT}`);

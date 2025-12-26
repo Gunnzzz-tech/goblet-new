@@ -143,6 +143,7 @@ module.exports = async (req, res) => {
                 .select('created_at')
                 .eq('id', cursorId)
                 .single();
+                
 
             if (cursorJob) {
                 if (sortOrder) {

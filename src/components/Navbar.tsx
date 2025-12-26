@@ -102,6 +102,7 @@ export default function Navbar() {
                 )}
               </nav>
             </div>
+            
 
             {/* Auth buttons on the right */}
             <div className="hidden md:flex items-center space-x-4">
