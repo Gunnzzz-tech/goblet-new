@@ -74,12 +74,12 @@ export default function Navbar() {
                   </div>
                 </div>
 
-                <Link
+                {/* <Link
                   to="/pricing"
                   className="inline-flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary"
                 >
                   Pricing
-                </Link>
+                </Link> */}
                 <Link
                   to="/blog"
                   className="inline-flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary"
@@ -168,13 +168,13 @@ export default function Navbar() {
               >
                 Post a Job
               </Link>
-              <Link
+              {/* <Link
                 to="/pricing"
                 className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
                 onClick={() => setIsMenuOpen(false)}
               >
                 Pricing
-              </Link>
+              </Link> */}
               <Link
                 to="/blog"
                 className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"

@@ -55,7 +55,7 @@ function App() {
                 <Route path="jobs" element={<JobListing />} />
                 <Route path="about-us" element={<LandingPage />} />
                 <Route path="jobs/:slug" element={<JobDetails />} />
-                <Route path="pricing" element={<PricingPage />} />
+                {/* <Route path="pricing" element={<PricingPage />} /> */}
                 <Route path="contact" element={<ContactPage />} />
                 <Route path="refer" element={<ReferAndEarn />} />
                 <Route path="employer/dashboard" element={<EmployerDashboard />} />
