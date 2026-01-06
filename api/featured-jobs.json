@@ -1,107 +1,114 @@
 {
-  "lastUpdated": "2025-12-22T12:26:28.259Z",
+  "lastUpdated": "2026-01-05T13:29:33.032Z",
   "count": 20,
   "totalJobsScanned": 50000,
-  "totalCompanies": 15,
+  "totalCompanies": 16,
   "jobIds": [
-    "15002-en_US-expVer-5",
-    "12657100",
-    "25109-expVer-226",
-    "25126-expVer-1097",
-    "25262-expVer-6",
-    "121862-expVer-2",
-    "12-expVer-10005",
-    "c6aba4b7-83e1-4c90-bd49-ca7e1a65cddb-expVer-34",
-    "34577-expVer-33",
-    "150-expVer-2-expVer-45044",
-    "2025-66236-expVer-12",
+    "15019-en_US-expVer-3",
+    "WHSEM001368-expVer-9",
+    "29500903-expVer-3",
+    "25295",
+    "25126-expVer-181",
+    "25201-expVer-2",
+    "118014-expVer-20",
+    "6-expVer-22652",
+    "97e8c1bc-d97a-4dfd-a370-13ef5ed2600b",
+    "35475-expVer-7",
+    "139-expVer-32-expVer-616",
+    "2025-66051-expVer-4",
     "1276285354_0-expVer-71",
-    "250053-expVer-11",
-    "r-1087330-expVer-9",
-    "81504-expVer-17-expVer-188",
-    "150-expVer-2-expVer-51278",
-    "15-expVer-6107",
-    "25114-expVer-524",
-    "2025-66236-expVer-44",
-    "81504-expVer-18-expVer-122"
+    "r-1087330-expVer-8",
+    "R-509431-expVer-27",
+    "81516-expVer-6-expVer-312",
+    "151-expVer-1-expVer-12562",
+    "2025-66051-expVer-17",
+    "6-expVer-22516",
+    "118014-expVer-18"
   ],
   "jobs": [
     {
-      "id": "15002-en_US-expVer-5",
-      "title": "Maintenance Technician",
+      "id": "15019-en_US-expVer-3",
+      "title": "Maintenance Mechanic",
       "company": "Amrize",
       "industry": "Manufacturing & production",
-      "location": "Maple Bluff, Wisconsin, United States"
+      "location": "Washington Grove, Maryland, United States"
     },
     {
-      "id": "12657100",
-      "title": "MLT/MLS, Medical Laboratory Technician/Medical Laboratory Scientist - Longview - Full Time",
+      "id": "WHSEM001368-expVer-9",
+      "title": "Maintenance Technician",
+      "company": "Ashley Global Retail, LLC",
+      "industry": "AI",
+      "location": "Guadalupe, Arizona, United States"
+    },
+    {
+      "id": "29500903-expVer-3",
+      "title": "Occupational Therapist, Outpatient – Full time",
       "company": "Christus Health",
-      "industry": "Clinical Laboratory",
-      "location": "Longview, TX, US"
+      "industry": "Healthcare",
+      "location": "Bevil Oaks, Texas, United States"
     },
     {
-      "id": "25109-expVer-226",
-      "title": "Construction Studies Lecturer",
+      "id": "25295",
+      "title": "Cleaner - Maternity Cover (4 month FTC)",
       "company": "GBS UK",
       "industry": "Education",
-      "location": "Wombwell, England, United Kingdom"
+      "location": "London, United Kingdom"
     },
     {
-      "id": "25126-expVer-1097",
-      "title": "Governance and Compliance Manager",
+      "id": "25126-expVer-181",
+      "title": "Governance Manager (Academic Boards & Committees)",
       "company": "Gedu Global",
       "industry": "Education",
-      "location": "Darenth, England, United Kingdom"
+      "location": "Thorpe, England, United Kingdom"
     },
     {
-      "id": "25262-expVer-6",
-      "title": "Business Development Manager- Patiala, Punjab (Remote)",
+      "id": "25201-expVer-2",
+      "title": "Microsoft Systems Specialist",
       "company": "Gedu Services",
       "industry": "Education",
-      "location": "Loni, Uttar Pradesh, India"
+      "location": "Ghāziābād, Uttar Pradesh, India"
     },
     {
-      "id": "121862-expVer-2",
-      "title": "QCS Field Service Engineer II - Demopolis, AL",
+      "id": "118014-expVer-20",
+      "title": "Strategic Growth Account Manager-Thermal Solutions (Asphalt)",
       "company": "Kornferry Honeywell",
       "industry": "Consulting",
-      "location": "Creola, Alabama, United States"
+      "location": "Aldine, Texas, United States"
     },
     {
-      "id": "12-expVer-10005",
-      "title": "Remote Out of Office Position / Data Entry",
+      "id": "6-expVer-22652",
+      "title": "Online Research Participants (Pay up to $3,000/study)",
       "company": "Maxion Research",
       "industry": "Others",
-      "location": "Minnehaha, Washington, United States"
+      "location": "Salina, Kansas, United States"
     },
     {
-      "id": "c6aba4b7-83e1-4c90-bd49-ca7e1a65cddb-expVer-34",
-      "title": "St Paul MN - W2 Courier",
+      "id": "97e8c1bc-d97a-4dfd-a370-13ef5ed2600b",
+      "title": "Minneapolis MN - W2 Courier",
       "company": "Medzoomer",
       "industry": "Supply chain",
-      "location": "Vadnais Heights, Minnesota, United States"
+      "location": "Minneapolis, MN, US"
     },
     {
-      "id": "34577-expVer-33",
-      "title": "Registered Nurse - RN",
+      "id": "35475-expVer-7",
+      "title": "Registered Respiratory Therapist - 48 Hours, Nights",
       "company": "MetroHealth",
       "industry": "Healthcare",
-      "location": "North Ridgeville, Ohio, United States"
+      "location": "Bratenahl, Ohio, United States"
     },
     {
-      "id": "150-expVer-2-expVer-45044",
-      "title": "Data Operations Trainee (Remote)",
+      "id": "139-expVer-32-expVer-616",
+      "title": "Finance Technician",
       "company": "Outlier AI",
       "industry": "AI",
-      "location": "Cleveland, Ohio, United States"
+      "location": "Tucson, Arizona, United States"
     },
     {
-      "id": "2025-66236-expVer-12",
-      "title": "Retail Sales Associate - Charter",
+      "id": "2025-66051-expVer-4",
+      "title": "Wireless Retail Sales Associate",
       "company": "SPECTRUM",
       "industry": "IT services",
-      "location": "Amanda, Ohio, United States"
+      "location": "Desert Hot Springs, California, United States"
     },
     {
       "id": "1276285354_0-expVer-71",
@@ -111,60 +118,53 @@
       "location": "Quinebaug, Connecticut, United States"
     },
     {
-      "id": "250053-expVer-11",
-      "title": "Lecturer in Business - Greenford",
-      "company": "Unknown",
-      "industry": "Transport",
-      "location": "Acton, England, United Kingdom"
-    },
-    {
-      "id": "r-1087330-expVer-9",
+      "id": "r-1087330-expVer-8",
       "title": "Customer Sales and Service Representative - Verizon",
       "company": "Verizon",
       "industry": "IT services",
-      "location": "Ocean Grove, Massachusetts, United States"
+      "location": "Dighton, Massachusetts, United States"
     },
     {
-      "id": "81504-expVer-17-expVer-188",
-      "title": "RN Float Pool – Critical Care",
+      "id": "R-509431-expVer-27",
+      "title": "Branch Manager Waupun",
+      "company": "WELLS FARGO BANK",
+      "industry": "Others",
+      "location": "Fairwater, Wisconsin, United States"
+    },
+    {
+      "id": "81516-expVer-6-expVer-312",
+      "title": "Registered Nurse - YNHH",
       "company": "Yale New Haven Health",
       "industry": "Healthcare",
-      "location": "Orange, Connecticut, United States"
+      "location": "Trumbull, Connecticut, United States"
     },
     {
-      "id": "150-expVer-2-expVer-51278",
-      "title": "Content Quality Specialist (Remote)",
+      "id": "151-expVer-1-expVer-12562",
+      "title": "Store Manager",
       "company": "Outlier AI",
-      "industry": "Media, Entertainment",
-      "location": "Tampa, Florida, United States"
-    },
-    {
-      "id": "15-expVer-6107",
-      "title": "Health & Wellness Research Volunteer - Earn Up to $3000",
-      "company": "Maxion Research",
-      "industry": "Healthcare",
-      "location": "Los Angeles, California, USA"
-    },
-    {
-      "id": "25114-expVer-524",
-      "title": "EAP In-sessional Lecturer",
-      "company": "GBS UK",
       "industry": "Others",
-      "location": "Blackwall, England, United Kingdom"
+      "location": "Windsor, Ontario, Canada"
     },
     {
-      "id": "2025-66236-expVer-44",
-      "title": "Retail Sales Associate",
+      "id": "2025-66051-expVer-17",
+      "title": "Retail Sales Consultant",
       "company": "SPECTRUM",
       "industry": "IT services",
-      "location": "Stoutsville, Ohio, United States"
+      "location": "Joshua Tree, California, United States"
     },
     {
-      "id": "81504-expVer-18-expVer-122",
-      "title": "RN Float Pool – Critical Care",
-      "company": "Yale New Haven Health",
+      "id": "6-expVer-22516",
+      "title": "Online Research Participants (Pay up to $3,000/study)",
+      "company": "Maxion Research",
       "industry": "Others",
-      "location": "North Branford, Connecticut, United States"
+      "location": "Middle Valley, Tennessee, United States"
+    },
+    {
+      "id": "118014-expVer-18",
+      "title": "Strategic Growth Account Manager-Thermal Solutions (Asphalt)",
+      "company": "Kornferry Honeywell",
+      "industry": "Consulting",
+      "location": "Channelview, Texas, United States"
     }
   ]
 }
