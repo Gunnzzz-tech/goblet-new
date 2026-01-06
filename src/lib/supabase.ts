@@ -31,31 +31,68 @@ export async function saveContactToSupabase(data: {
   return { success: true };
 }
 
-// User profile operations
+// Sync Firebase User to Supabase
 export async function saveUserToSupabase(data: {
   uid: string;
   email: string;
   name?: string;
   role?: string;
 }) {
-  const { data: result, error } = await supabase
+  console.log('Syncing user to Supabase:', data);
+
+  // parse name
+  const firstName = data.name?.split(' ')[0] || 'User';
+  const lastName = data.name?.split(' ').slice(1).join(' ') || '';
+  const accountType = data.role === 'employer' ? 'employer' : 'applicant';
+
+  // 1. Check if user exists (by firebase_uid OR email)
+  const { data: existingUser } = await supabase
     .from('users')
-    .insert([
-      {
-        uid: data.uid,
-        email: data.email,
-        name: data.name,
-        role: data.role,
-        created_at: new Date().toISOString(),
-      },
-    ])
-    .select();
+    .select('user_id')
+    .or(`firebase_uid.eq.${data.uid},email.eq.${data.email}`)
+    .single();
 
-  if (error) {
-    throw error;
+  if (existingUser) {
+    // UPDATE
+    const { data: result, error } = await supabase
+      .from('users')
+      .update({
+        firebase_uid: data.uid,
+        first_name: firstName,
+        last_name: lastName,
+        // Don't overwrite account_type if it exists? Maybe safer to sync.
+        updated_at: new Date().toISOString()
+      })
+      .eq('user_id', existingUser.user_id)
+      .select()
+      .single();
+
+    if (error) throw error;
+    return result;
+  } else {
+    // INSERT
+    const { data: result, error } = await supabase
+      .from('users')
+      .insert([
+        {
+          firebase_uid: data.uid,
+          email: data.email,
+          username: data.email.split('@')[0], // Generate username from email
+          first_name: firstName,
+          last_name: lastName,
+          account_type: accountType,
+          password_hash: 'firebase_managed', // Placeholder
+          email_verified: true, // Assumed if coming from Firebase
+          created_at: new Date().toISOString(),
+          updated_at: new Date().toISOString(),
+        },
+      ])
+      .select()
+      .single();
+
+    if (error) throw error;
+    return result;
   }
-
-  return result;
 }
 
 export async function getUserFromSupabase(uid: string) {

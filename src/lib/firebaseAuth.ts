@@ -9,6 +9,7 @@ import {
 } from 'firebase/auth';
 import { doc, setDoc, getDoc, serverTimestamp } from 'firebase/firestore';
 import { auth, googleProvider, db } from './firebase';
+import { saveUserToSupabase } from './supabase';
 
 export interface UserProfile {
   uid: string;
@@ -57,6 +58,18 @@ export const signUpWithEmail = async (
     } catch (firestoreError: any) {
       console.warn('Firestore operation failed (may be offline):', firestoreError.message);
       // User is still created in Auth, just Firestore sync failed
+    }
+
+    // Sync to Supabase
+    try {
+      await saveUserToSupabase({
+        uid: user.uid,
+        email: user.email || '',
+        name: displayName,
+        role: role
+      });
+    } catch (sbError) {
+      console.error('Failed to sync to Supabase:', sbError);
     }
 
     return user;
@@ -119,10 +132,22 @@ export const signInWithGoogle = async (
       // Authentication still succeeded even if Firestore sync failed
     }
 
+    // Sync to Supabase
+    try {
+      await saveUserToSupabase({
+        uid: user.uid,
+        email: user.email || '',
+        name: user.displayName || 'User',
+        role: role || 'jobseeker'
+      });
+    } catch (sbError) {
+      console.error('Failed to sync to Supabase:', sbError);
+    }
+
     return user;
   } catch (error: any) {
     console.error('Error signing in with Google:', error);
-    
+
     // Provide more helpful error messages
     if (error.code === 'auth/unauthorized-domain') {
       throw new Error('Please add localhost to authorized domains in Firebase Console (Authentication > Settings > Authorized domains)');
@@ -131,7 +156,7 @@ export const signInWithGoogle = async (
     } else if (error.code === 'auth/popup-closed-by-user') {
       throw new Error('Sign-in cancelled.');
     }
-    
+
     throw new Error(error.message || 'Google sign-in failed');
   }
 };
