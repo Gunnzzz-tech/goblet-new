@@ -50,7 +50,7 @@ export async function saveUserToSupabase(data: {
     .from('users')
     .select('user_id')
     .or(`firebase_uid.eq.${data.uid},email.eq.${data.email}`)
-    .single();
+    .maybeSingle();
 
   if (existingUser) {
     // UPDATE
