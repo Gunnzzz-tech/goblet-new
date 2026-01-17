@@ -44,6 +44,8 @@
       transform: scale(1) rotateZ(var(--rotation));
     }
   }
+  /* Add to your rocken.css or create new CSS */
+
   
   /* Animation classes */
   .animate-fade-in {
@@ -368,6 +370,7 @@
   .pricing-category:last-child {
     margin-bottom: 0;
   }
+  
   
   .pricing-category-title {
     font-size: 1.5rem;

@@ -11,6 +11,9 @@ import AuthCallback from './components/AuthCallback';
 import BlogListing from './pages/BlogListing';
 import BlogPost from './pages/BlogPost';
 import PostJob from './pages/PostJob'; // Import the new page
+import TermsOfService from './pages/TermsOfService';
+import PrivacyPolicy from './pages/PrivacyPolicy';
+import CookiePolicy from './pages/CookiePolicy';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { AuthProvider } from './lib/auth-context';
 import { useEffect } from 'react';
@@ -62,6 +65,9 @@ function App() {
                 <Route path="blog" element={<BlogListing />} />
                 <Route path="blog/:slug" element={<BlogPost />} />
                 <Route path="post-job" element={<PostJob />} />
+                <Route path="terms-of-service" element={<TermsOfService />} />
+                <Route path="privacy-policy" element={<PrivacyPolicy />} />
+                <Route path="cookie-policy" element={<CookiePolicy />} />
               </Route>
               <Route path="/auth/callback" element={<AuthCallback />} />
             </Routes>

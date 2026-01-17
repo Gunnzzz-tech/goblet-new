@@ -61,9 +61,9 @@ export default function Footer() {
       <div className="footer-bottom">
         <p>©️ {year} Joblet. All rights reserved.</p>
         <div className="footer-links">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Service</a>
-          <a href="#">Cookie Policy</a>
+          <Link to="/privacy-policy">Privacy Policy</Link>
+          <Link to="/terms-of-service">Terms of Service</Link>
+          <Link to="/cookie-policy">Cookie Policy</Link>
         </div>
       </div>
     </footer>

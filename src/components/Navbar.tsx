@@ -1,14 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Briefcase, Menu, X, User, LogOut, ChevronDown } from 'lucide-react';
+import { Briefcase, Menu, X, User, LogOut, FileText, MessageSquare, BarChart } from 'lucide-react';
 import { useAuth } from '../lib/auth-context';
 import AuthModal from './AuthModal';
-import jobletLogo from '../images/Joblet (1).png';
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [showAuthModal, setShowAuthModal] = useState(false);
-  const [showJobsDropdown, setShowJobsDropdown] = useState(false);
+  const [activeButton, setActiveButton] = useState('');
   const { isAuthenticated, user, logout } = useAuth();
   const navigate = useNavigate();
 
@@ -24,9 +23,33 @@ export default function Navbar() {
     navigate('/');
   };
 
+  const handleButtonPress = (buttonName) => {
+    setActiveButton(buttonName);
+    // Reset after animation
+    setTimeout(() => {
+      setActiveButton('');
+    }, 200);
+  };
+
+  // Common button style for all navigation buttons
+  const getButtonClass = (buttonName) => `
+    px-4 py-2
+    text-sm font-medium
+    rounded-lg
+    bg-gray-50
+    border border-gray-200
+    shadow-sm
+    transition-all duration-150
+    hover:bg-gray-100 hover:shadow-md
+    active:bg-gray-200 active:translate-y-[1px]
+    ${activeButton === buttonName ? 'bg-gray-200 shadow-inner' : ''}
+    text-gray-700 hover:text-gray-900
+    flex items-center gap-2
+  `;
+
   return (
     <>
-      <nav className="bg-white shadow top-0 z-50">
+      <nav className="bg-white shadow-lg top-0 z-50 sticky">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between h-16">
             {/* Logo on the left */}
@@ -38,83 +61,75 @@ export default function Navbar() {
 
             {/* Centered Navigation */}
             <div className="hidden md:flex items-center justify-center absolute left-1/2 transform -translate-x-1/2">
-              <nav className="flex space-x-8 py-3 items-center">
-                {/* Jobs Dropdown */}
-                <div
-                  className="relative"
-                  onMouseEnter={() => setShowJobsDropdown(true)}
-                  onMouseLeave={() => setShowJobsDropdown(false)}
+              <nav className="flex space-x-4 py-3 items-center">
+                {/* Find Jobs Button */}
+                <Link
+                  to="/"
+                  onClick={() => handleButtonPress('find-jobs')}
+                  className={getButtonClass('find-jobs')}
                 >
-                  <button className="inline-flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary">
-                    Jobs
+                  
+                  Find Jobs
+                </Link>
 
-                  </button>
-
-                  {/* Dropdown Menu */}
-                  <div
-                    className={`absolute left-0 top-full mt-1 w-48 bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5 z-50 transition-all duration-200 ${showJobsDropdown ? 'opacity-100 visible' : 'opacity-0 invisible'
-                      }`}
-                  >
-                    <div className="py-1">
-                      <Link
-                        to="/"
-                        className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-primary"
-                        onClick={() => setShowJobsDropdown(false)}
-                      >
-                        Find Jobs
-                      </Link>
-                      <Link
-                        to="/post-job"
-                        className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-primary"
-                        onClick={() => setShowJobsDropdown(false)}
-                      >
-                        Post a Job
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-
-                {/* <Link
-                  to="/pricing"
-                  className="inline-flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary"
+                {/* Post a Job Button */}
+                <Link
+                  to="/post-job"
+                  onClick={() => handleButtonPress('post-job')}
+                  className={getButtonClass('post-job')}
                 >
-                  Pricing
-                </Link> */}
+                  
+                  Post a Job
+                </Link>
+
+                {/* Blogs Button */}
                 <Link
                   to="/blog"
-                  className="inline-flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary"
+                  onClick={() => handleButtonPress('blogs')}
+                  className={getButtonClass('blogs')}
                 >
+                  
                   Blogs
                 </Link>
+
+                {/* Contact Button */}
                 <Link
                   to="/contact"
-                  className="inline-flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary"
+                  onClick={() => handleButtonPress('contact')}
+                  className={getButtonClass('contact')}
                 >
+                  
                   Contact
                 </Link>
+
+                {/* Employer Dashboard Button */}
                 {isAuthenticated && user?.role === 'EMPLOYER' && (
                   <Link
                     to="/employer/dashboard"
-                    className="inline-flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary"
+                    onClick={() => handleButtonPress('dashboard')}
+                    className={getButtonClass('dashboard')}
                   >
+                    <BarChart className="h-4 w-4" />
                     Dashboard
                   </Link>
                 )}
               </nav>
             </div>
-            
 
             {/* Auth buttons on the right */}
             <div className="hidden md:flex items-center space-x-4">
               {isAuthenticated ? (
                 <>
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-2 px-3 py-2 rounded-lg bg-gray-50 border border-gray-200">
                     <User className="h-5 w-5 text-gray-500" />
                     <span className="text-sm text-gray-700">
                       {user?.firstName} {user?.lastName}
                     </span>
                   </div>
-                  <button onClick={handleLogout} className="btn btn-outline-primary">
+                  <button 
+                    onClick={handleLogout} 
+                    className="px-4 py-2 text-sm font-medium rounded-lg bg-gray-50 border border-gray-200 shadow-sm hover:bg-gray-100 hover:shadow-md active:bg-gray-200 active:translate-y-[1px] transition-all duration-150 text-gray-700 hover:text-gray-900"
+                  >
                     Logout
                   </button>
                 </>
@@ -122,15 +137,13 @@ export default function Navbar() {
                 <>
                   <button
                     onClick={() => setShowAuthModal(true)}
-                    className="btn btn-outline-primary"
+                    className="px-4 py-2 text-sm font-medium rounded-lg bg-gray-50 border border-gray-200 shadow-sm hover:bg-gray-100 hover:shadow-md active:bg-gray-200 active:translate-y-[1px] transition-all duration-150 text-gray-700 hover:text-gray-900"
                   >
                     Sign In
                   </button>
                   <button
-                    onClick={() => {
-                      setShowAuthModal(true);
-                    }}
-                    className="btn btn-primary"
+                    onClick={() => setShowAuthModal(true)}
+                    className="px-4 py-2 text-sm font-medium rounded-lg bg-blue-600 border border-blue-700 shadow-sm hover:bg-blue-700 hover:shadow-md active:bg-blue-800 active:translate-y-[1px] transition-all duration-150 text-white"
                   >
                     Get Started
                   </button>
@@ -152,57 +165,90 @@ export default function Navbar() {
 
         {/* Mobile menu */}
         {isMenuOpen && (
-          <div className="md:hidden">
-            <div className="pt-2 pb-3 space-y-1">
+          <div className="md:hidden bg-white shadow-lg">
+            <div className="pt-4 pb-3 space-y-2 px-4">
+              {/* Mobile Navigation Buttons */}
               <Link
                 to="/"
-                className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
-                onClick={() => setIsMenuOpen(false)}
+                onClick={() => {
+                  setIsMenuOpen(false);
+                  handleButtonPress('find-jobs');
+                }}
+                className="block w-full px-4 py-3 text-base font-medium rounded-lg bg-gray-50 border border-gray-200 shadow-sm hover:bg-gray-100 hover:shadow-md active:bg-gray-200 active:translate-y-[1px] transition-all duration-150 text-gray-700 hover:text-gray-900 flex items-center gap-3"
               >
+                
                 Find Jobs
               </Link>
+
               <Link
                 to="/post-job"
-                className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
-                onClick={() => setIsMenuOpen(false)}
+                onClick={() => {
+                  setIsMenuOpen(false);
+                  handleButtonPress('post-job');
+                }}
+                className="block w-full px-4 py-3 text-base font-medium rounded-lg bg-gray-50 border border-gray-200 shadow-sm hover:bg-gray-100 hover:shadow-md active:bg-gray-200 active:translate-y-[1px] transition-all duration-150 text-gray-700 hover:text-gray-900 flex items-center gap-3"
               >
+                <svg 
+                  className="h-5 w-5" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  viewBox="0 0 24 24" 
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path 
+                    strokeLinecap="round" 
+                    strokeLinejoin="round" 
+                    strokeWidth="2" 
+                    d="M12 4v16m8-8H4"
+                  />
+                </svg>
                 Post a Job
               </Link>
-              {/* <Link
-                to="/pricing"
-                className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Pricing
-              </Link> */}
+
               <Link
                 to="/blog"
-                className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
-                onClick={() => setIsMenuOpen(false)}
+                onClick={() => {
+                  setIsMenuOpen(false);
+                  handleButtonPress('blogs');
+                }}
+                className="block w-full px-4 py-3 text-base font-medium rounded-lg bg-gray-50 border border-gray-200 shadow-sm hover:bg-gray-100 hover:shadow-md active:bg-gray-200 active:translate-y-[1px] transition-all duration-150 text-gray-700 hover:text-gray-900 flex items-center gap-3"
               >
+                
                 Blogs
               </Link>
+
               <Link
                 to="/contact"
-                className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
-                onClick={() => setIsMenuOpen(false)}
+                onClick={() => {
+                  setIsMenuOpen(false);
+                  handleButtonPress('contact');
+                }}
+                className="block w-full px-4 py-3 text-base font-medium rounded-lg bg-gray-50 border border-gray-200 shadow-sm hover:bg-gray-100 hover:shadow-md active:bg-gray-200 active:translate-y-[1px] transition-all duration-150 text-gray-700 hover:text-gray-900 flex items-center gap-3"
               >
+                
                 Contact
               </Link>
+
               {isAuthenticated && user?.role === 'EMPLOYER' && (
                 <Link
                   to="/employer/dashboard"
-                  className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
-                  onClick={() => setIsMenuOpen(false)}
+                  onClick={() => {
+                    setIsMenuOpen(false);
+                    handleButtonPress('dashboard');
+                  }}
+                  className="block w-full px-4 py-3 text-base font-medium rounded-lg bg-gray-50 border border-gray-200 shadow-sm hover:bg-gray-100 hover:shadow-md active:bg-gray-200 active:translate-y-[1px] transition-all duration-150 text-gray-700 hover:text-gray-900 flex items-center gap-3"
                 >
+                  <BarChart className="h-5 w-5" />
                   Dashboard
                 </Link>
               )}
             </div>
+
+            {/* Auth section in mobile menu */}
             <div className="pt-4 pb-4 border-t border-gray-200">
               {isAuthenticated ? (
                 <div className="px-4 space-y-3">
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-2 px-3 py-2 rounded-lg bg-gray-50 border border-gray-200">
                     <User className="h-5 w-5 text-gray-500" />
                     <span className="text-sm text-gray-700">
                       {user?.firstName} {user?.lastName}
@@ -213,7 +259,7 @@ export default function Navbar() {
                       handleLogout();
                       setIsMenuOpen(false);
                     }}
-                    className="w-full btn btn-outline-primary flex justify-center"
+                    className="w-full px-4 py-3 text-base font-medium rounded-lg bg-gray-50 border border-gray-200 shadow-sm hover:bg-gray-100 hover:shadow-md active:bg-gray-200 active:translate-y-[1px] transition-all duration-150 text-gray-700 hover:text-gray-900"
                   >
                     Logout
                   </button>
@@ -225,7 +271,7 @@ export default function Navbar() {
                       setShowAuthModal(true);
                       setIsMenuOpen(false);
                     }}
-                    className="w-full btn btn-outline-primary flex justify-center"
+                    className="w-full px-4 py-3 text-base font-medium rounded-lg bg-gray-50 border border-gray-200 shadow-sm hover:bg-gray-100 hover:shadow-md active:bg-gray-200 active:translate-y-[1px] transition-all duration-150 text-gray-700 hover:text-gray-900"
                   >
                     Sign In
                   </button>
@@ -234,7 +280,7 @@ export default function Navbar() {
                       setShowAuthModal(true);
                       setIsMenuOpen(false);
                     }}
-                    className="w-full btn btn-primary flex justify-center"
+                    className="w-full px-4 py-3 text-base font-medium rounded-lg bg-blue-600 border border-blue-700 shadow-sm hover:bg-blue-700 hover:shadow-md active:bg-blue-800 active:translate-y-[1px] transition-all duration-150 text-white"
                   >
                     Get Started
                   </button>
